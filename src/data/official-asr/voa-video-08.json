@@ -1,0 +1,348 @@
+{
+  "sourceId": "voa-video-08",
+  "duration": 300.0715,
+  "captions": [
+    {
+      "start": 0,
+      "end": 11.14,
+      "en": "Hello",
+      "zh": "大家好！"
+    },
+    {
+      "start": 11.14,
+      "end": 22.28,
+      "en": "everyone!",
+      "zh": "续：大家好！"
+    },
+    {
+      "start": 22.28,
+      "end": 27,
+      "en": "Here I am at my new job. Yesterday at my first day of work.",
+      "zh": "我来到了新工作岗位。昨天是我第一天上班。"
+    },
+    {
+      "start": 27,
+      "end": 31,
+      "en": "No. That's okay. That's okay. Really.",
+      "zh": "不。没关系。没关系。真的。"
+    },
+    {
+      "start": 31,
+      "end": 35,
+      "en": "Yes, and now I have to record again.",
+      "zh": "是的，现在我必须再次录制。"
+    },
+    {
+      "start": 35,
+      "end": 38,
+      "en": "No, I'm reading for my show.",
+      "zh": "不，我正在为我的节目朗读。"
+    },
+    {
+      "start": 38,
+      "end": 42,
+      "en": "Let's not talk about yesterday. Today is a new day.",
+      "zh": "我们不谈昨天了。今天是新的一天。"
+    },
+    {
+      "start": 42,
+      "end": 46,
+      "en": "Today, I want to apologize to my coworkers.",
+      "zh": "今天，我想向我的同事们道歉。"
+    },
+    {
+      "start": 49.6,
+      "end": 50.9,
+      "en": "Hi Ann.",
+      "zh": "嗨，安。"
+    },
+    {
+      "start": 50.9,
+      "end": 51.9,
+      "en": "Are you busy?",
+      "zh": "你忙吗？"
+    },
+    {
+      "start": 51.9,
+      "end": 52.9,
+      "en": "Hi Anna.",
+      "zh": "嗨，安娜。"
+    },
+    {
+      "start": 52.9,
+      "end": 53.9,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 53.9,
+      "end": 55.2,
+      "en": "At 10 a.m.",
+      "zh": "上午 10 点"
+    },
+    {
+      "start": 55.2,
+      "end": 56.6,
+      "en": "I am writing.",
+      "zh": "我正在写。"
+    },
+    {
+      "start": 56.6,
+      "end": 60.1,
+      "en": "Every day I do my morning show.",
+      "zh": "每天我都会做早间节目。"
+    },
+    {
+      "start": 60.1,
+      "end": 61.6,
+      "en": "Sorry.",
+      "zh": "抱歉。"
+    },
+    {
+      "start": 61.6,
+      "end": 63,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 63,
+      "end": 68,
+      "en": "See you later. Maybe. Maybe I'll see you later.",
+      "zh": "稍后见。或许。也许稍后会见到你。"
+    },
+    {
+      "start": 83,
+      "end": 86,
+      "en": "Hi Jonathan. are you busy?",
+      "zh": "嗨，乔纳森。你忙吗？"
+    },
+    {
+      "start": 86,
+      "end": 87.74,
+      "en": "Yes, I'm busy.",
+      "zh": "是的，我很忙。"
+    },
+    {
+      "start": 87.74,
+      "end": 91.94,
+      "en": "When the studio light is on, I am recording my evening show.",
+      "zh": "当演播室灯亮起时，我正在录制我的晚间节目。"
+    },
+    {
+      "start": 91.94,
+      "end": 94.78,
+      "en": "Right, sorry about yesterday.",
+      "zh": "对了，对昨天的事情感到抱歉。"
+    },
+    {
+      "start": 94.78,
+      "end": 95.94,
+      "en": "No worries.",
+      "zh": "不用担心。"
+    },
+    {
+      "start": 95.94,
+      "end": 97.64,
+      "en": "May I see the studio?",
+      "zh": "我可以看看演播室吗？"
+    },
+    {
+      "start": 97.64,
+      "end": 98.88,
+      "en": "Maybe another time?",
+      "zh": "也许改天吧？"
+    },
+    {
+      "start": 98.88,
+      "end": 101.32,
+      "en": "Right now, I am busy.",
+      "zh": "现在，我很忙。"
+    },
+    {
+      "start": 101.32,
+      "end": 102.32,
+      "en": "Sure.",
+      "zh": "当然。"
+    },
+    {
+      "start": 102.32,
+      "end": 104.28,
+      "en": "Okay, bye.",
+      "zh": "好的，再见。"
+    },
+    {
+      "start": 104.28,
+      "end": 107,
+      "en": "Bye. Bye.",
+      "zh": "再见。再见。"
+    },
+    {
+      "start": 115,
+      "end": 119.45,
+      "en": "Are you busy?",
+      "zh": "你忙吗？"
+    },
+    {
+      "start": 119.45,
+      "end": 126.87,
+      "en": "Yes, I'm a little busy.",
+      "zh": "是的，我有点忙。"
+    },
+    {
+      "start": 126.87,
+      "end": 138.74,
+      "en": "I want to say I'm sorry for yesterday.",
+      "zh": "我想说我昨天的事很抱歉。"
+    },
+    {
+      "start": 138.74,
+      "end": 143.19,
+      "en": "It's okay, Anna.",
+      "zh": "没关系，安娜。"
+    },
+    {
+      "start": 143.19,
+      "end": 149.12,
+      "en": "Well, I am sorry.",
+      "zh": "好吧，我很抱歉。"
+    },
+    {
+      "start": 149.12,
+      "end": 152.76,
+      "en": "It's okay, Anna. Come by this afternoon. Okay.",
+      "zh": "没关系，安娜。今天下午过来。好的。"
+    },
+    {
+      "start": 152.76,
+      "end": 170.3,
+      "en": "I am sorry.",
+      "zh": "对不起。"
+    },
+    {
+      "start": 170.3,
+      "end": 182,
+      "en": "It's okay.",
+      "zh": "没关系。"
+    },
+    {
+      "start": 183,
+      "end": 192.4,
+      "en": "Anna. Yes, Miss Weaver. Are you busy? Yes,. Weaver. I am busy. My office, 5 PM.",
+      "zh": "安娜。是的，韦弗小姐。你忙吗？是的，。韦弗。我很忙。我的办公室，下午 5 点。"
+    },
+    {
+      "start": 192.4,
+      "end": 201.4,
+      "en": "5 PM.",
+      "zh": "下午 5 点。"
+    },
+    {
+      "start": 201.4,
+      "end": 207,
+      "en": "Come in!",
+      "zh": "进来！"
+    },
+    {
+      "start": 207,
+      "end": 215,
+      "en": "Surprise!",
+      "zh": "惊喜！"
+    },
+    {
+      "start": 215,
+      "end": 217,
+      "en": "A party!",
+      "zh": "派对！"
+    },
+    {
+      "start": 217,
+      "end": 218,
+      "en": "Awesome!",
+      "zh": "太棒了！"
+    },
+    {
+      "start": 218,
+      "end": 221,
+      "en": "And I still have my job.",
+      "zh": "我还有工作。"
+    },
+    {
+      "start": 221,
+      "end": 227,
+      "en": "Until next time.",
+      "zh": "下次见。"
+    },
+    {
+      "start": 233.8,
+      "end": 241.22,
+      "en": "Apologizing, Americans often say they are sorry for bothering someone. Listen to honor",
+      "zh": "道歉，美国人经常说他们很抱歉打扰别人。听荣誉"
+    },
+    {
+      "start": 241.22,
+      "end": 248,
+      "en": "apologize. Notice her voice the second time she says she is sorry.",
+      "zh": "道歉。请注意她第二次说对不起时的声音。"
+    },
+    {
+      "start": 248,
+      "end": 252,
+      "en": "Amelia accepts Ana's apology by saying,",
+      "zh": "阿米莉亚接受安娜的道歉，说："
+    },
+    {
+      "start": 252,
+      "end": 255,
+      "en": "It's okay.",
+      "zh": "没关系。"
+    },
+    {
+      "start": 255,
+      "end": 260,
+      "en": "I want to say, I'm sorry, for yesterday.",
+      "zh": "我想说，我昨天很抱歉。"
+    },
+    {
+      "start": 260,
+      "end": 261,
+      "en": "It's okay, Ana.",
+      "zh": "没关系，安娜。"
+    },
+    {
+      "start": 261,
+      "end": 263,
+      "en": "Well, I am sorry.",
+      "zh": "好吧，我很抱歉。"
+    },
+    {
+      "start": 263,
+      "end": 267.2,
+      "en": "It's okay, Ana. Come by this afternoon.",
+      "zh": "没关系，安娜。今天下午过来。"
+    },
+    {
+      "start": 267.2,
+      "end": 269.2,
+      "en": "Now you try it.",
+      "zh": "现在你试试吧。"
+    },
+    {
+      "start": 269.2,
+      "end": 280.48,
+      "en": "Make your voice louder for M.",
+      "zh": "大声点对M说。"
+    },
+    {
+      "start": 280.48,
+      "end": 284.4,
+      "en": "I am sorry.",
+      "zh": "对不起。"
+    },
+    {
+      "start": 284.4,
+      "end": 292,
+      "en": "Answer the apology. Say it is okay.",
+      "zh": "回答道歉。说没问题吧。"
+    }
+  ]
+}

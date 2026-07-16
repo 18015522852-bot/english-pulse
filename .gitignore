@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+
+# Local research artifacts and large media are not part of the GitHub Pages site.
+/public/media/
+/tmp/
+/*.err.log
+/*.out.log
+/NUL.exe
+/*.zip
+
+# One-off catalog research and transcript preparation artifacts.
+/archive-vlogs.json
+/commons-*.json
+/erica-auto.vtt
+/erica-meta.json
+/erica.en.srt
+/long-vlogs-info.json
+/meta-*.json
+/openverse-vlogs.json
+/public-domain-video-sizes.json
+/timedtext-headers.txt
+/timedtext-list.json
+/tmp-*.json
+/vlog-meta.json
+/wiki-videoinfo.json
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

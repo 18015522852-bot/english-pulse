@@ -1,0 +1,420 @@
+{
+  "sourceId": "voa-video-03",
+  "duration": 300.0946875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 14.16,
+      "en": "I am in",
+      "zh": "我在新公寓里。"
+    },
+    {
+      "start": 14.16,
+      "end": 28.32,
+      "en": "my new apartment.",
+      "zh": "续：我在新公寓里。"
+    },
+    {
+      "start": 28.32,
+      "end": 29.48,
+      "en": "Great.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 29.48,
+      "end": 31,
+      "en": "I live with Marsha.",
+      "zh": "我和玛莎住在一起。"
+    },
+    {
+      "start": 31,
+      "end": 33.96,
+      "en": "Where roommates?",
+      "zh": "室友在哪里？"
+    },
+    {
+      "start": 33.96,
+      "end": 38,
+      "en": "I want to cook dinner.",
+      "zh": "我想做饭。"
+    },
+    {
+      "start": 38,
+      "end": 47,
+      "en": "Is there a supermarket near here?",
+      "zh": "这附近有超市吗？"
+    },
+    {
+      "start": 47,
+      "end": 50,
+      "en": "Marshanose.",
+      "zh": "玛莎·诺斯。"
+    },
+    {
+      "start": 50,
+      "end": 59,
+      "en": "Marsh's work number is 555-8986.",
+      "zh": "Marsh 的工作电话是 555-8986。"
+    },
+    {
+      "start": 59,
+      "end": 61,
+      "en": "Hello.",
+      "zh": "你好。"
+    },
+    {
+      "start": 61,
+      "end": 63,
+      "en": "Is this marsh-o?",
+      "zh": "这是 marsh-o 吗？"
+    },
+    {
+      "start": 63,
+      "end": 64,
+      "en": "It is ona.",
+      "zh": "这是 ona。"
+    },
+    {
+      "start": 64,
+      "end": 67.04,
+      "en": "I'm sorry. You have the wrong number.",
+      "zh": "对不起。您的号码有误。"
+    },
+    {
+      "start": 67.04,
+      "end": 71.38,
+      "en": "Is this 5558986?",
+      "zh": "这是 5558986 吗？"
+    },
+    {
+      "start": 71.38,
+      "end": 76.98,
+      "en": "No, this is 5558689.",
+      "zh": "不，这是 5558689。"
+    },
+    {
+      "start": 76.98,
+      "end": 78.82,
+      "en": "Oh, excuse me.",
+      "zh": "哦，对不起。"
+    },
+    {
+      "start": 78.82,
+      "end": 80.12,
+      "en": "Okay, bye.",
+      "zh": "好的，再见。"
+    },
+    {
+      "start": 87.96,
+      "end": 90.88,
+      "en": "I am sorry. Excuse me.",
+      "zh": "对不起。对不起。"
+    },
+    {
+      "start": 90.88,
+      "end": 107,
+      "en": "Now you try it. one more time.",
+      "zh": "现在你试试吧。再一次。"
+    },
+    {
+      "start": 107,
+      "end": 112,
+      "en": "555-8986.",
+      "zh": "电话号码：555-8986。"
+    },
+    {
+      "start": 112,
+      "end": 115,
+      "en": "Please be Marsha.",
+      "zh": "请是玛莎。"
+    },
+    {
+      "start": 115,
+      "end": 118,
+      "en": "Hello. This is Marsha.",
+      "zh": "你好。这是玛莎。"
+    },
+    {
+      "start": 118,
+      "end": 121,
+      "en": "Yes Marsha. I want to cook dinner.",
+      "zh": "是的，玛莎。我想做晚饭。"
+    },
+    {
+      "start": 121,
+      "end": 124,
+      "en": "Excuse me. I'm in. Is that you?",
+      "zh": "对不起。我进来了。是你吗？"
+    },
+    {
+      "start": 124,
+      "end": 126,
+      "en": "Oh, yes. I am here. Good. You are there. I want to cook dinner! Excuse me? Anna, is that you? Oh, yes, I am here.",
+      "zh": "哦，是的。我在这儿。好的。你就在那里。我想做饭！打扰一下？安娜，是你吗？哦，是的，我在这里。"
+    },
+    {
+      "start": 126,
+      "end": 127,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 127,
+      "end": 128,
+      "en": "You are there.",
+      "zh": "你在那里。"
+    },
+    {
+      "start": 128,
+      "end": 131,
+      "en": "I want to find a supermarket.",
+      "zh": "我想找一家超市。"
+    },
+    {
+      "start": 131,
+      "end": 133,
+      "en": "Oh, okay.",
+      "zh": "哦，好的。"
+    },
+    {
+      "start": 133,
+      "end": 138,
+      "en": "The supermarket is at 1500 Irving Street.",
+      "zh": "超市在欧文街 1500 号。"
+    },
+    {
+      "start": 138,
+      "end": 139.5,
+      "en": "It is near the apartment.",
+      "zh": "就在公寓附近。"
+    },
+    {
+      "start": 139.5,
+      "end": 140.5,
+      "en": "Great.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 140.5,
+      "end": 141.5,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 141.5,
+      "end": 142.5,
+      "en": "Goodbye, Anna.",
+      "zh": "再见，安娜。"
+    },
+    {
+      "start": 146,
+      "end": 148,
+      "en": "Are you there?",
+      "zh": "你在吗？"
+    },
+    {
+      "start": 148,
+      "end": 150,
+      "en": "I am here.",
+      "zh": "我在这里。"
+    },
+    {
+      "start": 150,
+      "end": 154,
+      "en": "Now you try it.",
+      "zh": "现在你试试。"
+    },
+    {
+      "start": 154,
+      "end": 168.52,
+      "en": "There is a big supermarket on our street.",
+      "zh": "我们家附近有一家大超市。街道。"
+    },
+    {
+      "start": 168.52,
+      "end": 173,
+      "en": "And Marcia says I am a good cook.",
+      "zh": "玛西娅说我是个好厨师。"
+    },
+    {
+      "start": 173,
+      "end": 178.33,
+      "en": "Until next time, bye.",
+      "zh": "下次再见。"
+    },
+    {
+      "start": 178.33,
+      "end": 186.32,
+      "en": "I am in my new apartment.",
+      "zh": "我在我的新公寓里。"
+    },
+    {
+      "start": 186.32,
+      "end": 187.66,
+      "en": "Great!",
+      "zh": "伟大的！"
+    },
+    {
+      "start": 187.66,
+      "end": 192.99,
+      "en": "I live with Marsha.",
+      "zh": "我和玛莎住在一起。"
+    },
+    {
+      "start": 192.99,
+      "end": 194.32,
+      "en": "Where?",
+      "zh": "在哪里？"
+    },
+    {
+      "start": 194.32,
+      "end": 200.32,
+      "en": "roommates. I want to cook dinner.",
+      "zh": "室友。我想做饭。"
+    },
+    {
+      "start": 210,
+      "end": 214,
+      "en": "Is there a supermarket near here? Marsha knows.",
+      "zh": "这附近有超市吗？玛莎知道。"
+    },
+    {
+      "start": 214,
+      "end": 223,
+      "en": "Marsha's work number is 555-8986.",
+      "zh": "玛莎的工作电话是 555-8986。"
+    },
+    {
+      "start": 223,
+      "end": 229.26,
+      "en": "Hello! Is this Marsha? It is on a. I'm sorry, you have the wrong number.",
+      "zh": "您好！这是玛莎吗？它是在一个。抱歉，您输入的号码有误。"
+    },
+    {
+      "start": 229.26,
+      "end": 238.88,
+      "en": "Is this 5558986? No, this is 5558689.",
+      "zh": "这是 5558986 吗？不，这是 5558689。"
+    },
+    {
+      "start": 238.88,
+      "end": 243.2,
+      "en": "Oh, excuse me. Okay, bye.",
+      "zh": "哦，对不起。好的，再见。"
+    },
+    {
+      "start": 243.2,
+      "end": 245.6,
+      "en": "One more time.",
+      "zh": "再来一次。"
+    },
+    {
+      "start": 245.6,
+      "end": 249.6,
+      "en": "555-8986.",
+      "zh": "电话号码：555-8986。"
+    },
+    {
+      "start": 250.9,
+      "end": 252.5,
+      "en": "Please be Marsha.",
+      "zh": "请是玛莎。"
+    },
+    {
+      "start": 255.5,
+      "end": 257.5,
+      "en": "Hello, this is Marsha.",
+      "zh": "你好，这是玛莎。"
+    },
+    {
+      "start": 257.5,
+      "end": 260.4,
+      "en": "Yes Marsha, I want to cook dinner.",
+      "zh": "是的，玛莎，我想做饭。"
+    },
+    {
+      "start": 260.4,
+      "end": 261.8,
+      "en": "Excuse me?",
+      "zh": "打扰一下？"
+    },
+    {
+      "start": 261.8,
+      "end": 263.5,
+      "en": "I'm, is that you?",
+      "zh": "我，是你吗？"
+    },
+    {
+      "start": 263.5,
+      "end": 265.04,
+      "en": "Oh, yes, I am here.",
+      "zh": "哦，是的，我在这里。"
+    },
+    {
+      "start": 265.04,
+      "end": 267,
+      "en": "Good. You are there.",
+      "zh": "很好。你在那儿。"
+    },
+    {
+      "start": 267,
+      "end": 270,
+      "en": "I want to find a supermarket.",
+      "zh": "我想找一家超市。"
+    },
+    {
+      "start": 270,
+      "end": 272,
+      "en": "Oh, okay.",
+      "zh": "哦，好的。"
+    },
+    {
+      "start": 272,
+      "end": 276,
+      "en": "The supermarket is at 1500 Irving Street.",
+      "zh": "超市在欧文街 1500 号。"
+    },
+    {
+      "start": 276,
+      "end": 278,
+      "en": "It is near the apartment.",
+      "zh": "在公寓附近。"
+    },
+    {
+      "start": 278,
+      "end": 279,
+      "en": "Great.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 279,
+      "end": 280,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 280,
+      "end": 282,
+      "en": "Goodbye, Anna.",
+      "zh": "再见，安娜。"
+    },
+    {
+      "start": 282,
+      "end": 288,
+      "en": "There is a big supermarket on our street.",
+      "zh": "我们街上有一家大超市。"
+    },
+    {
+      "start": 288,
+      "end": 292,
+      "en": "And Marcia says, I am a good cook.",
+      "zh": "玛西娅说，我做饭很好。"
+    },
+    {
+      "start": 292,
+      "end": 295,
+      "en": "Until next time, bye.",
+      "zh": "下次再见，再见。"
+    }
+  ]
+}

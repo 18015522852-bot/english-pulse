@@ -1,0 +1,468 @@
+{
+  "sourceId": "bbc-podcast-14",
+  "duration": 375.4245625,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "6 New English From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com 的 6 种新英语"
+    },
+    {
+      "start": 7,
+      "end": 12.2,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 12.2,
+      "end": 17.4,
+      "en": "And I'm Pippa. Many of us don't think twice about where the food in our kitchen comes",
+      "zh": "我是皮帕。我们中的许多人都会不假思索地思考厨房里的食物是从哪里来的"
+    },
+    {
+      "start": 17.4,
+      "end": 22.24,
+      "en": "from. One trip to the supermarket and we can buy anything we want, whether that's fruit,",
+      "zh": "从。去一趟超市我们就能买到任何我们想要的东西，无论是水果，"
+    },
+    {
+      "start": 22.24,
+      "end": 25.2,
+      "en": "grown in South America, to Martyrs from Spain,",
+      "zh": "生长于南美洲，来自西班牙的烈士，"
+    },
+    {
+      "start": 25.2,
+      "end": 30.4,
+      "en": "or rice flown in from Asia. Do you know where the food you buy comes from Neil?",
+      "zh": "或从亚洲空运来的大米。你知道你买的食物是从尼尔那里来的吗？"
+    },
+    {
+      "start": 30.4,
+      "end": 36.64,
+      "en": "I try to pay attention and buy stuff that's locally produced, but actually sometimes",
+      "zh": "我尝试关注并购买本地生产的东西，但实际上有时"
+    },
+    {
+      "start": 36.64,
+      "end": 38.88,
+      "en": "I don't really look. How about you?",
+      "zh": "我真的不看。你呢？"
+    },
+    {
+      "start": 38.88,
+      "end": 44.6,
+      "en": "I actually have a calendar on my kitchen wall, which tells me which fruits and vegetables",
+      "zh": "事实上，我的厨房墙上有一个日历，它告诉我哪些水果和蔬菜"
+    },
+    {
+      "start": 44.6,
+      "end": 45,
+      "en": "are grown",
+      "zh": "长大了"
+    },
+    {
+      "start": 45,
+      "end": 46.6,
+      "en": "at what times of year.",
+      "zh": "一年中的什么时候。"
+    },
+    {
+      "start": 46.6,
+      "end": 51.52,
+      "en": "The reality is that the supply of fresh food to the UK is fragile.",
+      "zh": "现实情况是，英国的新鲜食品供应很脆弱。"
+    },
+    {
+      "start": 51.52,
+      "end": 57.28,
+      "en": "The UK imports around 40% of its food and this supply chain can easily be disrupted",
+      "zh": "英国约 40% 的食品依赖进口，这一供应链很容易受到干扰"
+    },
+    {
+      "start": 57.28,
+      "end": 61.96,
+      "en": "by wars, shortages and increasingly by climate change.",
+      "zh": "战争、短缺以及越来越多的气候变化。"
+    },
+    {
+      "start": 61.96,
+      "end": 66.64,
+      "en": "In fact, the UK government's department for environment food and rural affairs",
+      "zh": "事实上，英国政府环境食品和农村事务部"
+    },
+    {
+      "start": 66.64,
+      "end": 72.48,
+      "en": "recently reported on the importance of food security, the term for having a reliable enough",
+      "zh": "最近报道了粮食安全的重要性，该术语表示拥有足够可靠的粮食安全"
+    },
+    {
+      "start": 72.48,
+      "end": 78.64,
+      "en": "supply of affordable, healthy food to feed everyone. In this episode, we'll be investigating",
+      "zh": "供应负担得起的健康食品来养活每个人。在这一集中，我们将调查"
+    },
+    {
+      "start": 78.64,
+      "end": 85.84,
+      "en": "the issues affecting food production in the UK. As usual, we'll learn some useful new vocabulary and remember",
+      "zh": "影响英国粮食生产的问题。像往常一样，我们将学习一些有用的新词汇并记住"
+    },
+    {
+      "start": 85.84,
+      "end": 92.64,
+      "en": "there's a quiz, worksheet and transcript of this episode on our website, BBClearningenglish.com.",
+      "zh": "我们的网站 BBClearningenglish.com 上有本集的测验、工作表和文字记录。"
+    },
+    {
+      "start": 92.64,
+      "end": 98.4,
+      "en": "But first, of course, Pippa, I have a quiz question for you. I mentioned that Britain imports 40",
+      "zh": "但首先，皮帕，我有一个测验问题要问你。我提到英国进口 40"
+    },
+    {
+      "start": 98.4,
+      "end": 104.64,
+      "en": "percent of its food from other producers mostly in Europe. But which European country does the",
+      "zh": "其食品的百分比来自其他生产商，主要来自欧洲。但哪个欧洲国家这样做"
+    },
+    {
+      "start": 104.64,
+      "end": 106.08,
+      "en": "UK import the most",
+      "zh": "英国进口最多"
+    },
+    {
+      "start": 106.08,
+      "end": 111,
+      "en": "food from? Is it A, France, B, the Netherlands, or C, Ireland?",
+      "zh": "食物来自？是A，法国，B，荷兰，还是C，爱尔兰？"
+    },
+    {
+      "start": 111,
+      "end": 118.12,
+      "en": "I've seen the Netherlands on a lot of food packaging in the UK, so I'm going to say B,",
+      "zh": "我在英国的很多食品包装上都看到了荷兰的字样，所以我想说 B，"
+    },
+    {
+      "start": 118.12,
+      "end": 119.12,
+      "en": "the Netherlands.",
+      "zh": "荷兰。"
+    },
+    {
+      "start": 119.12,
+      "end": 124.12,
+      "en": "OK, well, we'll find out if you're right later in the program. According to the UK",
+      "zh": "好吧，我们会在稍后的节目中看看您是否正确。据英国"
+    },
+    {
+      "start": 124.12,
+      "end": 127.84,
+      "en": "government's recent report, there are many issues affecting Britain's",
+      "zh": "政府最近的报告显示，有许多问题影响英国"
+    },
+    {
+      "start": 127.84,
+      "end": 134.64,
+      "en": "food supply, geopolitical conflicts like those in Ukraine and Iran, droughts and water shortages,",
+      "zh": "粮食供应、乌克兰和伊朗等地缘政治冲突、干旱和水资源短缺，"
+    },
+    {
+      "start": 134.64,
+      "end": 140.12,
+      "en": "loss of biodiversity caused by climate change. The list goes on and on.",
+      "zh": "气候变化导致生物多样性丧失。这样的例子不胜枚举。"
+    },
+    {
+      "start": 140.12,
+      "end": 145.92,
+      "en": "Here, Climate Reporter Mark Pointing discusses the report's conclusions with BBC Radio",
+      "zh": "在此，气候记者 Mark Pointing 与 BBC 电台讨论了该报告的结论"
+    },
+    {
+      "start": 145.92,
+      "end": 150.48,
+      "en": "for the Food Programme. And it really draws on scientific research",
+      "zh": "为粮食计划。它确实借鉴了科学研究"
+    },
+    {
+      "start": 150.48,
+      "end": 156.32,
+      "en": "to come up with what it calls as a reasonable worst case scenario for how biodiversity loss",
+      "zh": "就生物多样性丧失的情况提出所谓合理的最坏情况"
+    },
+    {
+      "start": 156.32,
+      "end": 162.56,
+      "en": "could affect UK security. And its conclusions are really quite stark. The first line of the report",
+      "zh": "可能会影响英国的安全。它的结论确实非常明显。报告第一行"
+    },
+    {
+      "start": 162.56,
+      "end": 169.6,
+      "en": "says global ecosystem degradation and collapse threatens the UK's national security.",
+      "zh": "表示全球生态系统退化和崩溃威胁着英国的国家安全。"
+    },
+    {
+      "start": 169.6,
+      "end": 181,
+      "en": "The report describes a worst case scenario where Britain runs out of food. A worst case scenario is the worst possible thing that could happen in a particular situation.",
+      "zh": "该报告描述了英国耗尽食物的最坏情况。最坏的情况是在特定情况下可能发生的最坏的情况。"
+    },
+    {
+      "start": 181,
+      "end": 185.68,
+      "en": "Mark says the report's conclusions are stark, an adjective which in this case",
+      "zh": "马克说，报告的结论是显而易见的，在这种情况下，这个形容词"
+    },
+    {
+      "start": 185.68,
+      "end": 192.16,
+      "en": "means obvious or severe. Another problem with food security relates to climate change.",
+      "zh": "意思是明显的或严重的。粮食安全的另一个问题与气候变化有关。"
+    },
+    {
+      "start": 192.16,
+      "end": 198.08,
+      "en": "Carbon emissions from food production make up around a third of all greenhouse gases",
+      "zh": "食品生产产生的碳排放量约占所有温室气体排放量的三分之一"
+    },
+    {
+      "start": 198.08,
+      "end": 203.92,
+      "en": "from the diesel used to drive tractors to fertilizers to cows and sheep producing methane.",
+      "zh": "从用于驱动拖拉机的柴油到肥料，再到产生甲烷的牛和羊。"
+    },
+    {
+      "start": 204.64,
+      "end": 206.8,
+      "en": "Emma Pinchbeck is the chief executive",
+      "zh": "艾玛·平奇贝克 (Emma Pinchbeck) 担任首席执行官"
+    },
+    {
+      "start": 206.8,
+      "end": 209.1,
+      "en": "of the UK's Climate Change Committee.",
+      "zh": "英国气候变化委员会。"
+    },
+    {
+      "start": 209.1,
+      "end": 212,
+      "en": "She spoke about this problem with BBC Radio 4's,",
+      "zh": "她在 BBC 广播 4 台谈到了这个问题，"
+    },
+    {
+      "start": 212,
+      "end": 213.3,
+      "en": "the food program.",
+      "zh": "粮食计划。"
+    },
+    {
+      "start": 213.3,
+      "end": 215.8,
+      "en": "The biggest chunk of emissions from agriculture",
+      "zh": "农业排放的最大部分"
+    },
+    {
+      "start": 215.8,
+      "end": 218.7,
+      "en": "comes from simply having livestock on the land.",
+      "zh": "来自于土地上的牲畜。"
+    },
+    {
+      "start": 218.7,
+      "end": 221.5,
+      "en": "That's the bit of the puzzle that we need to think about going forward.",
+      "zh": "这就是我们未来需要思考的难题。"
+    },
+    {
+      "start": 221.5,
+      "end": 224.3,
+      "en": "And in the way that we've thought about it",
+      "zh": "以我们思考的方式"
+    },
+    {
+      "start": 224.3,
+      "end": 225.08,
+      "en": "for every cow or sheep we take off the land, we put on something else. And in the way that we thought about it for every",
+      "zh": "我们每从土地上带走一头牛或羊，就会放上一些别的东西。以我们为每个人思考的方式"
+    },
+    {
+      "start": 225.08,
+      "end": 229.68,
+      "en": "cow or sheep we take off the land, we put on something else. And what that does overall",
+      "zh": "我们把牛或羊从土地上拿走，然后放上别的东西。这总体上做了什么"
+    },
+    {
+      "start": 229.68,
+      "end": 234,
+      "en": "is it makes farmers and landowner's part of the solution to climate change, not the",
+      "zh": "它使农民和土地所有者成为气候变化解决方案的一部分，而不是"
+    },
+    {
+      "start": 234,
+      "end": 235,
+      "en": "problem.",
+      "zh": "问题。"
+    },
+    {
+      "start": 235,
+      "end": 239.6,
+      "en": "Livestock, that's farm animals such as cattle, sheep and pigs, contribute most of the",
+      "zh": "牲畜，即牛、羊和猪等农场动物，贡献了大部分"
+    },
+    {
+      "start": 239.6,
+      "end": 245.68,
+      "en": "carbon emissions from agriculture. Moving towards a sustainable food supply involves reducing",
+      "zh": "农业的碳排放。实现可持续粮食供应需要减少"
+    },
+    {
+      "start": 245.68,
+      "end": 251.36,
+      "en": "the amount of meat and dairy we eat in favour of non-animal protein such as beans and lentils.",
+      "zh": "我们吃的肉类和奶制品的量有利于豆类和扁豆等非动物蛋白。"
+    },
+    {
+      "start": 251.36,
+      "end": 257.04,
+      "en": "Encouraging farmers and consumers to move away from meat is a piece of the puzzle according",
+      "zh": "鼓励农民和消费者远离肉类是一个难题"
+    },
+    {
+      "start": 257.04,
+      "end": 262.24,
+      "en": "to Emma. A piece of the puzzle means a part of the solution to a problem. In this case,",
+      "zh": "给艾玛。一块拼图意味着问题解决方案的一部分。在这种情况下，"
+    },
+    {
+      "start": 262.24,
+      "end": 266.24,
+      "en": "the twin problems of food security and climate change.",
+      "zh": "粮食安全和气候变化的双重问题。"
+    },
+    {
+      "start": 266.24,
+      "end": 271.76,
+      "en": "Emma says it's important to think again about how farmland is used. For every cow or",
+      "zh": "艾玛说，重新考虑农田的使用方式很重要。对于每头牛或"
+    },
+    {
+      "start": 271.76,
+      "end": 277.36,
+      "en": "sheep taken off the land, something else such as a fruit tree or vegetable crop is put in its place.",
+      "zh": "羊从土地上被夺走，然后用其他东西（例如果树或蔬菜作物）代替。"
+    },
+    {
+      "start": 278,
+      "end": 283.44,
+      "en": "That way, farmers become part of the solution, not the problem. An idiom meaning that if you are",
+      "zh": "这样，农民就成为解决方案的一部分，而不是问题的根源。一个习语，意思是如果你是"
+    },
+    {
+      "start": 283.44,
+      "end": 285.16,
+      "en": "not actively trying to fix",
+      "zh": "没有积极尝试修复"
+    },
+    {
+      "start": 285.16,
+      "end": 291.16,
+      "en": "a problem, you are helping it continue. Lots of ideas to chew over there Neil, but now",
+      "zh": "一个问题，你正在帮助它继续下去。尼尔那里有很多想法值得思考，但现在"
+    },
+    {
+      "start": 291.16,
+      "end": 294.04,
+      "en": "isn't it time you revealed the answer to your question?",
+      "zh": "现在还不是你揭晓问题答案的时候吗？"
+    },
+    {
+      "start": 294.04,
+      "end": 300.14,
+      "en": "My question was, which European country does the UK import the most food from? And you",
+      "zh": "我的问题是，英国从哪个欧洲国家进口食品最多？你呢"
+    },
+    {
+      "start": 300.14,
+      "end": 306.16,
+      "en": "said B, the Netherlands, and you were absolutely correct, Pippa. It is the Netherlands.",
+      "zh": "B 说，荷兰，你说得完全正确，皮帕。这是荷兰。"
+    },
+    {
+      "start": 306.16,
+      "end": 313.16,
+      "en": "The UK imports 7.6 billion pounds worth of imports, especially vegetables and dairy.",
+      "zh": "英国进口价值 76 亿英镑的进口商品，尤其是蔬菜和乳制品。"
+    },
+    {
+      "start": 313.16,
+      "end": 318.52,
+      "en": "Okay, let's recap the vocabulary we've learned starting with food security.",
+      "zh": "好吧，让我们回顾一下我们从食品安全开始学到的词汇。"
+    },
+    {
+      "start": 318.52,
+      "end": 324.36,
+      "en": "The situation where a country has a reliable enough supplier food to feed its population.",
+      "zh": "一个国家拥有足够可靠的粮食供应商来养活其人口的情况。"
+    },
+    {
+      "start": 324.36,
+      "end": 330.88,
+      "en": "The worst case scenario is the worst possible thing that could happen in a particular situation.",
+      "zh": "最坏的情况是在特定情况下可能发生的最坏的情况。"
+    },
+    {
+      "start": 330.88,
+      "end": 336.04,
+      "en": "The adjective stark has several meanings, including obvious and severe.",
+      "zh": "形容词“stark”有多种含义，包括“明显”和“严重”。"
+    },
+    {
+      "start": 336.04,
+      "end": 341.96,
+      "en": "Life stock are animals and birds that are kept on a farm, such as cows, sheep or chickens.",
+      "zh": "牲畜是农场饲养的动物和鸟类，例如牛、羊或鸡。"
+    },
+    {
+      "start": 341.96,
+      "end": 346,
+      "en": "The phrase a piece of the puzzle means a part of the solution to a problem.",
+      "zh": "短语“一块拼图”的意思是问题解决方案的一部分。"
+    },
+    {
+      "start": 346,
+      "end": 351.84,
+      "en": "And finally, the idiom, be part of the solution, not the problem, means that if you are not",
+      "zh": "最后，成语“成为解决方案的一部分，而不是问题的一部分”意味着，如果你不是"
+    },
+    {
+      "start": 351.84,
+      "end": 358,
+      "en": "actively trying to fix a problem, you are helping it continue. Once again, our six minutes are up,",
+      "zh": "积极尝试解决问题，就是在帮助问题继续下去。我们的六分钟又到了，"
+    },
+    {
+      "start": 358,
+      "end": 363.28,
+      "en": "but if this topic has made you hungry for more, why not check out our food topic page on our",
+      "zh": "但如果这个主题让您渴望更多，为什么不查看我们的食物主题页面"
+    },
+    {
+      "start": 363.28,
+      "end": 366.88,
+      "en": "website, BBCLanyEnglish.com. Bye for now.",
+      "zh": "网站 BBCLanyEnglish.com。暂时再见。"
+    },
+    {
+      "start": 366.88,
+      "end": 367.36,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    }
+  ]
+}

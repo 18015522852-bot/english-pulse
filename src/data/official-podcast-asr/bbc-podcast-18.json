@@ -1,0 +1,462 @@
+{
+  "sourceId": "bbc-podcast-18",
+  "duration": 357.108,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.56,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.56,
+      "end": 5.36,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7.84,
+      "end": 11.92,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 11.92,
+      "end": 17.2,
+      "en": "And I'm Becker. How many of our listeners, Neil, do you think love chocolate?",
+      "zh": "我是贝克尔。尼尔，你认为我们的听众中有多少人喜欢巧克力？"
+    },
+    {
+      "start": 17.2,
+      "end": 22.08,
+      "en": "Well, I can't think of anyone who doesn't love chocolate. I know I certainly do.",
+      "zh": "好吧，我想不出有谁不喜欢巧克力。我知道我当然知道。"
+    },
+    {
+      "start": 22.08,
+      "end": 25.68,
+      "en": "Yes, I thought you might say that. Having seen your mid-morning",
+      "zh": "是的，我想你可能会这么说。看到你的上午"
+    },
+    {
+      "start": 25.68,
+      "end": 30.8,
+      "en": "snack most days. That's true, I do love a bit of dark chocolate, do you know I really like the",
+      "zh": "大多数日子里吃零食。是的，我确实喜欢一点黑巧克力，你知道吗，我真的很喜欢"
+    },
+    {
+      "start": 30.8,
+      "end": 36.48,
+      "en": "one that's got some chili in it. What's your favourite, Becker? Oh, I also love dark chocolate,",
+      "zh": "里面有一些辣椒的。贝克尔，你最喜欢什么？哦，我也喜欢黑巧克力，"
+    },
+    {
+      "start": 36.48,
+      "end": 42.32,
+      "en": "but chili is a bit spicy for me, I like it with sea salt. Mmm, that's also good. But now to the",
+      "zh": "但辣椒对我来说有点辣，我喜欢加海盐。嗯嗯，这样也不错。但现在到"
+    },
+    {
+      "start": 42.32,
+      "end": 50.64,
+      "en": "stuff that makes chocolate possible. Coco, a key ingredient, and it's become more expensive in recent years.",
+      "zh": "让巧克力成为可能的东西。可可是一种关键成分，近年来它变得更加昂贵。"
+    },
+    {
+      "start": 50.64,
+      "end": 55.04,
+      "en": "Now a new EU law could make chocolate even more expensive.",
+      "zh": "现在，一项新的欧盟法律可能会使巧克力变得更加昂贵。"
+    },
+    {
+      "start": 55.04,
+      "end": 59.44,
+      "en": "Today we'll talk about how this law could change things for farmers, companies and chocolate",
+      "zh": "今天我们将讨论这项法律如何改变农民、公司和巧克力的情况"
+    },
+    {
+      "start": 59.44,
+      "end": 64.4,
+      "en": "lovers, as discussed on the recent BBC World Service program Business Daily.",
+      "zh": "正如最近的英国广播公司世界服务节目《商业日报》所讨论的那样。"
+    },
+    {
+      "start": 64.4,
+      "end": 68.56,
+      "en": "As always, we'll learn some useful new words and phrases, and you'll find all of our",
+      "zh": "一如既往，我们将学习一些有用的新单词和短语，您会发现我们所有的"
+    },
+    {
+      "start": 68.56,
+      "end": 73.16,
+      "en": "vocabulary along with the transcripts on our website, BBCLearningEnglish.com.",
+      "zh": "词汇以及我们网站 BBCLearningEnglish.com 上的文字记录。"
+    },
+    {
+      "start": 73.16,
+      "end": 77.24,
+      "en": "Before we get started, Neil, I have a question for you.",
+      "zh": "在我们开始之前，尼尔，我有一个问题要问你。"
+    },
+    {
+      "start": 77.24,
+      "end": 81.04,
+      "en": "Europeans are big fans of chocolate, just like us.",
+      "zh": "欧洲人和我们一样，都是巧克力的忠实粉丝。"
+    },
+    {
+      "start": 81.04,
+      "end": 87.76,
+      "en": "Around how many tonnes of cocoa beans were imported to Europe in 2023? Was it A,",
+      "zh": "2023 年欧洲进口了大约多少吨可可豆？是A吗，"
+    },
+    {
+      "start": 87.76,
+      "end": 96,
+      "en": "500,000 tons? B, 2 million tons? Or C, 10 million tons? Well, I have no idea, but I'm",
+      "zh": "50万吨？ B、200万吨？还是C，1000万吨？好吧，我不知道，但我"
+    },
+    {
+      "start": 96,
+      "end": 102.08,
+      "en": "just going to guess and say 500,000 tons. We'll find out if you're right later on.",
+      "zh": "只是猜测并说50万吨。我们稍后会知道你是否正确。"
+    },
+    {
+      "start": 102.08,
+      "end": 107.76,
+      "en": "Now, that new EU law that we were talking about earlier, would stop companies buying",
+      "zh": "现在，我们之前讨论的新欧盟法律将阻止公司购买"
+    },
+    {
+      "start": 107.76,
+      "end": 113.52,
+      "en": "cocoa from land where any trees were cut down in the last six years. The process",
+      "zh": "可可来自过去六年中树木被砍伐的土地。过程"
+    },
+    {
+      "start": 113.52,
+      "end": 117.36,
+      "en": "of cutting down trees is called deforestation.",
+      "zh": "砍伐树木称为毁林。"
+    },
+    {
+      "start": 117.36,
+      "end": 121.64,
+      "en": "Albert Smith, who owns a small chocolate business, believes that the new law wouldn't",
+      "zh": "拥有一家小型巧克力企业的阿尔伯特·史密斯 (Albert Smith) 认为，新法律不会"
+    },
+    {
+      "start": 121.64,
+      "end": 123.68,
+      "en": "change too much for his company.",
+      "zh": "对他的公司来说改变太多了。"
+    },
+    {
+      "start": 123.68,
+      "end": 133,
+      "en": "We have all the information on farm level already because the producers that we work with are small plantations",
+      "zh": "我们已经掌握了农场层面的所有信息，因为与我们合作的生产者都是小型种植园"
+    },
+    {
+      "start": 133,
+      "end": 141,
+      "en": "that either work through a co-op or social enterprise and all of our co-op is already traced back to the plantation.",
+      "zh": "无论是通过合作社还是社会企业工作，我们所有的合作社都可以追溯到种植园。"
+    },
+    {
+      "start": 141,
+      "end": 145.84,
+      "en": "Albert adds that they already know where the co- cocoa beans come from as they work with farmers",
+      "zh": "艾伯特补充说，当他们与农民合作时，他们已经知道可可豆来自哪里"
+    },
+    {
+      "start": 145.84,
+      "end": 152.08,
+      "en": "from co-ops or social enterprises. A co-op in this case is a farm owned by its workers.",
+      "zh": "来自合作社或社会企业。在这种情况下，合作社是其工人拥有的农场。"
+    },
+    {
+      "start": 152.08,
+      "end": 157.6,
+      "en": "A social enterprise is a business that wants to help the community. Because of working",
+      "zh": "社会企业是一家想要帮助社区的企业。因为工作的原因"
+    },
+    {
+      "start": 157.6,
+      "end": 162.4,
+      "en": "with farmers who are part of these organisations, Albert says that the cocoa they buy",
+      "zh": "艾伯特说，对于这些组织的农民来说，他们购买的可可"
+    },
+    {
+      "start": 162.4,
+      "end": 165,
+      "en": "can already be traced back to the farms.",
+      "zh": "已经可以追溯到农场。"
+    },
+    {
+      "start": 165,
+      "end": 170,
+      "en": "To trace something back to something means to find out where something has come from.",
+      "zh": "追溯某物意味着找出某物从何而来。"
+    },
+    {
+      "start": 170,
+      "end": 171,
+      "en": "Here's Albert Smith again.",
+      "zh": "阿尔伯特·史密斯又来了。"
+    },
+    {
+      "start": 171,
+      "end": 178,
+      "en": "Mapping means that farmers actually provide the geolocations of their plantation.",
+      "zh": "地图意味着农民实际上提供了他们种植园的地理位置。"
+    },
+    {
+      "start": 178,
+      "end": 185.52,
+      "en": "And, you know, for some farmers that are very remote, that comes also with a challenge.",
+      "zh": "而且，你知道，对于一些非常偏远的农民来说，这也带来了挑战。"
+    },
+    {
+      "start": 185.52,
+      "end": 188.4,
+      "en": "Albert suggests that giving a geolocation",
+      "zh": "艾伯特建议提供地理位置"
+    },
+    {
+      "start": 188.4,
+      "end": 191.76,
+      "en": "is difficult for some farmers as they live in remote places",
+      "zh": "对于一些住在偏远地区的农民来说很困难"
+    },
+    {
+      "start": 191.76,
+      "end": 194.2,
+      "en": "and don't all have mobile phones.",
+      "zh": "并且并非所有人都有手机。"
+    },
+    {
+      "start": 194.2,
+      "end": 197.44,
+      "en": "Geolocation is data taken from a special device,",
+      "zh": "地理定位是从特殊设备获取的数据，"
+    },
+    {
+      "start": 197.44,
+      "end": 200.24,
+      "en": "which shows exactly where something is.",
+      "zh": "它准确地显示了某物的位置。"
+    },
+    {
+      "start": 200.24,
+      "end": 203.68,
+      "en": "And the term remote means at a large distance from places",
+      "zh": "远程这个词意味着距离地方很远"
+    },
+    {
+      "start": 203.68,
+      "end": 209.36,
+      "en": "where other people live. Because of these changes, the price of chocolate might go up even more,",
+      "zh": "其他人居住的地方。由于这些变化，巧克力的价格可能会上涨更多，"
+    },
+    {
+      "start": 209.36,
+      "end": 214.08,
+      "en": "meaning that chocolate lovers like us could really notice the difference in our bank accounts.",
+      "zh": "这意味着像我们这样的巧克力爱好者可以真正注意到我们银行账户的差异。"
+    },
+    {
+      "start": 214.64,
+      "end": 220,
+      "en": "Reporter Matthew Kenyon asked a chocolate lover on the street if they would pay more for their chocolate.",
+      "zh": "记者马修·凯尼恩（Matthew Kenyon）在街上询问一位巧克力爱好者是否愿意花更多钱购买巧克力。"
+    },
+    {
+      "start": 220,
+      "end": 225.04,
+      "en": "Absolutely, I would do that because I think the normal chocolates are way too cheap.",
+      "zh": "当然，我会这样做，因为我认为普通的巧克力太便宜了。"
+    },
+    {
+      "start": 225.04,
+      "end": 233.6,
+      "en": "Definitely, we have to pay more because the money will go to local people who give them a better life,",
+      "zh": "当然，我们必须付出更多，因为这些钱将流向当地人，让他们过上更好的生活，"
+    },
+    {
+      "start": 233.6,
+      "end": 236.64,
+      "en": "also to tackle deforestation.",
+      "zh": "还要解决森林砍伐问题。"
+    },
+    {
+      "start": 236.64,
+      "end": 241.56,
+      "en": "And he asked another chocolate lover about whether he looks at where the cocoa beans come from.",
+      "zh": "他还询问另一位巧克力爱好者是否关注可可豆的来源。"
+    },
+    {
+      "start": 241.56,
+      "end": 247.32,
+      "en": "For me, personally, absolutely not out of principle, because I want to be producers most",
+      "zh": "对于我个人来说，绝对不是出于原则，因为我最想做制作人"
+    },
+    {
+      "start": 247.32,
+      "end": 249.72,
+      "en": "efficiently, most efficiently as possible.",
+      "zh": "有效地，尽可能最有效地。"
+    },
+    {
+      "start": 249.72,
+      "end": 252.28,
+      "en": "The cost is completely irrelevant, okay.",
+      "zh": "成本完全不重要，好吧。"
+    },
+    {
+      "start": 252.28,
+      "end": 255.64,
+      "en": "But on principle, I want production to be as efficient as possible.",
+      "zh": "但原则上，我希望生产尽可能高效。"
+    },
+    {
+      "start": 255.64,
+      "end": 258.12,
+      "en": "Otherwise, there's a waste of everybody's time.",
+      "zh": "不然就浪费了大家的时间。"
+    },
+    {
+      "start": 258.12,
+      "end": 262.24,
+      "en": "Mixed opinions, it seems, there Becca, whilst one chocolate lover would pay more for",
+      "zh": "贝卡 (Becca) 似乎意见不一，而一位巧克力爱好者则愿意花更多钱购买"
+    },
+    {
+      "start": 262.24,
+      "end": 264.72,
+      "en": "chocolate to support farmers in production.",
+      "zh": "巧克力支持农民生产。"
+    },
+    {
+      "start": 264.72,
+      "end": 269.2,
+      "en": "The other doesn't worry too much about the cost, but says the production process should be as",
+      "zh": "另一个不太担心成本，但说生产过程应该是这样的"
+    },
+    {
+      "start": 269.2,
+      "end": 276.4,
+      "en": "efficient as possible. Okay, time to answer our quiz question. Earlier, I asked you how many tons",
+      "zh": "尽可能高效。好的，是时候回答我们的测验问题了。刚才我问你有多少吨"
+    },
+    {
+      "start": 276.4,
+      "end": 288.04,
+      "en": "of cocoa were imported to Europe in 2023, and you said 500,000 tons. Well, Neil, I'll tell you it is two million tons.",
+      "zh": "2023 年欧洲将进口 50 万吨可可。好吧，尼尔，我告诉你这是两百万吨。"
+    },
+    {
+      "start": 288.04,
+      "end": 292.04,
+      "en": "Wow, well, I was wrong, and that really is a lot.",
+      "zh": "哇，好吧，我错了，而且确实很多。"
+    },
+    {
+      "start": 292.04,
+      "end": 295.88,
+      "en": "Between us, we've probably eaten a few tons already this year.",
+      "zh": "我们今年可能已经吃了几吨了。"
+    },
+    {
+      "start": 295.88,
+      "end": 297.64,
+      "en": "At least, Becca.",
+      "zh": "至少，贝卡。"
+    },
+    {
+      "start": 297.64,
+      "end": 299.64,
+      "en": "I'd be interested to know what kind of chocolate",
+      "zh": "我很想知道什么样的巧克力"
+    },
+    {
+      "start": 299.64,
+      "end": 301.12,
+      "en": "our listeners enjoy.",
+      "zh": "我们的听众喜欢。"
+    },
+    {
+      "start": 301.12,
+      "end": 302.08,
+      "en": "Me too.",
+      "zh": "我也是。"
+    },
+    {
+      "start": 302.08,
+      "end": 303.92,
+      "en": "And whether they would be happy to pay more",
+      "zh": "他们是否愿意支付更多费用"
+    },
+    {
+      "start": 303.92,
+      "end": 309.6,
+      "en": "for their favorite chocolate bar. OK, let's recap some of the vocabulary from this program.",
+      "zh": "他们最喜欢的巧克力棒。好的，让我们回顾一下这个程序中的一些词汇。"
+    },
+    {
+      "start": 309.6,
+      "end": 315.4,
+      "en": "D4istation is the process of cutting down trees. We had co-op, which is a farm owned",
+      "zh": "D4station 是砍伐树木的过程。我们有合作社，这是一个农场拥有的"
+    },
+    {
+      "start": 315.4,
+      "end": 320.72,
+      "en": "by its workers. A social enterprise is a business that wants to help the community.",
+      "zh": "由其工人。社会企业是一家想要帮助社区的企业。"
+    },
+    {
+      "start": 320.72,
+      "end": 325,
+      "en": "To trace something back to something is to find out where something's come from.",
+      "zh": "追溯某物就是找出某物从何而来。"
+    },
+    {
+      "start": 325,
+      "end": 332,
+      "en": "Geolocation is data taken from a device which can show you exactly where a person or thing is.",
+      "zh": "地理位置是从设备获取的数据，可以准确显示人或物的位置。"
+    },
+    {
+      "start": 332,
+      "end": 337,
+      "en": "And finally, remote means that a large distance from places where other people live.",
+      "zh": "最后，偏远意味着距离其他人居住的地方很远。"
+    },
+    {
+      "start": 337,
+      "end": 339,
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟时间又到了。"
+    },
+    {
+      "start": 339,
+      "end": 344,
+      "en": "But if you want to test your knowledge, visit our website, BBCLearningEnglish.com,",
+      "zh": "但如果您想测试您的知识，请访问我们的网站 BBCLearningEnglish.com，"
+    },
+    {
+      "start": 344,
+      "end": 348.84,
+      "en": "where you'll also find a worksheet and quiz for for this episode. Bye, see you next time!",
+      "zh": "您还可以在其中找到本集的工作表和测验。再见，下次再见！"
+    },
+    {
+      "start": 348.84,
+      "end": 349.36,
+      "en": "Bye!",
+      "zh": "再见！"
+    }
+  ]
+}

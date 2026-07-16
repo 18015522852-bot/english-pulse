@@ -1,0 +1,425 @@
+{
+  "text": " I didn't grow up with money, but I hit the lottery because I had my mom. She thought I could do anything. I'd become a waitress, a home healthy, and a nurse. Since she's passed, I found myself still thinking. What would mom say? What would she say if she knew I ran COVID testing at one of the hardest hit hospitals in the country? And what would she say if she knew the president of the United States? Her could hear me. Wanted to hear about it. I understand your mom was ill. It took care of your mom. For many, many, many years, I actually have her here with me because I know she's present, but I have a photo of her behind us. But, yeah, I can see her. Yes, I can see her. I think I can see her. I can see her. I think I can see her. I'm not sure what I'm doing. I still do. I still do. What do you think is the most important thing that I should be doing with regard to COVID right now? It's what's on the front of my mind. It would make me the proudest right now is to see that everyone who wants a vaccine is able to get one. We've gone out and we've now signed contracts for 600 million doses by the middle of the summer. Tell me what you'd do at the hospital. Do you have any mass vaccination capacity? I'm very proud to say that we're able to vaccinate the community hundreds and hundreds of people a day. We've vaccinated now, I think, about 10,000 people. You know, it might seem like a small task, but it is a huge big task. Gigantic. We really want the president to make sure that we have the resources we need to keep this horrible disease contained. I've asked the Congress to pass this thing called American Rescue Plan, which puts $160 billion to help you and other frontline workers to make sure you have the supplies, the testing equipment, the vaccines, the ability to distribute the axes quickly and also provide it $350 billion for emergency. supplies, the testing equipment, the vaccines, the ability to distribute the vaccines quickly and also provide it $350 billion for emergency funding to state and local. The proudest moment was working as a team here. The team work that we have now is so incredible. We've never failed at getting anything important done in America when we've done it together. People are starting to come together now. I hope if you ever gonna be down and washing the way. I mean it's sincerely now. Let us know. I'd love to see you in the White House. Wow, thank you so much. That's just the flat invitation. You're doing God's work. Thank you so much. Thank you. Before I let you know. Absolutely. I hope you're looking for your fl day. Alright, thank you.",
+  "chunks": [
+    {
+      "timestamp": [
+        0,
+        6.68
+      ],
+      "text": " I didn't grow up with money, but I hit the lottery because I had my mom."
+    },
+    {
+      "timestamp": [
+        6.68,
+        9
+      ],
+      "text": " She thought I could do anything."
+    },
+    {
+      "timestamp": [
+        9,
+        14.88
+      ],
+      "text": " I'd become a waitress, a home healthy, and a nurse."
+    },
+    {
+      "timestamp": [
+        14.88,
+        18.4
+      ],
+      "text": " Since she's passed, I found myself still thinking."
+    },
+    {
+      "timestamp": [
+        18.4,
+        20.2
+      ],
+      "text": " What would mom say?"
+    },
+    {
+      "timestamp": [
+        20.2,
+        27.34
+      ],
+      "text": " What would she say if she knew I ran COVID testing at one of the hardest hit hospitals in the country?"
+    },
+    {
+      "timestamp": [
+        28.68,
+        33.34
+      ],
+      "text": " And what would she say if she knew the president of the United States?"
+    },
+    {
+      "timestamp": [
+        33.34,
+        34.52
+      ],
+      "text": " Her could hear me."
+    },
+    {
+      "timestamp": [
+        35.36,
+        36.74
+      ],
+      "text": " Wanted to hear about it."
+    },
+    {
+      "timestamp": [
+        39.62,
+        41.64
+      ],
+      "text": " I understand your mom was ill."
+    },
+    {
+      "timestamp": [
+        42.4,
+        43.38
+      ],
+      "text": " It took care of your mom."
+    },
+    {
+      "timestamp": [
+        43.5,
+        45.28
+      ],
+      "text": " For many, many, many years,"
+    },
+    {
+      "timestamp": [
+        45.28,
+        47.88
+      ],
+      "text": " I actually have her here with me"
+    },
+    {
+      "timestamp": [
+        47.88,
+        49.44
+      ],
+      "text": " because I know she's present,"
+    },
+    {
+      "timestamp": [
+        49.44,
+        51.74
+      ],
+      "text": " but I have a photo of her behind us."
+    },
+    {
+      "timestamp": [
+        51.74,
+        53.8
+      ],
+      "text": " But, yeah, I can see her."
+    },
+    {
+      "timestamp": [
+        53.8,
+        55.32
+      ],
+      "text": " Yes, I can see her."
+    },
+    {
+      "timestamp": [
+        55.32,
+        56.16
+      ],
+      "text": " I think I can see her."
+    },
+    {
+      "timestamp": [
+        56.16,
+        57
+      ],
+      "text": " I can see her."
+    },
+    {
+      "timestamp": [
+        57,
+        57.84
+      ],
+      "text": " I think I can see her."
+    },
+    {
+      "timestamp": [
+        57.84,
+        58.68
+      ],
+      "text": " I'm not sure what I'm doing."
+    },
+    {
+      "timestamp": [
+        58.68,
+        59.52
+      ],
+      "text": " I still do."
+    },
+    {
+      "timestamp": [
+        59.52,
+        60.36
+      ],
+      "text": " I still do."
+    },
+    {
+      "timestamp": [
+        60.36,
+        63.84
+      ],
+      "text": " What do you think is the most important thing"
+    },
+    {
+      "timestamp": [
+        63.84,
+        66.48
+      ],
+      "text": " that I should be doing with regard to COVID right now?"
+    },
+    {
+      "timestamp": [
+        66.48,
+        70.48
+      ],
+      "text": " It's what's on the front of my mind. It would make me the proudest right now"
+    },
+    {
+      "timestamp": [
+        70.48,
+        74.48
+      ],
+      "text": " is to see that everyone who wants a vaccine is able to get one."
+    },
+    {
+      "timestamp": [
+        74.48,
+        82.24
+      ],
+      "text": " We've gone out and we've now signed contracts for 600 million doses by the middle of the summer."
+    },
+    {
+      "timestamp": [
+        82.24,
+        86.88
+      ],
+      "text": " Tell me what you'd do at the hospital. Do you have any mass vaccination capacity?"
+    },
+    {
+      "timestamp": [
+        86.88,
+        89.94
+      ],
+      "text": " I'm very proud to say that we're able to vaccinate"
+    },
+    {
+      "timestamp": [
+        89.94,
+        93.24
+      ],
+      "text": " the community hundreds and hundreds of people a day."
+    },
+    {
+      "timestamp": [
+        93.24,
+        97.56
+      ],
+      "text": " We've vaccinated now, I think, about 10,000 people."
+    },
+    {
+      "timestamp": [
+        97.56,
+        99.28
+      ],
+      "text": " You know, it might seem like a small task,"
+    },
+    {
+      "timestamp": [
+        99.28,
+        101.52
+      ],
+      "text": " but it is a huge big task."
+    },
+    {
+      "timestamp": [
+        101.52,
+        102.52
+      ],
+      "text": " Gigantic."
+    },
+    {
+      "timestamp": [
+        102.52,
+        104.76
+      ],
+      "text": " We really want the president to make sure"
+    },
+    {
+      "timestamp": [
+        104.76,
+        105.6
+      ],
+      "text": " that we have the"
+    },
+    {
+      "timestamp": [
+        105.6,
+        110.72
+      ],
+      "text": " resources we need to keep this horrible disease contained. I've asked the"
+    },
+    {
+      "timestamp": [
+        110.72,
+        115.6
+      ],
+      "text": " Congress to pass this thing called American Rescue Plan, which puts $160"
+    },
+    {
+      "timestamp": [
+        115.6,
+        119.72
+      ],
+      "text": " billion to help you and other frontline workers to make sure you have the"
+    },
+    {
+      "timestamp": [
+        119.72,
+        124.96
+      ],
+      "text": " supplies, the testing equipment, the vaccines, the ability to distribute the"
+    },
+    {
+      "timestamp": [
+        124.96,
+        125.92
+      ],
+      "text": " axes quickly and also provide it $350 billion for emergency. supplies, the testing equipment, the vaccines, the ability to distribute the vaccines quickly"
+    },
+    {
+      "timestamp": [
+        125.92,
+        131.84
+      ],
+      "text": " and also provide it $350 billion for emergency funding to state and local."
+    },
+    {
+      "timestamp": [
+        131.84,
+        135.08
+      ],
+      "text": " The proudest moment was working as a team here."
+    },
+    {
+      "timestamp": [
+        135.08,
+        138.12
+      ],
+      "text": " The team work that we have now is so incredible."
+    },
+    {
+      "timestamp": [
+        138.12,
+        144.56
+      ],
+      "text": " We've never failed at getting anything important done in America when we've done it together."
+    },
+    {
+      "timestamp": [
+        144.56,
+        146
+      ],
+      "text": " People are starting to come together now."
+    },
+    {
+      "timestamp": [
+        146,
+        149
+      ],
+      "text": " I hope if you ever gonna be down and washing the way."
+    },
+    {
+      "timestamp": [
+        149,
+        150
+      ],
+      "text": " I mean it's sincerely now."
+    },
+    {
+      "timestamp": [
+        150,
+        152
+      ],
+      "text": " Let us know. I'd love to see you in the White House."
+    },
+    {
+      "timestamp": [
+        152,
+        154
+      ],
+      "text": " Wow, thank you so much."
+    },
+    {
+      "timestamp": [
+        154,
+        156
+      ],
+      "text": " That's just the flat invitation."
+    },
+    {
+      "timestamp": [
+        156,
+        158
+      ],
+      "text": " You're doing God's work."
+    },
+    {
+      "timestamp": [
+        158,
+        159
+      ],
+      "text": " Thank you so much."
+    },
+    {
+      "timestamp": [
+        159,
+        160
+      ],
+      "text": " Thank you."
+    },
+    {
+      "timestamp": [
+        160,
+        161
+      ],
+      "text": " Before I let you know."
+    },
+    {
+      "timestamp": [
+        161,
+        162
+      ],
+      "text": " Absolutely."
+    },
+    {
+      "timestamp": [
+        162,
+        145.62
+      ],
+      "text": " I hope you're looking for your fl"
+    },
+    {
+      "timestamp": [
+        145.62,
+        163
+      ],
+      "text": " day."
+    },
+    {
+      "timestamp": [
+        163,
+        165
+      ],
+      "text": " Alright, thank you."
+    }
+  ]
+}

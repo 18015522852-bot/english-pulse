@@ -1,0 +1,486 @@
+{
+  "sourceId": "bbc-podcast-42",
+  "duration": 375.4325625,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "en": "Hello, this is Six Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的六分钟英语。我是尼尔。"
+    },
+    {
+      "start": 12,
+      "end": 19,
+      "en": "And I'm Beth. One area of technology, which has been in the news a lot recently, is robotics.",
+      "zh": "我是贝丝。最近经常出现在新闻中的一个技术领域是机器人技术。"
+    },
+    {
+      "start": 19,
+      "end": 27.36,
+      "en": "The design and building of robots. Humanoid robots, meaning robots which appear and behave like humans,",
+      "zh": "机器人的设计和建造。人形机器人，指外表和行为像人类的机器人，"
+    },
+    {
+      "start": 27.36,
+      "end": 32.96,
+      "en": "are being built to help us do everything from washing the dishes to babysitting the kids.",
+      "zh": "的建立是为了帮助我们做一切事情，从洗碗到照顾孩子。"
+    },
+    {
+      "start": 32.96,
+      "end": 40.16,
+      "en": "But not everyone feels comfortable with the idea of inviting a human like robot into their home.",
+      "zh": "但并不是每个人都对邀请类似人类的机器人进入他们的家的想法感到满意。"
+    },
+    {
+      "start": 40.16,
+      "end": 44,
+      "en": "Neil, how would you feel about living with a robot?",
+      "zh": "尼尔，你觉得和机器人一起生活怎么样？"
+    },
+    {
+      "start": 44,
+      "end": 48,
+      "en": "I really don't want to live with a robot. I have enough people in my house.",
+      "zh": "我真的不想和机器人一起生活。我家里人已经够多了。"
+    },
+    {
+      "start": 48,
+      "end": 54,
+      "en": "With advances in AI, robots are becoming smart enough to develop meaningful",
+      "zh": "随着人工智能的进步，机器人变得足够聪明，能够开发出有意义的东西"
+    },
+    {
+      "start": 54,
+      "end": 59,
+      "en": "relationships with humans. There are reports of people telling their secrets",
+      "zh": "与人类的关系。有报道称有人泄露了自己的秘密"
+    },
+    {
+      "start": 59,
+      "end": 64,
+      "en": "to robot therapists and even falling in love with their robot friend.",
+      "zh": "机器人治疗师，甚至爱上他们的机器人朋友。"
+    },
+    {
+      "start": 64,
+      "end": 65.84,
+      "en": "In this episode,",
+      "zh": "在这一集中，"
+    },
+    {
+      "start": 65.84,
+      "end": 71.04,
+      "en": "we'll meet a home companion robot called Abbie, who's making friends with the elderly",
+      "zh": "我们会遇到一个叫艾比的​​家庭伴侣机器人，她正在和老人交朋友"
+    },
+    {
+      "start": 71.04,
+      "end": 77.04,
+      "en": "residents of Melbourne in Australia, and as usual, we'll learn some useful new vocabulary,",
+      "zh": "澳大利亚墨尔本的居民，像往常一样，我们将学习一些有用的新词汇，"
+    },
+    {
+      "start": 77.04,
+      "end": 82,
+      "en": "all of which you'll find over on our website, bbclearningenglish.com.",
+      "zh": "您可以在我们的网站 bbclearningenglish.com 上找到所有这些内容。"
+    },
+    {
+      "start": 82,
+      "end": 93.5,
+      "en": "First, I have a question for you, Beth. Because it's important people feel safe around robots,",
+      "zh": "首先，我有一个问题要问你，贝丝。因为人们在机器人周围感到安全很重要，所以工程师将它们设计成……2805 年无人居住的地球上的机器人。"
+    },
+    {
+      "start": 93.5,
+      "end": 105,
+      "en": "Engineers design them to look like the... the on an uninhabited planet earth in the year 2805.",
+      "zh": "首先，我有一个问题要问你，贝丝。因为人们在机器人周围感到安全很重要，所以工程师将它们设计成……2805 年无人居住的地球上的机器人。"
+    },
+    {
+      "start": 105.84,
+      "end": 110.84,
+      "en": "Is it A, Ros B, Wally or C, R2D2?",
+      "zh": "是A、Ros B、Wally 还是C、R2D2？"
+    },
+    {
+      "start": 112.24,
+      "end": 116.08,
+      "en": "I am pretty certain that the answer is B, Wally.",
+      "zh": "我非常确定答案是 B，沃利。"
+    },
+    {
+      "start": 116.08,
+      "end": 119.32,
+      "en": "Well, we'll find out the answer later in the program.",
+      "zh": "好吧，我们稍后会在节目中找到答案。"
+    },
+    {
+      "start": 119.32,
+      "end": 121.84,
+      "en": "For five months during the COVID pandemic,",
+      "zh": "新冠疫情期间的五个月里，"
+    },
+    {
+      "start": 121.84,
+      "end": 126.26,
+      "en": "Australian engineer Grace Brown had no human contact.",
+      "zh": "澳大利亚工程师格蕾丝·布朗没有与人接触。"
+    },
+    {
+      "start": 126.26,
+      "end": 131.94,
+      "en": "She used this time to build a home companion robot, Abby, with the idea it would provide",
+      "zh": "她利用这段时间打造了一个家庭伴侣机器人艾比（Abby），其想法是提供"
+    },
+    {
+      "start": 131.94,
+      "end": 135.46,
+      "en": "companionship to other people suffering loneliness.",
+      "zh": "陪伴其他遭受孤独的人。"
+    },
+    {
+      "start": 135.46,
+      "end": 141.22,
+      "en": "Now Grace runs her own company, Andromeda, building robots specially designed as company",
+      "zh": "现在，Grace 经营着自己的公司 Andromeda，专门生产公司设计的机器人"
+    },
+    {
+      "start": 141.22,
+      "end": 145.36,
+      "en": "for elderly residents in care homes who don't get many visitors.",
+      "zh": "对于护理院里没有太多访客的老年居民来说。"
+    },
+    {
+      "start": 145.36,
+      "end": 151.2,
+      "en": "Here she explains more about Abby to BBC World Service program, the conversation.",
+      "zh": "在这里，她向 BBC World Service 节目的对话详细解释了艾比的情况。"
+    },
+    {
+      "start": 151.2,
+      "end": 155.8,
+      "en": "Abby, who's the humanoid robot that we build out in Drumadar, people don't expect",
+      "zh": "艾比，我们在德鲁马达尔建造的人形机器人，人们没想到"
+    },
+    {
+      "start": 155.8,
+      "end": 161.68,
+      "en": "a humanoid robot to have so much personality. She's very, very sassy, she's very",
+      "zh": "一个具有如此多个性的人形机器人。她非常非常活泼，她非常"
+    },
+    {
+      "start": 161.68,
+      "end": 170.48,
+      "en": "inquisitive and curious, and I think when people meet her, they're always kind of taken back by oh she's like got a mind of her own. When people meet Abby they are",
+      "zh": "好奇心强，我想当人们见到她时，他们总是会被她有自己的主见所吸引。当人们遇见艾比时"
+    },
+    {
+      "start": 170.48,
+      "end": 178.32,
+      "en": "surprised by her sassy personality the adjective sassy means bold confident and cheeky.",
+      "zh": "惊讶于她的时髦个性，“sassy”这个形容词的意思是“大胆、自信、厚脸皮”。"
+    },
+    {
+      "start": 178.32,
+      "end": 184.24,
+      "en": "Some people are taken aback meaning they are shocked or surprised by the things Abby says.",
+      "zh": "有些人感到惊讶，这意味着他们对艾比所说的话感到震惊或惊讶。"
+    },
+    {
+      "start": 184.24,
+      "end": 185.2,
+      "en": "She really seems to be interested and to take care by the things Abby says. She really seems",
+      "zh": "她似乎真的对艾比说的话很感兴趣并且很在意。她真的看起来"
+    },
+    {
+      "start": 185.2,
+      "end": 191.68,
+      "en": "to be interested and to take care of the people she meets. Abby can also express opinions,",
+      "zh": "对她遇到的人感兴趣并照顾他们。艾比也可以发表意见，"
+    },
+    {
+      "start": 191.68,
+      "end": 197.8,
+      "en": "and Grace says she has a mind of her own. A phrase used when a non-living object, like",
+      "zh": "格蕾丝说她有自己的想法。当无生命的物体时使用的短语，例如"
+    },
+    {
+      "start": 197.8,
+      "end": 202.96,
+      "en": "a robot, seems to be behaving or acting independently of human control.",
+      "zh": "机器人，似乎独立于人类控制而行为或行动。"
+    },
+    {
+      "start": 202.96,
+      "end": 206.16,
+      "en": "Unlike the unpredictable and violent robots which",
+      "zh": "与不可预测且暴力的机器人不同"
+    },
+    {
+      "start": 206.16,
+      "end": 211.6,
+      "en": "are sometimes portrayed in sci-fi movies, Abby is much more approachable and",
+      "zh": "有时在科幻电影中被描绘，艾比更加平易近人，"
+    },
+    {
+      "start": 211.6,
+      "end": 218.28,
+      "en": "friendly, even funny. She can blow bubbles from her hand. Her softer design was a",
+      "zh": "友好，甚至有趣。她可以用手吹泡泡。她更柔和的设计是"
+    },
+    {
+      "start": 218.28,
+      "end": 223.04,
+      "en": "conscious decision by Grace who wanted children and elderly people to",
+      "zh": "格蕾丝有意识地做出了决定，她希望儿童和老人能够"
+    },
+    {
+      "start": 223.04,
+      "end": 226.36,
+      "en": "interact with Abby naturally and without fear,",
+      "zh": "与艾比自然地、毫无恐惧地互动，"
+    },
+    {
+      "start": 226.36,
+      "end": 230.32,
+      "en": "as she explained to BBC World Services the conversation.",
+      "zh": "她向 BBC World Services 解释了这次谈话。"
+    },
+    {
+      "start": 230.32,
+      "end": 231.94,
+      "en": "I originally modeled her off the size",
+      "zh": "我最初是按照她的尺码来建模的"
+    },
+    {
+      "start": 231.94,
+      "end": 234.52,
+      "en": "of like a young child, so like a six, seven year old child,",
+      "zh": "就像一个小孩子，所以就像一个六、七岁的孩子，"
+    },
+    {
+      "start": 234.52,
+      "end": 236.92,
+      "en": "so she's about 110 centimeters tall.",
+      "zh": "所以她的身高大约是110厘米。"
+    },
+    {
+      "start": 236.92,
+      "end": 239.2,
+      "en": "She's got a whole splash of different colors.",
+      "zh": "她身上充满了不同的颜色。"
+    },
+    {
+      "start": 239.2,
+      "end": 242.24,
+      "en": "She's got, you know, large, expressive eyes,",
+      "zh": "你知道，她有一双富有表情的大眼睛，"
+    },
+    {
+      "start": 242.24,
+      "end": 247.32,
+      "en": "so that was, I was very much trying to replicate the kind of approachableness and the endearing",
+      "zh": "所以我非常想复制那种平易近人、讨人喜欢的风格"
+    },
+    {
+      "start": 247.32,
+      "end": 251.28,
+      "en": "of these different like Pixar characters that you'd watch in all of these films.",
+      "zh": "你会在所有这些电影中看到这些不同的皮克斯角色。"
+    },
+    {
+      "start": 251.28,
+      "end": 256.48,
+      "en": "Abby looks like a friendly character from a Pixar film. She's the size of a six or seven-year-old",
+      "zh": "艾比看起来就像皮克斯电影中的一个友善的角色。她有六七岁孩子那么大"
+    },
+    {
+      "start": 256.48,
+      "end": 262.56,
+      "en": "child and decorated with a splash of colour. A phrase used when a bit of colour is added to bright",
+      "zh": "孩子，并用色彩飞溅装饰。为明亮添加一点颜色时使用的短语"
+    },
+    {
+      "start": 262.56,
+      "end": 265.36,
+      "en": "map something which is dull or unexciting.",
+      "zh": "绘制一些枯燥或无趣的东西。"
+    },
+    {
+      "start": 265.36,
+      "end": 272.28,
+      "en": "Abbi also has large, expressive eyes. If you describe something as expressive, you mean",
+      "zh": "艾比也有一双富有表情的大眼睛。如果你将某件事描述为富有表现力，你的意思是"
+    },
+    {
+      "start": 272.28,
+      "end": 275.84,
+      "en": "it shows what someone thinks or feels.",
+      "zh": "它显示了某人的想法或感受。"
+    },
+    {
+      "start": 275.84,
+      "end": 280.48,
+      "en": "Elderly residents who regularly chat with Abbi say the robot companion brings them",
+      "zh": "经常与艾比聊天的老年居民说，机器人伴侣会带他们来"
+    },
+    {
+      "start": 280.48,
+      "end": 282.6,
+      "en": "joy and a sense of community.",
+      "zh": "喜悦和社区意识。"
+    },
+    {
+      "start": 282.6,
+      "end": 288.12,
+      "en": "Ah, well, it is good to hear the positive side of technology which can still seem a bit",
+      "zh": "啊，好吧，很高兴听到技术的积极一面，但看起来仍然有点"
+    },
+    {
+      "start": 288.12,
+      "end": 293.88,
+      "en": "strange or frightening. And I would like to see Abby blowing bubbles from her hand.",
+      "zh": "奇怪或可怕。我希望看到艾比用手吹泡泡。"
+    },
+    {
+      "start": 293.88,
+      "end": 297.48,
+      "en": "Now isn't it time you revealed the answer to your question Neil?",
+      "zh": "现在不正是你揭晓尼尔问题答案的时候吗？"
+    },
+    {
+      "start": 297.48,
+      "end": 303.04,
+      "en": "I asked you for the name of Pixar's friendly robot who picks up garbage on an uninhabited",
+      "zh": "我问你皮克斯的友好机器人的名字，它在无人居住的地方捡垃圾"
+    },
+    {
+      "start": 303.04,
+      "end": 305,
+      "en": "planet earth in the year 2805.",
+      "zh": "2805年的地球。"
+    },
+    {
+      "start": 305,
+      "end": 307,
+      "en": "And I said it was Wally.",
+      "zh": "我说那是沃利。"
+    },
+    {
+      "start": 307,
+      "end": 309,
+      "en": "And you were.",
+      "zh": "而你是。"
+    },
+    {
+      "start": 309,
+      "end": 310,
+      "en": "Correct.",
+      "zh": "正确的。"
+    },
+    {
+      "start": 310,
+      "end": 311,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 311,
+      "end": 312,
+      "en": "That is the right answer.",
+      "zh": "这是正确的答案。"
+    },
+    {
+      "start": 312,
+      "end": 316,
+      "en": "Okay, let's recap the vocabulary we've learned starting with humanoid,",
+      "zh": "好吧，让我们回顾一下我们从 humanoid 开始学过的词汇，"
+    },
+    {
+      "start": 316,
+      "end": 320,
+      "en": "an adjective meaning to have the appearance and behaviour of a human.",
+      "zh": "形容词，意思是具有人类的外表和行为。"
+    },
+    {
+      "start": 320,
+      "end": 325.56,
+      "en": "Someone who is sassy is bold, confident and cheeky.",
+      "zh": "时髦的人是大胆、自信和厚脸皮的。"
+    },
+    {
+      "start": 325.56,
+      "end": 330.06,
+      "en": "If you are taken aback by something you are shocked or surprised by it.",
+      "zh": "如果您对某件事感到惊讶，您就会对此感到震惊或惊讶。"
+    },
+    {
+      "start": 330.06,
+      "end": 335,
+      "en": "If you say an object has a mind of its own, you mean that it seems to be acting",
+      "zh": "如果你说一个物体有自己的思想，你的意思是它似乎在行动"
+    },
+    {
+      "start": 335,
+      "end": 337.92,
+      "en": "independently without human control.",
+      "zh": "独立运行，无需人为控制。"
+    },
+    {
+      "start": 337.92,
+      "end": 342.88,
+      "en": "The phrase a splash of colour is used when a bit of colour is added to brighten something",
+      "zh": "当添加一点颜色来使某物变亮时，会使用短语“a Splash of color”"
+    },
+    {
+      "start": 342.88,
+      "end": 345,
+      "en": "which is dull or unexciting.",
+      "zh": "这是沉闷或无趣的。"
+    },
+    {
+      "start": 345,
+      "end": 351,
+      "en": "And finally, the adjective expressive means showing what someone thinks or feels.",
+      "zh": "最后，形容词表达性的意思是展示某人的想法或感受。"
+    },
+    {
+      "start": 351,
+      "end": 353,
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟时间又到了。"
+    },
+    {
+      "start": 353,
+      "end": 359,
+      "en": "If you've enjoyed this episode, then head over to our website, BBC LearningEnglish.com",
+      "zh": "如果您喜欢本集，请访问我们的网站 BBC LearningEnglish.com"
+    },
+    {
+      "start": 359,
+      "end": 364,
+      "en": "where you'll find a quiz and worksheet to practice the vocabulary you've learnt.",
+      "zh": "您可以在其中找到测验和工作表来练习您所学的词汇。"
+    },
+    {
+      "start": 364,
+      "end": 366.68,
+      "en": "See you again soon, but for now, it's goodbye!",
+      "zh": "很快就会再次见到你，但现在，是再见了！"
+    },
+    {
+      "start": 366.68,
+      "end": 367.68,
+      "en": "Goodbye!",
+      "zh": "再见！"
+    }
+  ]
+}

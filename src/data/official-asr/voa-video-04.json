@@ -1,0 +1,402 @@
+{
+  "sourceId": "voa-video-04",
+  "duration": 300.0715,
+  "captions": [
+    {
+      "start": 0,
+      "end": 15,
+      "en": "Music",
+      "zh": "音乐"
+    },
+    {
+      "start": 15,
+      "end": 21,
+      "en": "Hi, hi, we are here. Hi Anna, hi Marcia. Hi. How are you?",
+      "zh": "嗨，嗨，我们在这里。嗨安娜，嗨玛西娅。你好。你好吗？"
+    },
+    {
+      "start": 21,
+      "end": 25.64,
+      "en": "How are you too? I am great. You know, Pete, I am new to DC.",
+      "zh": "你也好吗？我很棒。你知道，皮特，我是华盛顿特区的新人。"
+    },
+    {
+      "start": 25.64,
+      "end": 29.16,
+      "en": "The city is big.",
+      "zh": "城市很大。"
+    },
+    {
+      "start": 29.16,
+      "end": 33.16,
+      "en": "Yeah, but you learn a little more every day.",
+      "zh": "是的，但是你每天都会多学一点。"
+    },
+    {
+      "start": 33.16,
+      "end": 34.36,
+      "en": "How's the new apartment?",
+      "zh": "新公寓怎么样？"
+    },
+    {
+      "start": 34.36,
+      "end": 36.68,
+      "en": "The new apartment is great.",
+      "zh": "新公寓很棒。"
+    },
+    {
+      "start": 36.68,
+      "end": 38.6,
+      "en": "Let's get coffee.",
+      "zh": "我们去喝咖啡吧。"
+    },
+    {
+      "start": 38.6,
+      "end": 39.8,
+      "en": "Oh, no.",
+      "zh": "哦，没有。"
+    },
+    {
+      "start": 39.8,
+      "end": 41.88,
+      "en": "Do you have a pen?",
+      "zh": "你有笔吗？"
+    },
+    {
+      "start": 41.88,
+      "end": 42.64,
+      "en": "Yes.",
+      "zh": "有。"
+    },
+    {
+      "start": 42.64,
+      "end": 45,
+      "en": "I have a pen in my bag.",
+      "zh": "我包里有一支笔。"
+    },
+    {
+      "start": 45,
+      "end": 47,
+      "en": "I have a...",
+      "zh": "我有一支..."
+    },
+    {
+      "start": 53,
+      "end": 55,
+      "en": "It is not a pen.",
+      "zh": "这不是一支笔。"
+    },
+    {
+      "start": 55,
+      "end": 57,
+      "en": "It is a book.",
+      "zh": "它是一本书。"
+    },
+    {
+      "start": 57,
+      "end": 59,
+      "en": "It is a big book.",
+      "zh": "这是一本大书。"
+    },
+    {
+      "start": 59,
+      "end": 61,
+      "en": "Yes, yes it is, Pete.",
+      "zh": "是的，是的，皮特。"
+    },
+    {
+      "start": 61,
+      "end": 63,
+      "en": "I know I have a pen though.",
+      "zh": "我知道我有一支笔。"
+    },
+    {
+      "start": 63,
+      "end": 67,
+      "en": "I have a pen though.",
+      "zh": "我有一支笔。"
+    },
+    {
+      "start": 69,
+      "end": 78,
+      "en": "I have a...",
+      "zh": "我有一支..."
+    },
+    {
+      "start": 80,
+      "end": 81,
+      "en": "It is not a pen, Anna.",
+      "zh": "这不是一支笔，安娜。"
+    },
+    {
+      "start": 82,
+      "end": 84,
+      "en": "A toy? I have a...",
+      "zh": "一个玩具？我有一个..."
+    },
+    {
+      "start": 86,
+      "end": 88,
+      "en": "And it is a pillow.",
+      "zh": "它是一个枕头。"
+    },
+    {
+      "start": 91,
+      "end": 93,
+      "en": "Do you have a pen?",
+      "zh": "你有钢笔吗？"
+    },
+    {
+      "start": 93,
+      "end": 95,
+      "en": "Yes, I have a pen.",
+      "zh": "是的，我有钢笔。"
+    },
+    {
+      "start": 95,
+      "end": 114,
+      "en": "Now you try it. Peeat, Marsha, I know I have a pen.",
+      "zh": "现在你试试。皮特，玛莎，我知道我有一支笔。"
+    },
+    {
+      "start": 114,
+      "end": 122.84,
+      "en": "Anna, it is a man.",
+      "zh": "安娜，它是一个男人。"
+    },
+    {
+      "start": 122.84,
+      "end": 126,
+      "en": "Why do you have a map of the world?",
+      "zh": "你为什么有世界地图？"
+    },
+    {
+      "start": 126,
+      "end": 127,
+      "en": "Pete Marsha.",
+      "zh": "皮特·玛莎。"
+    },
+    {
+      "start": 127,
+      "end": 131,
+      "en": "Now, I know I have a pen.",
+      "zh": "现在，我知道我有一支笔。"
+    },
+    {
+      "start": 135,
+      "end": 136,
+      "en": "Pen.",
+      "zh": "笔。"
+    },
+    {
+      "start": 138,
+      "end": 139,
+      "en": "Now you have a lamp.",
+      "zh": "现在你有一盏灯。"
+    },
+    {
+      "start": 147,
+      "end": 150,
+      "en": "It is not a pen. It is a map.",
+      "zh": "它不是一支笔。这是一张地图。"
+    },
+    {
+      "start": 150,
+      "end": 154,
+      "en": "Now you try it.",
+      "zh": "现在你试试吧。"
+    },
+    {
+      "start": 154,
+      "end": 164,
+      "en": "Hana, hana!",
+      "zh": "哈娜，哈娜！"
+    },
+    {
+      "start": 164,
+      "end": 167,
+      "en": "I have a pen.",
+      "zh": "我有一支笔。"
+    },
+    {
+      "start": 167,
+      "end": 175,
+      "en": "Let's get coffee.",
+      "zh": "我们去喝咖啡吧。"
+    },
+    {
+      "start": 175,
+      "end": 184,
+      "en": "Hi, hi.",
+      "zh": "嗨，嗨。"
+    },
+    {
+      "start": 184,
+      "end": 185.6,
+      "en": "We are here. Hi, Anna. Hi, we are here.",
+      "zh": "我们在这里。嗨，安娜。嗨，我们在这里。"
+    },
+    {
+      "start": 185.6,
+      "end": 187.6,
+      "en": "Hi Anna, hi Marcia.",
+      "zh": "嗨，安娜，嗨，玛西娅。"
+    },
+    {
+      "start": 187.6,
+      "end": 188.6,
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "start": 188.6,
+      "end": 190,
+      "en": "How are you, too?",
+      "zh": "你也好吗？"
+    },
+    {
+      "start": 190,
+      "end": 191.68,
+      "en": "I am great.",
+      "zh": "我很棒。"
+    },
+    {
+      "start": 191.68,
+      "end": 193.92,
+      "en": "You know Pete, I am new to DC.",
+      "zh": "你知道皮特，我是华盛顿的新人。"
+    },
+    {
+      "start": 193.92,
+      "end": 197.4,
+      "en": "The city is big.",
+      "zh": "这座城市很大。"
+    },
+    {
+      "start": 197.4,
+      "end": 201.44,
+      "en": "Yeah, but you learn a little more every day.",
+      "zh": "是的，但你每天都会学到更多东西。"
+    },
+    {
+      "start": 201.44,
+      "end": 202.68,
+      "en": "How's the new apartment?",
+      "zh": "新公寓怎么样？"
+    },
+    {
+      "start": 202.68,
+      "end": 205.1,
+      "en": "The new apartment is great.",
+      "zh": "新公寓很棒。"
+    },
+    {
+      "start": 205.1,
+      "end": 206.8,
+      "en": "Let's get coffee.",
+      "zh": "我们喝咖啡吧。"
+    },
+    {
+      "start": 206.8,
+      "end": 210.2,
+      "en": "Anna, do you have a pen?",
+      "zh": "安娜，你有咖啡吗？笔？"
+    },
+    {
+      "start": 210.2,
+      "end": 213.4,
+      "en": "Yes, I have a pen in my bag.",
+      "zh": "是的，我包里有一支笔。"
+    },
+    {
+      "start": 213.4,
+      "end": 215.2,
+      "en": "I have a...",
+      "zh": "我有一支..."
+    },
+    {
+      "start": 221.2,
+      "end": 223.7,
+      "en": "It is not a pen.",
+      "zh": "这不是一支笔。"
+    },
+    {
+      "start": 223.7,
+      "end": 227.68,
+      "en": "It is a book. It is a big book.",
+      "zh": "它是一本书。这是一本大书。"
+    },
+    {
+      "start": 227.68,
+      "end": 235.36,
+      "en": "Yes, yes it is Pete. I know I have a pen though.",
+      "zh": "是的，是的，这是皮特。不过我知道我有一支笔。"
+    },
+    {
+      "start": 235.36,
+      "end": 240.6,
+      "en": "I have a...",
+      "zh": "我有一支..."
+    },
+    {
+      "start": 240.6,
+      "end": 246,
+      "en": "Ah!",
+      "zh": "啊！"
+    },
+    {
+      "start": 249,
+      "end": 250,
+      "en": "It is not a pin, Anna. A toy?",
+      "zh": "这不是一根别针，安娜。玩具？"
+    },
+    {
+      "start": 250,
+      "end": 252,
+      "en": "I have a...",
+      "zh": "我有一个..."
+    },
+    {
+      "start": 254,
+      "end": 257,
+      "en": "And it is a pillow.",
+      "zh": "它是一个枕头。"
+    },
+    {
+      "start": 259,
+      "end": 263,
+      "en": "Pete, Marsha, I know I have a pin.",
+      "zh": "皮特，玛莎，我知道我有一个别针。"
+    },
+    {
+      "start": 265.36,
+      "end": 268.36,
+      "en": "Anna. It is a Mac.",
+      "zh": "安娜。它是一台 Mac。"
+    },
+    {
+      "start": 272.96,
+      "end": 276.2,
+      "en": "Why do you have a map of the world?",
+      "zh": "为什么你有世界地图？"
+    },
+    {
+      "start": 276.2,
+      "end": 281.2,
+      "en": "Pete, Marsha, now I know I have a pen.",
+      "zh": "皮特，玛莎，现在我知道我有一支笔。"
+    },
+    {
+      "start": 287,
+      "end": 292,
+      "en": "And now you have a lamp. I have a pen.",
+      "zh": "现在你有一盏灯。我有一支笔。"
+    },
+    {
+      "start": 292,
+      "end": 295,
+      "en": "Let's get coffee.",
+      "zh": "我们去喝咖啡吧。"
+    }
+  ]
+}

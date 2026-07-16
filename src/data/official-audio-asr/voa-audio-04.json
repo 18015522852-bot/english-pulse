@@ -1,0 +1,522 @@
+{
+  "sourceId": "voa-audio-04",
+  "duration": 313.02825,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "Hello, I'm Anna.",
+      "zh": "你好，我是安娜。"
+    },
+    {
+      "start": 7,
+      "end": 14,
+      "en": "And I'm Pete. Welcome to he said.",
+      "zh": "我是皮特。欢迎来到他说。"
+    },
+    {
+      "start": 14,
+      "end": 18,
+      "en": "She said. Because there are always two sides.",
+      "zh": "她说。因为总是有两个方面。"
+    },
+    {
+      "start": 18,
+      "end": 24,
+      "en": "To every story, today's show is about circus arts.",
+      "zh": "对于每个故事，今天的节目都是关于马戏艺术的。"
+    },
+    {
+      "start": 24,
+      "end": 26.08,
+      "en": "Circus?",
+      "zh": "马戏团？"
+    },
+    {
+      "start": 26.08,
+      "end": 27.96,
+      "en": "That's not an art form?",
+      "zh": "这不是一种艺术形式吗？"
+    },
+    {
+      "start": 27.96,
+      "end": 30.12,
+      "en": "Yes, it is.",
+      "zh": "是的。"
+    },
+    {
+      "start": 30.12,
+      "end": 32.2,
+      "en": "No, it isn't.",
+      "zh": "不，不是。"
+    },
+    {
+      "start": 32.2,
+      "end": 34.76,
+      "en": "Yes, it is.",
+      "zh": "是的。"
+    },
+    {
+      "start": 34.76,
+      "end": 35.68,
+      "en": "No, it isn't.",
+      "zh": "不，不是。"
+    },
+    {
+      "start": 35.68,
+      "end": 36.76,
+      "en": "Yes, it is.",
+      "zh": "是的。"
+    },
+    {
+      "start": 36.76,
+      "end": 37.84,
+      "en": "No, it isn't.",
+      "zh": "不，不是。"
+    },
+    {
+      "start": 37.84,
+      "end": 40.04,
+      "en": "Yes, it is.",
+      "zh": "是的。"
+    },
+    {
+      "start": 40.04,
+      "end": 43.64,
+      "en": "No, it isn't.",
+      "zh": "不，不是。"
+    },
+    {
+      "start": 43.64,
+      "end": 45.04,
+      "en": "Yes, it is.",
+      "zh": "是的。"
+    },
+    {
+      "start": 45.04,
+      "end": 51.92,
+      "en": "Oh dear, Anna and Pete do not agree about circus arts, but that's okay.",
+      "zh": "哦天哪，安娜和皮特对马戏艺术的看法不同，但没关系。"
+    },
+    {
+      "start": 51.92,
+      "end": 58.32,
+      "en": "We all have different opinions. Today's lesson is about agreeing and disagreeing.",
+      "zh": "我们都有不同的意见。今天的课程是关于同意和不同意。"
+    },
+    {
+      "start": 58.32,
+      "end": 62.96,
+      "en": "Let's listen to how Anna and Pete disagree or agree.",
+      "zh": "让我们听听安娜和皮特有何不同意见或同意。"
+    },
+    {
+      "start": 62.96,
+      "end": 66,
+      "en": "Let's hope these two can agree on something.",
+      "zh": "希望这两个人能够在某些事情上达成一致。"
+    },
+    {
+      "start": 66,
+      "end": 70,
+      "en": "Today, let's run away with the circus.",
+      "zh": "今天，我们一起去马戏团吧。"
+    },
+    {
+      "start": 70,
+      "end": 74,
+      "en": "Recently, I went to a circus festival.",
+      "zh": "最近，我去了一个马戏节。"
+    },
+    {
+      "start": 74,
+      "end": 80,
+      "en": "There was a huge circus tent and many different circus performers.",
+      "zh": "有一个巨大的马戏团帐篷和许多不同的马戏表演者。"
+    },
+    {
+      "start": 80,
+      "end": 83,
+      "en": "It was a celebration of circus arts.",
+      "zh": "这是马戏艺术的庆典。"
+    },
+    {
+      "start": 83,
+      "end": 88.56,
+      "en": "That looks fun, Anna, but I don't think circus performers are artists.",
+      "zh": "这看起来很有趣，安娜，但我不认为马戏团演员是艺术家。"
+    },
+    {
+      "start": 88.56,
+      "end": 93.68,
+      "en": "I think they're athletes with interesting skills and costumes.",
+      "zh": "我认为他们是具有有趣技能和服装的运动员。"
+    },
+    {
+      "start": 93.68,
+      "end": 99.84,
+      "en": "Hmm, that is a very interesting point of view Pete, and I completely disagree.",
+      "zh": "嗯，皮特，这是一个非常有趣的观点，我完全不同意。"
+    },
+    {
+      "start": 99.84,
+      "end": 104.08,
+      "en": "Anna, Michelangelo was an artist.",
+      "zh": "安娜，米开朗基罗是一位艺术家。"
+    },
+    {
+      "start": 104.08,
+      "end": 106,
+      "en": "Rembrandté was an artist.",
+      "zh": "伦勃朗是一位艺术家。"
+    },
+    {
+      "start": 106,
+      "end": 110,
+      "en": "People who swing from ropes are not artists.",
+      "zh": "在绳子上荡秋千的人不是艺术家。"
+    },
+    {
+      "start": 110,
+      "end": 114,
+      "en": "I know it's not easy to swing from a bar and catch someone by the hand.",
+      "zh": "我知道从酒吧里摇晃并抓住某人的手并不容易。"
+    },
+    {
+      "start": 114,
+      "end": 117,
+      "en": "You have to be very athletic to do that.",
+      "zh": "你必须非常运动才能做到这一点。"
+    },
+    {
+      "start": 117,
+      "end": 119,
+      "en": "That's a good point Pete.",
+      "zh": "这是一个很好的观点，皮特。"
+    },
+    {
+      "start": 119,
+      "end": 125.76,
+      "en": "They are athletic, but they are called trapeze artists.",
+      "zh": "他们是运动健将，却被称为空中飞人艺术家。"
+    },
+    {
+      "start": 125.76,
+      "end": 128.36,
+      "en": "Trapeze artists.",
+      "zh": "空中飞人艺术家。"
+    },
+    {
+      "start": 128.36,
+      "end": 133.64,
+      "en": "I hear what you're saying, Anna, I do, but where is the art?",
+      "zh": "我听到你在说什么，安娜，我听到了，但是艺术在哪里？"
+    },
+    {
+      "start": 133.64,
+      "end": 135.12,
+      "en": "Look at these guys.",
+      "zh": "看看这些家伙。"
+    },
+    {
+      "start": 135.12,
+      "end": 136.92,
+      "en": "They're jugglers.",
+      "zh": "他们是杂耍者。"
+    },
+    {
+      "start": 136.92,
+      "end": 141.2,
+      "en": "Yes, they are skilled in the art of juggling.",
+      "zh": "是的，他们擅长杂耍艺术。"
+    },
+    {
+      "start": 141.2,
+      "end": 142.68,
+      "en": "They have a special skill.",
+      "zh": "他们有特殊的技能。"
+    },
+    {
+      "start": 142.68,
+      "end": 144.4,
+      "en": "But are they artists?",
+      "zh": "但他们是艺术家吗？"
+    },
+    {
+      "start": 144.4,
+      "end": 145.48,
+      "en": "No.",
+      "zh": "不。"
+    },
+    {
+      "start": 145.48,
+      "end": 147.96,
+      "en": "They're just throwing things back and forth.",
+      "zh": "他们只是来回扔东西。"
+    },
+    {
+      "start": 147.96,
+      "end": 149.6,
+      "en": "Kind of like you and me Pete,",
+      "zh": "有点像你和我皮特，"
+    },
+    {
+      "start": 149.6,
+      "end": 152.36,
+      "en": "we're going back and forth on this issue.",
+      "zh": "我们正在就这个问题反复讨论。"
+    },
+    {
+      "start": 152.36,
+      "end": 156.56,
+      "en": "I don't think we'll ever agree on this one.",
+      "zh": "我认为我们永远不会在这一问题上达成一致。"
+    },
+    {
+      "start": 156.56,
+      "end": 161.72,
+      "en": "No, but we can agree that these young people are amazing.",
+      "zh": "不，但我们可以同意这些年轻人很了不起。"
+    },
+    {
+      "start": 161.72,
+      "end": 163.88,
+      "en": "Okay, yeah.",
+      "zh": "好吧，是的。"
+    },
+    {
+      "start": 163.88,
+      "end": 165.36,
+      "en": "We can agree on that.",
+      "zh": "我们可以同意这一点。"
+    },
+    {
+      "start": 165.36,
+      "end": 168.36,
+      "en": "But still, they are very athletic.",
+      "zh": "但尽管如此，他们仍然非常运动。"
+    },
+    {
+      "start": 168.36,
+      "end": 171,
+      "en": "Flipping and throwing each other around.",
+      "zh": "翻转并互相扔来扔去。"
+    },
+    {
+      "start": 171,
+      "end": 173.84,
+      "en": "Yes, I agree with you on that point.",
+      "zh": "是的，在这一点上我同意你的观点。"
+    },
+    {
+      "start": 173.84,
+      "end": 175.88,
+      "en": "They did it! They agree!",
+      "zh": "他们做到了！他们同意！"
+    },
+    {
+      "start": 175.88,
+      "end": 180.24,
+      "en": "Anna says she agrees that the performers are athletic.",
+      "zh": "安娜说她同意表演者都是运动型的。"
+    },
+    {
+      "start": 180.24,
+      "end": 184,
+      "en": "That's a good point, Pete. They are athletic.",
+      "zh": "这是一个很好的观点，皮特。他们很运动。"
+    },
+    {
+      "start": 184,
+      "end": 188.56,
+      "en": "I agree with you on that point now look for other ways they agree",
+      "zh": "在这一点上我同意你的观点，现在寻找他们同意的其他方式"
+    },
+    {
+      "start": 193.84,
+      "end": 201.32,
+      "en": "Sorry, sorry, but he's an artist too. He's telling a story with his sticks and his costume",
+      "zh": "抱歉，抱歉，但他也是一位艺术家。他用棍棒和服装讲故事"
+    },
+    {
+      "start": 201.32,
+      "end": 204.84,
+      "en": "What story and what costume I",
+      "zh": "我有什么故事和什么服装"
+    },
+    {
+      "start": 204.84,
+      "end": 205.76,
+      "en": "I see your point Pete. I really do but circus perfect And his costume. What story? And what costume?",
+      "zh": "我明白你的观点，皮特。我真的很喜欢，但马戏团很完美，还有他的服装。什么故事？还有什么服装？"
+    },
+    {
+      "start": 205.76,
+      "end": 207.24,
+      "en": "I see your point Pete.",
+      "zh": "我明白你的观点，皮特。"
+    },
+    {
+      "start": 207.24,
+      "end": 208.96,
+      "en": "I really do.",
+      "zh": "我真的这么做。"
+    },
+    {
+      "start": 208.96,
+      "end": 212.88,
+      "en": "But circus performers do more than physical tricks.",
+      "zh": "但马戏团表演者所做的不仅仅是身体戏法。"
+    },
+    {
+      "start": 212.88,
+      "end": 217.32,
+      "en": "Look, look at these amazing performers.",
+      "zh": "看看，看看这些令人惊叹的表演者。"
+    },
+    {
+      "start": 217.32,
+      "end": 220.4,
+      "en": "I will admit, I like their costumes.",
+      "zh": "我承认，我喜欢他们的服装。"
+    },
+    {
+      "start": 220.4,
+      "end": 225,
+      "en": "You know Pete, let's let the performers speak for themselves.",
+      "zh": "你知道皮特，让表演者自己说话吧。"
+    },
+    {
+      "start": 225,
+      "end": 231,
+      "en": "Kate and Piper tell stories while hanging upside down on a ring.",
+      "zh": "凯特和派珀倒挂在戒指上讲故事。"
+    },
+    {
+      "start": 231,
+      "end": 235,
+      "en": "Was it hard to interview them upside down?",
+      "zh": "颠倒地采访他们很难吗？"
+    },
+    {
+      "start": 235,
+      "end": 238,
+      "en": "I interviewed them right side-up Pete.",
+      "zh": "我采访了他们，皮特正面朝上。"
+    },
+    {
+      "start": 238,
+      "end": 244,
+      "en": "Kate says, circus performing may be athletic, but it's not competitive.",
+      "zh": "凯特说，马戏表演可能是运动性的，但不是竞争性的。"
+    },
+    {
+      "start": 244,
+      "end": 246.32,
+      "en": "With most sports, you can",
+      "zh": "对于大多数运动，您可以"
+    },
+    {
+      "start": 246.32,
+      "end": 250.56,
+      "en": "beat it's an art form because like other sports are competing, this is simply",
+      "zh": "击败它是一种艺术形式，因为就像其他体育运动一样，这只是"
+    },
+    {
+      "start": 250.56,
+      "end": 258.12,
+      "en": "performing and having fun. Okay, Kate made a really good point. In athletics,",
+      "zh": "表演并享受乐趣。好吧，凯特说得非常好。在田径运动中，"
+    },
+    {
+      "start": 258.12,
+      "end": 264.28,
+      "en": "there's a lot of competition. But still, here's Piper Pete's. Please pay attention.",
+      "zh": "有很多竞争。但尽管如此，这里还是派珀·皮特的。请注意。"
+    },
+    {
+      "start": 264.28,
+      "end": 265,
+      "en": "Pete.",
+      "zh": "皮特."
+    },
+    {
+      "start": 265,
+      "end": 266,
+      "en": "But I'm...",
+      "zh": "但我..."
+    },
+    {
+      "start": 266,
+      "end": 271,
+      "en": "Well, when you're up in the air doing circus, you have to perform.",
+      "zh": "好吧，当你在空中表演马戏时，你必须表演。"
+    },
+    {
+      "start": 271,
+      "end": 277,
+      "en": "And so we learn to embody characters and to move fluidly and gracefully in artistic ways.",
+      "zh": "因此，我们学习体现人物，并以艺术的方式流畅、优雅地移动。"
+    },
+    {
+      "start": 277,
+      "end": 283,
+      "en": "And that is why they are artists.",
+      "zh": "这就是为什么他们是艺术家。"
+    },
+    {
+      "start": 283,
+      "end": 285.9,
+      "en": "You're right, Nana.",
+      "zh": "你是对的，娜娜。"
+    },
+    {
+      "start": 287.5,
+      "end": 288.3,
+      "en": "Oh, you're right.",
+      "zh": "哦，你是对的。"
+    },
+    {
+      "start": 290.5,
+      "end": 291.6,
+      "en": "It's just so beautiful.",
+      "zh": "真是太美了。"
+    },
+    {
+      "start": 292.3,
+      "end": 293.7,
+      "en": "I know.",
+      "zh": "我知道。"
+    },
+    {
+      "start": 294.5,
+      "end": 296.4,
+      "en": "I know, Pete.",
+      "zh": "我知道，皮特。"
+    },
+    {
+      "start": 297.7,
+      "end": 297.9,
+      "en": "Good job, YouTube.",
+      "zh": "干得好，YouTube。"
+    },
+    {
+      "start": 302.2,
+      "end": 304,
+      "en": "I'm so glad that Anna and Pete finally agreed. Pete said, you're right, Nana.",
+      "zh": "我很高兴安娜和皮特终于同意了。皮特说，你说得对，娜娜。"
+    },
+    {
+      "start": 304.6,
+      "end": 307.04,
+      "en": "I agree too circus arts are",
+      "zh": "我也同意马戏艺术"
+    },
+    {
+      "start": 307.04,
+      "end": 311.38,
+      "en": "beautiful remember the website",
+      "zh": "美丽的记住网站"
+    }
+  ]
+}

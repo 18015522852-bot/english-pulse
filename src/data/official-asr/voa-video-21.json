@@ -1,0 +1,426 @@
+{
+  "sourceId": "voa-video-21",
+  "duration": 300.1179375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 19.5,
+      "en": "Hi there!",
+      "zh": "你好！"
+    },
+    {
+      "start": 19.5,
+      "end": 22.74,
+      "en": "Washington DC has some great coffee shops.",
+      "zh": "华盛顿特区有一些很棒的咖啡店。"
+    },
+    {
+      "start": 22.74,
+      "end": 24.94,
+      "en": "My favorite is this one.",
+      "zh": "我最喜欢的是这家。"
+    },
+    {
+      "start": 24.94,
+      "end": 26,
+      "en": "Bus boys and pellets. Actually, it's more than a coffee shops. My favorite is this one. Bus boys and pellets.",
+      "zh": "巴士男孩和颗粒。事实上，它不仅仅是一家咖啡馆。我最喜欢的是这个。巴士男孩和颗粒。"
+    },
+    {
+      "start": 26,
+      "end": 29,
+      "en": "Actually, it's more than a coffee shop.",
+      "zh": "实际上，它不仅仅是一家咖啡店。"
+    },
+    {
+      "start": 29,
+      "end": 33,
+      "en": "It's also a bookstore, a restaurant, and a theater.",
+      "zh": "它也是一家书店、一家餐厅和一家剧院。"
+    },
+    {
+      "start": 33,
+      "end": 36,
+      "en": "Marsha and I love coming here.",
+      "zh": "玛莎和我喜欢来这里。"
+    },
+    {
+      "start": 36,
+      "end": 40,
+      "en": "Hey Anna, my friend is having a party on Saturday.",
+      "zh": "嘿安娜，我的朋友周六要开派对。"
+    },
+    {
+      "start": 40,
+      "end": 42,
+      "en": "Can you come with me?",
+      "zh": "你能和我一起去吗？"
+    },
+    {
+      "start": 42,
+      "end": 44,
+      "en": "Sorry, I can't come with you.",
+      "zh": "抱歉，我不能和你一起去。"
+    },
+    {
+      "start": 44,
+      "end": 46.54,
+      "en": "I have to get my driver's license. Will you be busy all day? Sorry. I can't come with you. I have to get my driver's license.",
+      "zh": "我必须拿到驾照。你会忙一整天吗？对不起。我不能跟你一起去。我必须拿到驾驶执照。"
+    },
+    {
+      "start": 47.28,
+      "end": 49.28,
+      "en": "Will you be busy all day?",
+      "zh": "你会忙一整天吗？"
+    },
+    {
+      "start": 49.28,
+      "end": 53.5,
+      "en": "I don't know. First, I have to take a test on the computer.",
+      "zh": "我不知道。首先，我必须在计算机上进行测试。"
+    },
+    {
+      "start": 54.12,
+      "end": 56.44,
+      "en": "Then I have to take a test in the car.",
+      "zh": "然后我必须在车上进行测试。"
+    },
+    {
+      "start": 59.2,
+      "end": 61.2,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 62.68,
+      "end": 64.68,
+      "en": "Can you come with me?",
+      "zh": "你能跟我一起去吗？"
+    },
+    {
+      "start": 64.68,
+      "end": 67,
+      "en": "Speak. Can you come with me?",
+      "zh": "说。你能跟我一起去吗？"
+    },
+    {
+      "start": 67,
+      "end": 70,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 70,
+      "end": 87,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 87,
+      "end": 96,
+      "en": "I'm sorry, I can't come with you.",
+      "zh": "很抱歉，我不能和你一起去。"
+    },
+    {
+      "start": 96,
+      "end": 97.77,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 97.77,
+      "end": 108.36,
+      "en": "But you have to take the",
+      "zh": "但你必须在白天参加考试，不是吗？"
+    },
+    {
+      "start": 108.36,
+      "end": 118.96,
+      "en": "test during the day, don't you?",
+      "zh": "续：但你必须在白天参加考试，不是吗？"
+    },
+    {
+      "start": 118.96,
+      "end": 120.44,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 120.44,
+      "end": 122.44,
+      "en": "The party is at night.",
+      "zh": "聚会在晚上。"
+    },
+    {
+      "start": 122.44,
+      "end": 127,
+      "en": "Oh, then I can come with you to the party on Saturday night.",
+      "zh": "哦，那我可以和你一起参加周六晚上的聚会。"
+    },
+    {
+      "start": 128,
+      "end": 131,
+      "en": "Great! I have to help my friend with the party.",
+      "zh": "太好了！我必须帮助我的朋友举办聚会。"
+    },
+    {
+      "start": 131,
+      "end": 134,
+      "en": "Can you help me? Sure. That sounds like fun.",
+      "zh": "你能帮我吗？当然。这听起来很有趣。"
+    },
+    {
+      "start": 134,
+      "end": 138,
+      "en": "Everyone has to bring something or do something.",
+      "zh": "每个人都必须带一些东西或做一些事情。"
+    },
+    {
+      "start": 138,
+      "end": 142,
+      "en": "You can bring food or you can perform.",
+      "zh": "你可以带食物，也可以表演。"
+    },
+    {
+      "start": 142,
+      "end": 144,
+      "en": "Really? I can perform?",
+      "zh": "真的吗？我可以表演吗？"
+    },
+    {
+      "start": 144,
+      "end": 146.68,
+      "en": "You can. Can you. Really? I can perform? You can.",
+      "zh": "你可以。你可以吗。真的吗？我可以表演吗？你可以。"
+    },
+    {
+      "start": 146.68,
+      "end": 148.24,
+      "en": "Can you?",
+      "zh": "可以吗？"
+    },
+    {
+      "start": 148.24,
+      "end": 149.44,
+      "en": "Yes.",
+      "zh": "可以。"
+    },
+    {
+      "start": 149.44,
+      "end": 151.84,
+      "en": "I can recite poetry.",
+      "zh": "我会背诗。"
+    },
+    {
+      "start": 151.84,
+      "end": 153.84,
+      "en": "Ah!",
+      "zh": "啊！"
+    },
+    {
+      "start": 153.84,
+      "end": 155.92,
+      "en": "A poem.",
+      "zh": "一首诗。"
+    },
+    {
+      "start": 155.92,
+      "end": 158.08,
+      "en": "Light, dark.",
+      "zh": "光明，黑暗。"
+    },
+    {
+      "start": 160.64,
+      "end": 162.04,
+      "en": "Darkness.",
+      "zh": "黑暗。"
+    },
+    {
+      "start": 162.04,
+      "end": 162.68,
+      "en": "Dark.",
+      "zh": "黑暗。"
+    },
+    {
+      "start": 162.68,
+      "end": 164.96,
+      "en": "In this country, nobody",
+      "zh": "在这个国家，没有人"
+    },
+    {
+      "start": 164.96,
+      "end": 165,
+      "en": "recites poetry at parties. Can you Darkness. Darkness. Darkness. Darkness. Darkness.",
+      "zh": "在聚会上背诗。黑暗你可以吗？黑暗。黑暗。黑暗。黑暗。"
+    },
+    {
+      "start": 165,
+      "end": 166,
+      "en": "Darkness.",
+      "zh": "黑暗。"
+    },
+    {
+      "start": 173,
+      "end": 174,
+      "en": "Darkness. Darkness.",
+      "zh": "黑暗。黑暗。"
+    },
+    {
+      "start": 174,
+      "end": 175,
+      "en": "Darkness.",
+      "zh": "黑暗。"
+    },
+    {
+      "start": 181,
+      "end": 182,
+      "en": "Darkness. Darkness.",
+      "zh": "黑暗。黑暗。"
+    },
+    {
+      "start": 182,
+      "end": 183,
+      "en": "Darkness.",
+      "zh": "黑暗。"
+    },
+    {
+      "start": 184,
+      "end": 185.76,
+      "en": "Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Darkness. Great. is the 10 of diamonds. No? Pick a card, any card.",
+      "zh": "黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。黑暗。伟大的。是钻石的10。不？选一张卡，任何卡。"
+    },
+    {
+      "start": 187.76,
+      "end": 189.76,
+      "en": "I'll be off her to pick this one.",
+      "zh": "我会离开她去选这张。"
+    },
+    {
+      "start": 189.76,
+      "end": 190.6,
+      "en": "Great.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 190.6,
+      "end": 195.6,
+      "en": "I'm gonna, maybe you can just bring food.",
+      "zh": "我要去，也许你可以带食物。"
+    },
+    {
+      "start": 196.4,
+      "end": 198.84,
+      "en": "No, I can't cook.",
+      "zh": "不，我不会做饭。"
+    },
+    {
+      "start": 198.84,
+      "end": 200.92,
+      "en": "And I really want to perform.",
+      "zh": "而且我真的很想表演。"
+    },
+    {
+      "start": 202.16,
+      "end": 207,
+      "en": "You know, there is one thing I can do.",
+      "zh": "你知道，我能做一件事。"
+    },
+    {
+      "start": 207,
+      "end": 216,
+      "en": "Travel in mind, I'm blue, but I won't be the voice.",
+      "zh": "记住旅行，我很忧郁，但我不会成为声音。"
+    },
+    {
+      "start": 216,
+      "end": 223,
+      "en": "The sun's gonna shine in my back door someday.",
+      "zh": "阳光会照进我的后门。有一天。"
+    },
+    {
+      "start": 223,
+      "end": 227.68,
+      "en": "Listen. My back door someday. APPLAUSE",
+      "zh": "听着。有一天我的后门。掌声"
+    },
+    {
+      "start": 227.68,
+      "end": 229.44,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 229.44,
+      "end": 235.64,
+      "en": "Everyone has to bring something or do something.",
+      "zh": "每个人都必须带一些东西或做一些事情。"
+    },
+    {
+      "start": 235.64,
+      "end": 254,
+      "en": "Speak. Listen.",
+      "zh": "说。听着。"
+    },
+    {
+      "start": 254,
+      "end": 255,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 255,
+      "end": 261,
+      "en": "I can perform.",
+      "zh": "我可以表演。"
+    },
+    {
+      "start": 261,
+      "end": 276,
+      "en": "Okay. Speak.",
+      "zh": "好的。说吧。"
+    },
+    {
+      "start": 279,
+      "end": 282,
+      "en": "That's it. You can sing at the party. Now I have to go shopping for food.",
+      "zh": "就是这样。你可以在聚会上唱歌。现在我要去买食物。"
+    },
+    {
+      "start": 282,
+      "end": 284,
+      "en": "Can I help? I'm not busy right now.",
+      "zh": "我可以帮忙吗？我现在不忙。"
+    },
+    {
+      "start": 284,
+      "end": 286.68,
+      "en": "Sure. Let's go. So we have to go. I have to help Mars for food. Can I help? I'm not busy right now. Sure, let's go.",
+      "zh": "当然。我们走吧。所以我们必须走了。我必须帮助火星获取食物。我可以帮忙吗？我现在不忙。当然，我们走吧。"
+    },
+    {
+      "start": 286.68,
+      "end": 287.68,
+      "en": "We have to go.",
+      "zh": "我们必须走了。"
+    },
+    {
+      "start": 287.68,
+      "end": 292.24,
+      "en": "I have to help Marsha shop, and I have to practice my song.",
+      "zh": "我必须帮助玛莎购物，我必须练习我的歌曲。"
+    },
+    {
+      "start": 292.24,
+      "end": 295.08,
+      "en": "Trouble in London, Blue.",
+      "zh": "伦敦遇到麻烦了，蓝色。"
+    },
+    {
+      "start": 295.08,
+      "end": 295.98,
+      "en": "Until next time.",
+      "zh": "下次见。"
+    }
+  ]
+}

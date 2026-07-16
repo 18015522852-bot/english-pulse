@@ -1,0 +1,324 @@
+{
+  "sourceId": "voa-video-05",
+  "duration": 300.1179375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 17.5,
+      "en": "Hello everyone!",
+      "zh": "大家好！"
+    },
+    {
+      "start": 17.5,
+      "end": 21.5,
+      "en": "Today, my friend Marcia is at her friend's house.",
+      "zh": "今天，我的朋友玛西娅在她朋友家里。"
+    },
+    {
+      "start": 21.5,
+      "end": 24.3,
+      "en": "She says it is beautiful.",
+      "zh": "她说它很漂亮。"
+    },
+    {
+      "start": 24.3,
+      "end": 26.4,
+      "en": "I want to see this house.",
+      "zh": "我想看看这个房子。"
+    },
+    {
+      "start": 27.36,
+      "end": 28.34,
+      "en": "Here we are.",
+      "zh": "我们到了。"
+    },
+    {
+      "start": 34.08,
+      "end": 36.48,
+      "en": "Marsha, I am in the kitchen.",
+      "zh": "玛莎，我在厨房里。"
+    },
+    {
+      "start": 39.32,
+      "end": 42.88,
+      "en": "It is a beautiful kitchen.",
+      "zh": "这是一个美丽的厨房。"
+    },
+    {
+      "start": 42.88,
+      "end": 56.08,
+      "en": "It is beautiful. We cook in the kitchen. I eat in the kitchen. We relax in the",
+      "zh": "它很美丽。我们在厨房做饭。我在厨房吃饭。我们放松在"
+    },
+    {
+      "start": 56.08,
+      "end": 66,
+      "en": "living room. I relax in the living room. Marsha. Let's go upstairs.",
+      "zh": "客厅。我在客厅放松。玛莎。我们上楼吧。"
+    },
+    {
+      "start": 74,
+      "end": 77,
+      "en": "I am in the living room.",
+      "zh": "我在客厅。"
+    },
+    {
+      "start": 81,
+      "end": 83,
+      "en": "I relax in the living room.",
+      "zh": "我在客厅放松。"
+    },
+    {
+      "start": 87,
+      "end": 95,
+      "en": "Now you try it.",
+      "zh": "现在你试试吧。"
+    },
+    {
+      "start": 95,
+      "end": 105,
+      "en": "Oh no, Where are you?",
+      "zh": "哦不，你在哪里？"
+    },
+    {
+      "start": 105,
+      "end": 107,
+      "en": "Marsha, I am in the bathroom.",
+      "zh": "玛莎，我在浴室里。"
+    },
+    {
+      "start": 107,
+      "end": 111,
+      "en": "I wash in the bathroom.",
+      "zh": "我在浴室洗漱。"
+    },
+    {
+      "start": 111,
+      "end": 118,
+      "en": "I am in the bedroom.",
+      "zh": "我在卧室。"
+    },
+    {
+      "start": 118,
+      "end": 122,
+      "en": "We sleep in the bedroom.",
+      "zh": "我们睡在卧室里。"
+    },
+    {
+      "start": 122,
+      "end": 127,
+      "en": "I sleep in the bedroom. We sleep in the bedroom.",
+      "zh": "我睡在卧室里。我们睡在卧室里。"
+    },
+    {
+      "start": 127,
+      "end": 131,
+      "en": "I wash in the bathroom.",
+      "zh": "我在浴室洗漱。"
+    },
+    {
+      "start": 131,
+      "end": 133,
+      "en": "Now you try it.",
+      "zh": "现在你试试吧。"
+    },
+    {
+      "start": 133,
+      "end": 152,
+      "en": "Say where you are. Hello everyone!",
+      "zh": "说你在哪里。大家好！"
+    },
+    {
+      "start": 152,
+      "end": 155.8,
+      "en": "Today my friend Marcia is at her friend's house.",
+      "zh": "今天我的朋友玛西娅在她朋友家里。"
+    },
+    {
+      "start": 155.8,
+      "end": 158.4,
+      "en": "She says it is beautiful.",
+      "zh": "她说它很漂亮。"
+    },
+    {
+      "start": 158.4,
+      "end": 161.6,
+      "en": "I want to see this house.",
+      "zh": "我想看看这个房子。"
+    },
+    {
+      "start": 161.6,
+      "end": 164.5,
+      "en": "Here we are!",
+      "zh": "我们到了！"
+    },
+    {
+      "start": 164.5,
+      "end": 170.44,
+      "en": "Marcia, I am in the kitchen.",
+      "zh": "玛西娅，我在厨房。"
+    },
+    {
+      "start": 170.44,
+      "end": 176.28,
+      "en": "It is a beautiful kitchen.",
+      "zh": "这是一个美丽的厨房。"
+    },
+    {
+      "start": 176.28,
+      "end": 179.44,
+      "en": "It is beautiful.",
+      "zh": "它很美丽。"
+    },
+    {
+      "start": 179.44,
+      "end": 183.68,
+      "en": "We cook in the kitchen.",
+      "zh": "我们在厨房做饭。"
+    },
+    {
+      "start": 183.68,
+      "end": 187,
+      "en": "I eat in the kitchen. I eat in the kitchen.",
+      "zh": "我在厨房吃饭。我在厨房吃饭。"
+    },
+    {
+      "start": 187,
+      "end": 192,
+      "en": "We relax in the living room.",
+      "zh": "我们在客厅放松。"
+    },
+    {
+      "start": 192,
+      "end": 196,
+      "en": "I relax in the living room.",
+      "zh": "我在客厅放松。"
+    },
+    {
+      "start": 196,
+      "end": 201,
+      "en": "Marcia, let's go upstairs.",
+      "zh": "玛西娅，我们上楼吧。"
+    },
+    {
+      "start": 201,
+      "end": 210,
+      "en": "Oh no, where are you?",
+      "zh": "哦不，你在哪里？"
+    },
+    {
+      "start": 210,
+      "end": 212.64,
+      "en": "Marsha, I am in the bathroom.",
+      "zh": "玛莎，我在浴室里。"
+    },
+    {
+      "start": 212.64,
+      "end": 215.48,
+      "en": "I wash in the bathroom.",
+      "zh": "我在浴室洗漱。"
+    },
+    {
+      "start": 215.48,
+      "end": 217.48,
+      "en": "Perfect.",
+      "zh": "完美的。"
+    },
+    {
+      "start": 217.48,
+      "end": 223.76,
+      "en": "I am in the bedroom.",
+      "zh": "我在卧室。"
+    },
+    {
+      "start": 223.76,
+      "end": 227,
+      "en": "We sleep in the bedroom. I sleep in the bedroom. We sleep in the bedroom.",
+      "zh": "我们睡在卧室里。我睡在卧室里。我们睡在卧室里。"
+    },
+    {
+      "start": 227,
+      "end": 236,
+      "en": "I sleep in the bedroom.",
+      "zh": "我睡在卧室里。"
+    },
+    {
+      "start": 236,
+      "end": 241,
+      "en": "To ask a question, use a rising tone of voice.",
+      "zh": "要提问，请使用上升的语调。"
+    },
+    {
+      "start": 241,
+      "end": 244,
+      "en": "Anna, where are you?",
+      "zh": "安娜，你在哪里？"
+    },
+    {
+      "start": 244,
+      "end": 251.55,
+      "en": "A statement with a rising tone becomes a question.",
+      "zh": "语气上升的陈述变成了疑问句。"
+    },
+    {
+      "start": 251.55,
+      "end": 252.39,
+      "en": "question.",
+      "zh": "问题。"
+    },
+    {
+      "start": 252.39,
+      "end": 260.79,
+      "en": "You are in the… a Questions can change word order.",
+      "zh": "您处于...a 问题可以更改词序。"
+    },
+    {
+      "start": 260.79,
+      "end": 264.98,
+      "en": "Are you in the kitchen?",
+      "zh": "你在厨房吗？"
+    },
+    {
+      "start": 264.98,
+      "end": 268.34,
+      "en": "Now you try it.",
+      "zh": "现在你试试吧。"
+    },
+    {
+      "start": 268.34,
+      "end": 274.52,
+      "en": "Make your voice go up at the end.",
+      "zh": "最后让你的声音提高。"
+    },
+    {
+      "start": 274.52,
+      "end": 279.68,
+      "en": "We usually use a preposition, like in, with a location.",
+      "zh": "我们通常使用介词，例如 in 来表示地点。"
+    },
+    {
+      "start": 279.68,
+      "end": 284.76,
+      "en": "Some locations, like upstairs, have no preposition.",
+      "zh": "有些地方，比如upstairs，没有介词。"
+    },
+    {
+      "start": 284.76,
+      "end": 287.68,
+      "en": "I am upstairs.",
+      "zh": "我在楼上。"
+    },
+    {
+      "start": 287.68,
+      "end": 289.68,
+      "en": "I am in the kitchen.",
+      "zh": "我在厨房。"
+    },
+    {
+      "start": 289.68,
+      "end": 290.44,
+      "en": "Now you try it.",
+      "zh": "现在你试试吧。"
+    }
+  ]
+}

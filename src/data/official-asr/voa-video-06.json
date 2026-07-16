@@ -1,0 +1,396 @@
+{
+  "sourceId": "voa-video-06",
+  "duration": 300.0715,
+  "captions": [
+    {
+      "start": 0,
+      "end": 12.28,
+      "en": "Hi there, I'm Anna and",
+      "zh": "你好，我是安娜，我住在华盛顿特区。"
+    },
+    {
+      "start": 12.28,
+      "end": 24.55,
+      "en": "I live in Washington, D.",
+      "zh": "续：你好，我是安娜，我住在华盛顿特区。"
+    },
+    {
+      "start": 24.55,
+      "end": 27,
+      "en": "C.",
+      "zh": "续：你好，我是安娜，我住在华盛顿特区。"
+    },
+    {
+      "start": 27,
+      "end": 32,
+      "en": "Every day, I learn more about this great city.",
+      "zh": "每天，我都会更多地了解这座伟大的城市。"
+    },
+    {
+      "start": 32,
+      "end": 37,
+      "en": "People in Washington like to work out.",
+      "zh": "华盛顿的人们喜欢锻炼身体。"
+    },
+    {
+      "start": 37,
+      "end": 41,
+      "en": "Oh, hi Pete, how's it going?",
+      "zh": "哦，嗨皮特，怎么样？"
+    },
+    {
+      "start": 41,
+      "end": 44,
+      "en": "Hi Anna, it's going great.",
+      "zh": "嗨安娜，一切进展顺利。"
+    },
+    {
+      "start": 44,
+      "end": 46.52,
+      "en": "How's it going with you? Things. It's going great. How's it going with you?",
+      "zh": "你怎么样？事物。一切进展顺利。你怎么样？"
+    },
+    {
+      "start": 46.52,
+      "end": 48.64,
+      "en": "Things are awesome.",
+      "zh": "一切都很棒。"
+    },
+    {
+      "start": 48.64,
+      "end": 51.96,
+      "en": "Pete, I want to work out.",
+      "zh": "皮特，我想锻炼。"
+    },
+    {
+      "start": 51.96,
+      "end": 53.28,
+      "en": "Where is the gym?",
+      "zh": "健身房在哪里？"
+    },
+    {
+      "start": 53.28,
+      "end": 56.84,
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。"
+    },
+    {
+      "start": 56.84,
+      "end": 59.44,
+      "en": "It's next to the mail room.",
+      "zh": "在邮件室旁边。"
+    },
+    {
+      "start": 59.44,
+      "end": 60.6,
+      "en": "Go that way.",
+      "zh": "走那边。"
+    },
+    {
+      "start": 60.6,
+      "end": 62.52,
+      "en": "Thanks, Pete.",
+      "zh": "谢谢，皮特。"
+    },
+    {
+      "start": 62.52,
+      "end": 63.8,
+      "en": "No, Anna.",
+      "zh": "不，安娜。"
+    },
+    {
+      "start": 63.8,
+      "end": 67,
+      "en": "Not that way. Go that way.",
+      "zh": "不是那样。往那边走。"
+    },
+    {
+      "start": 68,
+      "end": 70,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 70,
+      "end": 73,
+      "en": "Where is the gym?",
+      "zh": "健身房在哪里？"
+    },
+    {
+      "start": 73,
+      "end": 77,
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。"
+    },
+    {
+      "start": 79,
+      "end": 97.32,
+      "en": "Speak. speak. Oh, Pete.",
+      "zh": "说话。说话。哦，皮特。"
+    },
+    {
+      "start": 97.32,
+      "end": 100.28,
+      "en": "This is not the gym.",
+      "zh": "这不是健身房。"
+    },
+    {
+      "start": 100.28,
+      "end": 101.76,
+      "en": "That's right, Anna.",
+      "zh": "没错，安娜。"
+    },
+    {
+      "start": 101.76,
+      "end": 104.36,
+      "en": "This is the male row.",
+      "zh": "这是男排。"
+    },
+    {
+      "start": 104.36,
+      "end": 107.96,
+      "en": "The gym is across from what. The gym is across from what?",
+      "zh": "健身房就在对面。健身房在什么对面？"
+    },
+    {
+      "start": 107.96,
+      "end": 112.12,
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。"
+    },
+    {
+      "start": 112.12,
+      "end": 114.68,
+      "en": "Across from the lounge.",
+      "zh": "在休息室对面。"
+    },
+    {
+      "start": 114.68,
+      "end": 115.8,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 115.8,
+      "end": 133.28,
+      "en": "Thanks. P.P.",
+      "zh": "谢谢。 P.P."
+    },
+    {
+      "start": 133.28,
+      "end": 135.04,
+      "en": "P.P.",
+      "zh": "P.P.（缩写）。"
+    },
+    {
+      "start": 135.04,
+      "end": 138.68,
+      "en": "This is not the gym.",
+      "zh": "这不是健身房。"
+    },
+    {
+      "start": 138.68,
+      "end": 144.36,
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。"
+    },
+    {
+      "start": 144.36,
+      "end": 147.7,
+      "en": "It is behind the lobby.",
+      "zh": "在大厅后面。"
+    },
+    {
+      "start": 147.7,
+      "end": 148.74,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 148.74,
+      "end": 150.64,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 150.64,
+      "end": 152.34,
+      "en": "See you.",
+      "zh": "再见。"
+    },
+    {
+      "start": 152.34,
+      "end": 156.48,
+      "en": "See you, Anna.",
+      "zh": "再见，安娜。"
+    },
+    {
+      "start": 156.48,
+      "end": 158.68,
+      "en": "See you.",
+      "zh": "再见。"
+    },
+    {
+      "start": 158.68,
+      "end": 159.78,
+      "en": "See you, Anna.",
+      "zh": "再见，安娜。"
+    },
+    {
+      "start": 163.38,
+      "end": 165.68,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 165.68,
+      "end": 174.08,
+      "en": "The mailroom is next to what?",
+      "zh": "邮件收发室在什么旁边？"
+    },
+    {
+      "start": 174.08,
+      "end": 176.16,
+      "en": "Answer.",
+      "zh": "回答。"
+    },
+    {
+      "start": 176.16,
+      "end": 187,
+      "en": "The mailroom is next to the gym. This is not the gym.",
+      "zh": "邮件收发室在健身房旁边。这不是健身房。"
+    },
+    {
+      "start": 187,
+      "end": 194,
+      "en": "This is a parking garage.",
+      "zh": "这是停车场。"
+    },
+    {
+      "start": 194,
+      "end": 197,
+      "en": "Hello?",
+      "zh": "喂？"
+    },
+    {
+      "start": 197,
+      "end": 202,
+      "en": "Pete?",
+      "zh": "皮特？"
+    },
+    {
+      "start": 202,
+      "end": 214,
+      "en": "Thank you. This is not a gym.",
+      "zh": "谢谢。这不是健身房。"
+    },
+    {
+      "start": 214,
+      "end": 219,
+      "en": "This is a roof puff.",
+      "zh": "这是屋顶泡芙。"
+    },
+    {
+      "start": 219,
+      "end": 224,
+      "en": "Pete!",
+      "zh": "皮特！"
+    },
+    {
+      "start": 224,
+      "end": 225,
+      "en": "Pete! Pete! Pete! Pete?",
+      "zh": "皮特！皮特！皮特！皮特？"
+    },
+    {
+      "start": 225,
+      "end": 228,
+      "en": "Pete?",
+      "zh": "皮特？"
+    },
+    {
+      "start": 228,
+      "end": 233,
+      "en": "I want to work out too.",
+      "zh": "我也想锻炼。"
+    },
+    {
+      "start": 233,
+      "end": 234,
+      "en": "Join me.",
+      "zh": "加入我。"
+    },
+    {
+      "start": 234,
+      "end": 239,
+      "en": "I'm good.",
+      "zh": "我很好。"
+    },
+    {
+      "start": 249.68,
+      "end": 252.96,
+      "en": "across from A cross from Where is the gym?",
+      "zh": "在健身房在哪里的十字对面？"
+    },
+    {
+      "start": 252.96,
+      "end": 260.2,
+      "en": "The gym is a cross from the lounge.",
+      "zh": "健身房在休息室的十字路口。"
+    },
+    {
+      "start": 260.2,
+      "end": 264.5,
+      "en": "Now you try it.",
+      "zh": "现在你试试。"
+    },
+    {
+      "start": 264.5,
+      "end": 266.24,
+      "en": "Where is the gym?",
+      "zh": "健身房在哪里？"
+    },
+    {
+      "start": 268.32,
+      "end": 270.88,
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。"
+    },
+    {
+      "start": 271.2,
+      "end": 273.2,
+      "en": "Next to.",
+      "zh": "旁边。"
+    },
+    {
+      "start": 273.2,
+      "end": 274.64,
+      "en": "Where is the gym?",
+      "zh": "健身房在哪里？"
+    },
+    {
+      "start": 274.64,
+      "end": 277.12,
+      "en": "It's next to the mail room.",
+      "zh": "在邮件旁边"
+    },
+    {
+      "start": 279.52,
+      "end": 282.56,
+      "en": "Now, ask about the mail room.",
+      "zh": "现在，询问一下收发室。"
+    },
+    {
+      "start": 286,
+      "end": 288,
+      "en": "Where is the mailroom?",
+      "zh": "收发室在哪里？"
+    },
+    {
+      "start": 290,
+      "end": 292,
+      "en": "It's next to the gym.",
+      "zh": "在健身房旁边。"
+    }
+  ]
+}

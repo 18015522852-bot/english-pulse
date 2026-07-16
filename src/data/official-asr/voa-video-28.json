@@ -1,0 +1,432 @@
+{
+  "sourceId": "voa-video-28",
+  "duration": 300.04825,
+  "captions": [
+    {
+      "start": 0,
+      "end": 1,
+      "en": "Hello.",
+      "zh": "你好。"
+    },
+    {
+      "start": 1,
+      "end": 2,
+      "en": "Guess what? This is...",
+      "zh": "你猜怎么着？这是..."
+    },
+    {
+      "start": 2,
+      "end": 3,
+      "en": "This is my driver's license.",
+      "zh": "这是我的驾驶执照。"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "en": "I passed my driving test.",
+      "zh": "我通过了驾驶考试。"
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "en": "Ooh.",
+      "zh": "哦。"
+    },
+    {
+      "start": 7,
+      "end": 11,
+      "en": "Today, I rented a car so I can drive around washington.",
+      "zh": "今天，我租了一辆车，这样我就可以在华盛顿周围开车。"
+    },
+    {
+      "start": 11,
+      "end": 14,
+      "en": "I'm not sure if it's a car.",
+      "zh": "我不确定它是不是一辆车。"
+    },
+    {
+      "start": 17,
+      "end": 18,
+      "en": "Hello.",
+      "zh": "你好。"
+    },
+    {
+      "start": 18,
+      "end": 19,
+      "en": "Guess what?",
+      "zh": "你猜怎么着？"
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "en": "This is...",
+      "zh": "这是..."
+    },
+    {
+      "start": 20,
+      "end": 22,
+      "en": "This is my driver's license.",
+      "zh": "这是我的驾驶执照。"
+    },
+    {
+      "start": 22,
+      "end": 25.64,
+      "en": "I passed my driving test",
+      "zh": "我通过了驾驶考试"
+    },
+    {
+      "start": 30.46,
+      "end": 31.1,
+      "en": "Today I rented a car so I can drive around Washington DC",
+      "zh": "今天我租了一辆车，这样我就可以在华盛顿特区开车"
+    },
+    {
+      "start": 33.42,
+      "end": 34.58,
+      "en": "You can see more of the city this way",
+      "zh": "你可以通过这种方式看到更多的城市"
+    },
+    {
+      "start": 36.58,
+      "end": 37.04,
+      "en": "Marsha",
+      "zh": "玛莎"
+    },
+    {
+      "start": 41.46,
+      "end": 42.42,
+      "en": "Alana, did you get your driver's license? I did",
+      "zh": "阿拉娜，你拿到驾驶执照了吗？我做到了"
+    },
+    {
+      "start": 44.42,
+      "end": 45,
+      "en": "But it was not easy.",
+      "zh": "但这并不容易。"
+    },
+    {
+      "start": 45,
+      "end": 48,
+      "en": "Why? What happened?",
+      "zh": "为什么？发生了什么事？"
+    },
+    {
+      "start": 48,
+      "end": 52,
+      "en": "Well, you know, I can drive farm equipment really well.",
+      "zh": "嗯，你知道，我可以很好地驾驶农场设备。"
+    },
+    {
+      "start": 56,
+      "end": 61,
+      "en": "But I was really nervous driving in Washington, D.C. traffic.",
+      "zh": "但是在华盛顿特区的交通中驾驶我真的很紧张。"
+    },
+    {
+      "start": 61,
+      "end": 64,
+      "en": "Did you pass the test the first time?",
+      "zh": "你第一次通过了测试吗？"
+    },
+    {
+      "start": 64,
+      "end": 65,
+      "en": "Well, no. But I did pass. and DC traffic. Did you pass the test the first time?",
+      "zh": "嗯，没有。但我确实通过了。和直流交通。您第一次通过测试了吗？"
+    },
+    {
+      "start": 65,
+      "end": 71,
+      "en": "Well, no. But I did pass the second time.",
+      "zh": "嗯，没有。但我第二次确实通过了。"
+    },
+    {
+      "start": 71,
+      "end": 75,
+      "en": "Did you pass the test the first time?",
+      "zh": "你第一次通过了测试吗？"
+    },
+    {
+      "start": 75,
+      "end": 94.44,
+      "en": "No, but I did pass the second time.",
+      "zh": "没有，但我第二次通过了。"
+    },
+    {
+      "start": 94.44,
+      "end": 98.08,
+      "en": "What happened during the first test?",
+      "zh": "第一次测试时发生了什么？"
+    },
+    {
+      "start": 98.08,
+      "end": 101.32,
+      "en": "It started fine.",
+      "zh": "一开始很好。"
+    },
+    {
+      "start": 101.32,
+      "end": 109.6,
+      "en": "Okay, Anna, is your seatbelt buckled?",
+      "zh": "好的，安娜，你的安全带扣了吗？"
+    },
+    {
+      "start": 109.6,
+      "end": 112.2,
+      "en": "Yes, sir.",
+      "zh": "是的，先生。"
+    },
+    {
+      "start": 112.2,
+      "end": 114.52,
+      "en": "Great.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 114.52,
+      "end": 117.28,
+      "en": "Please start the car.",
+      "zh": "请启动汽车。"
+    },
+    {
+      "start": 117.28,
+      "end": 121.16,
+      "en": "Okay, Anna, start the car.",
+      "zh": "好的，安娜，启动汽车。"
+    },
+    {
+      "start": 121.16,
+      "end": 124.64,
+      "en": "I started the car.",
+      "zh": "我启动了汽车。"
+    },
+    {
+      "start": 124.64,
+      "end": 126.26,
+      "en": "Good job, Anna.",
+      "zh": "干得好，安娜。"
+    },
+    {
+      "start": 126.26,
+      "end": 128.56,
+      "en": "Why are you talking to yourself?",
+      "zh": "你为什么要自言自语？"
+    },
+    {
+      "start": 128.56,
+      "end": 130.72,
+      "en": "I am a little nervous.",
+      "zh": "我有点紧张。"
+    },
+    {
+      "start": 130.72,
+      "end": 133.88,
+      "en": "When I'm nervous, I talk to myself.",
+      "zh": "当我紧张时，我会自言自语。"
+    },
+    {
+      "start": 133.88,
+      "end": 138.28,
+      "en": "You don't need to be nervous.",
+      "zh": "你不需要紧张。"
+    },
+    {
+      "start": 138.28,
+      "end": 144.28,
+      "en": "Listen to that engine.",
+      "zh": "听引擎的声音。"
+    },
+    {
+      "start": 144.28,
+      "end": 147,
+      "en": "Please, stop pushing the gas pedal.",
+      "zh": "请停止踩油门踏板。"
+    },
+    {
+      "start": 147,
+      "end": 152,
+      "en": "Sorry.",
+      "zh": "抱歉。"
+    },
+    {
+      "start": 152,
+      "end": 154,
+      "en": "Okay, when you are ready, turn.",
+      "zh": "好的，当你准备好时，转向。"
+    },
+    {
+      "start": 154,
+      "end": 155,
+      "en": "Great.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 155,
+      "end": 157,
+      "en": "Not now. You almost took that car.",
+      "zh": "现在不行。你差点就开走了那辆车。"
+    },
+    {
+      "start": 157,
+      "end": 159,
+      "en": "You said turn.",
+      "zh": "你说转弯。"
+    },
+    {
+      "start": 159,
+      "end": 161,
+      "en": "Look first. There were cars in the street.",
+      "zh": "先看。街上有汽车。"
+    },
+    {
+      "start": 161,
+      "end": 164,
+      "en": "Please don't yell at me.",
+      "zh": "请不要对我大喊大叫。"
+    },
+    {
+      "start": 164,
+      "end": 166.76,
+      "en": "I'm sorry. I was afraid.",
+      "zh": "对不起。我很害怕。"
+    },
+    {
+      "start": 166.76,
+      "end": 168.68,
+      "en": "You were yelling.",
+      "zh": "你在大喊大叫。"
+    },
+    {
+      "start": 168.68,
+      "end": 171.48,
+      "en": "Look out for that car, break, break, ah!",
+      "zh": "小心那辆车，刹车，刹车，啊！"
+    },
+    {
+      "start": 171.48,
+      "end": 172.48,
+      "en": "Mm-hmm.",
+      "zh": "嗯嗯。"
+    },
+    {
+      "start": 172.48,
+      "end": 173.52,
+      "en": "Mm-hmm.",
+      "zh": "嗯嗯。"
+    },
+    {
+      "start": 173.52,
+      "end": 175.88,
+      "en": "Why is everyone honking at us?",
+      "zh": "为什么每个人都向我们按喇叭？"
+    },
+    {
+      "start": 175.88,
+      "end": 177.88,
+      "en": "You were driving too slow.",
+      "zh": "你开得太慢了。"
+    },
+    {
+      "start": 177.88,
+      "end": 180.04,
+      "en": "Anna, stay on the street.",
+      "zh": "安娜，留在街上。"
+    },
+    {
+      "start": 181.8,
+      "end": 183.28,
+      "en": "Ends on the wheel, Anna.",
+      "zh": "把方向盘停在方向盘上，安娜。"
+    },
+    {
+      "start": 184.28,
+      "end": 186,
+      "en": "What's that sound? That, Anna. What's that sound?",
+      "zh": "那是什么声音？那个，安娜。那是什么声音？"
+    },
+    {
+      "start": 186,
+      "end": 191,
+      "en": "That, Anna, is the police.",
+      "zh": "安娜，那是警察。"
+    },
+    {
+      "start": 191,
+      "end": 198,
+      "en": "Please, don't yell.",
+      "zh": "请不要大喊大叫。"
+    },
+    {
+      "start": 198,
+      "end": 217.84,
+      "en": "I'm sorry. I was afraid.",
+      "zh": "对不起。我很害怕。"
+    },
+    {
+      "start": 217.84,
+      "end": 219.44,
+      "en": "That sounds awful.",
+      "zh": "听起来很糟糕。"
+    },
+    {
+      "start": 219.44,
+      "end": 226,
+      "en": "Yes, it did not go well, but I practiced and passed the second time.",
+      "zh": "是的，进展不顺利，但我第二次练习并通过了。"
+    },
+    {
+      "start": 226,
+      "end": 232,
+      "en": "Do you know where you want to take your first try in Washington, D.C.?",
+      "zh": "你知道在华盛顿特区你想在哪里第一次尝试吗？"
+    },
+    {
+      "start": 232,
+      "end": 234,
+      "en": "Yes, let's go!",
+      "zh": "是的，我们走吧！"
+    },
+    {
+      "start": 234,
+      "end": 247,
+      "en": "There it is!",
+      "zh": "就在那里！"
+    },
+    {
+      "start": 247,
+      "end": 250,
+      "en": "The White House!",
+      "zh": "白宫！"
+    },
+    {
+      "start": 250,
+      "end": 258,
+      "en": "Anna, you do know you can't drive up to the White House, don't you?",
+      "zh": "安娜，你知道你不能开车去白宫，不是吗？"
+    },
+    {
+      "start": 258,
+      "end": 259,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 259,
+      "end": 262,
+      "en": "No, I didn't know.",
+      "zh": "不，我没有知道。"
+    },
+    {
+      "start": 262,
+      "end": 272,
+      "en": "I guess we walk from here.",
+      "zh": "我想我们从这里步行。"
+    },
+    {
+      "start": 276,
+      "end": 280,
+      "en": "Sometimes you can see more of Washington DC in a car. If you want to see the White House, you need to walk.",
+      "zh": "有时您可以在车里看到更多华盛顿特区。如果你想参观白宫，你需要步行。"
+    }
+  ]
+}

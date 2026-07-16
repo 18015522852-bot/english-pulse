@@ -1,0 +1,510 @@
+{
+  "sourceId": "bbc-podcast-02",
+  "duration": 374.689125,
+  "captions": [
+    {
+      "start": 0,
+      "end": 5.36,
+      "en": "6 New English From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com 的 6 种新英语"
+    },
+    {
+      "start": 5.36,
+      "end": 11.94,
+      "en": "Hello, this is 6 Minute English from BBC Learning English.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。"
+    },
+    {
+      "start": 11.94,
+      "end": 12.94,
+      "en": "I'm Phil.",
+      "zh": "我是菲尔。"
+    },
+    {
+      "start": 12.94,
+      "end": 14.64,
+      "en": "And I'm Baca.",
+      "zh": "我是巴卡。"
+    },
+    {
+      "start": 14.64,
+      "end": 21.32,
+      "en": "Sending emails is a big part of modern work, and most people try to write emails politely.",
+      "zh": "发送电子邮件是现代工作的重要组成部分，大多数人都会尝试礼貌地撰写电子邮件。"
+    },
+    {
+      "start": 21.32,
+      "end": 23.48,
+      "en": "Most, but not all.",
+      "zh": "大多数，但不是全部。"
+    },
+    {
+      "start": 23.48,
+      "end": 27.76,
+      "en": "Recently, BBC Radio 4 program all in the mind asked",
+      "zh": "最近，BBC Radio 4 节目《all in the mind》问道"
+    },
+    {
+      "start": 27.76,
+      "end": 33.36,
+      "en": "listeners to tell them what they find rude in emails. Here presenter Claudia",
+      "zh": "听众告诉他们他们认为电子邮件中哪些内容是粗鲁的。这里主讲人克劳迪娅"
+    },
+    {
+      "start": 33.36,
+      "end": 39.68,
+      "en": "Hammond and guest Pete Olusoga discuss what listeners had to say. Rachel in",
+      "zh": "哈蒙德和嘉宾皮特·奥卢索加讨论听众的意见。雷切尔在"
+    },
+    {
+      "start": 39.68,
+      "end": 43.88,
+      "en": "Manchester says what annoys her is people who start their emails with just your",
+      "zh": "曼彻斯特说，让她恼火的是那些只用你的电子邮件开头的人"
+    },
+    {
+      "start": 43.88,
+      "end": 49.36,
+      "en": "name and without a simple greeting like hi. She says the unnecessary formality always has",
+      "zh": "名字，没有简单的问候语，如“嗨”。她说不必要的拘谨总是有的"
+    },
+    {
+      "start": 49.36,
+      "end": 52.72,
+      "en": "the effect of putting her immediately on the defensive. We've got an anonymous one",
+      "zh": "使她立即处于防御状态的效果。我们有一个匿名的"
+    },
+    {
+      "start": 52.72,
+      "end": 57.44,
+      "en": "here who recently received a single emoji in response to a carefully considered",
+      "zh": "最近收到了一个表情符号来回应经过仔细考虑的问题"
+    },
+    {
+      "start": 57.44,
+      "end": 62.96,
+      "en": "and worded email. One listener doesn't like emails which start with just her name",
+      "zh": "和措辞电子邮件。一位听众不喜欢仅以她的名字开头的电子邮件"
+    },
+    {
+      "start": 62.96,
+      "end": 66.4,
+      "en": "because they put her on the defensive. The phrase",
+      "zh": "因为他们让她处于守势。这句话"
+    },
+    {
+      "start": 66.4,
+      "end": 72.64,
+      "en": "to put someone on the defensive means to do or say something which makes them feel threatened",
+      "zh": "让某人处于防御状态是指做或说一些让他们感到受到威胁的事情"
+    },
+    {
+      "start": 72.64,
+      "end": 79.76,
+      "en": "or unsure. Another listener found it rude when their email was answered with a single emoji and I",
+      "zh": "或不确定。当另一位听众用一个表情符号回复他们的电子邮件时，他觉得这很粗鲁，而我"
+    },
+    {
+      "start": 79.76,
+      "end": 85.2,
+      "en": "think that would annoy me too. These emails are examples of people being",
+      "zh": "我想这也会让我烦恼。这些电子邮件是人们被"
+    },
+    {
+      "start": 85.2,
+      "end": 92.32,
+      "en": "uncivil, an adjective meaning rude or impolites, and just a note the noun that goes with this",
+      "zh": "uncivil，一个形容词，意思是粗鲁或不礼貌，只需注意与此搭配的名词"
+    },
+    {
+      "start": 92.32,
+      "end": 100,
+      "en": "is in civility. In this episode, we'll be hearing more about rude emails at work, and as usual,",
+      "zh": "是在文明中。在这一集中，我们将听到更多有关工作中的粗鲁电子邮件的信息，和往常一样，"
+    },
+    {
+      "start": 100,
+      "end": 105.36,
+      "en": "we'll be learning some useful new vocabulary, all of which you can find on our website,",
+      "zh": "我们将学习一些有用的新词汇，所有这些您都可以在我们的网站上找到，"
+    },
+    {
+      "start": 105.36,
+      "end": 107.92,
+      "en": "BBCLearningEnglish.com.",
+      "zh": "专名或缩略语：BBCLearningEnglish.com。"
+    },
+    {
+      "start": 107.92,
+      "end": 114,
+      "en": "But first, I have a question for you Phil. Last year, thousands of US government workers",
+      "zh": "但首先，我有一个问题要问你，菲尔。去年，数千名美国政府工作人员"
+    },
+    {
+      "start": 114,
+      "end": 120.48,
+      "en": "received an email requiring them to justify their job by listing five things they had accomplished",
+      "zh": "收到一封电子邮件，要求他们列出已完成的五件事来证明自己的工作合理性"
+    },
+    {
+      "start": 120.48,
+      "end": 128.32,
+      "en": "that week. Or resign. But who sent this email? Was it A, Donald Trump?",
+      "zh": "那一周。或者辞职。但这封邮件是谁发的呢？是 A，唐纳德·特朗普吗？"
+    },
+    {
+      "start": 128.32,
+      "end": 136.64,
+      "en": "B, JD Vance, or C, Elon Musk? Oh, I don't know. Erm, maybe JD Vance?",
+      "zh": "B，JD 万斯，还是 C，埃隆·马斯克？哦，我不知道。呃，也许是 JD 万斯？"
+    },
+    {
+      "start": 136.64,
+      "end": 142.64,
+      "en": "We'll find out later in the program. Now, according to some psychologists, rudeness in",
+      "zh": "我们稍后会在节目中找到答案。现在，根据一些心理学家的说法，粗鲁行为"
+    },
+    {
+      "start": 142.64,
+      "end": 146.04,
+      "en": "emails is based on a fight or flight response,",
+      "zh": "电子邮件是基于战斗或逃跑反应，"
+    },
+    {
+      "start": 146.04,
+      "end": 148.56,
+      "en": "humans feel when stressed.",
+      "zh": "人类在受到压力时会感到。"
+    },
+    {
+      "start": 148.56,
+      "end": 154.88,
+      "en": "Here psychologist Dr. Emma Russell explains these responses for BBC Radio 4's All in",
+      "zh": "心理学家艾玛·拉塞尔 (Emma Russell) 博士在 BBC 广播 4 台的《All in》中解释了这些反应"
+    },
+    {
+      "start": 154.88,
+      "end": 155.88,
+      "en": "the Mind.",
+      "zh": "心灵。"
+    },
+    {
+      "start": 155.88,
+      "end": 162.1,
+      "en": "So a fight response is usually when we try to dominate or belittle other people.",
+      "zh": "因此，当我们试图主宰或贬低他人时，通常会出现战斗反应。"
+    },
+    {
+      "start": 162.1,
+      "end": 166.28,
+      "en": "The emails that are hostile in tone, language,",
+      "zh": "这些电子邮件的语气、语言充满敌意，"
+    },
+    {
+      "start": 166.28,
+      "end": 170.12,
+      "en": "or even see seeing senior personnel in on the message",
+      "zh": "甚至在消息中看到高级人员"
+    },
+    {
+      "start": 170.12,
+      "end": 172.84,
+      "en": "in order to elevate an issue and put someone in their place.",
+      "zh": "为了提升问题并将某人置于其位置。"
+    },
+    {
+      "start": 172.84,
+      "end": 175.64,
+      "en": "Then the flight response is when people try",
+      "zh": "那么当人们尝试时就会做出飞行反应"
+    },
+    {
+      "start": 175.64,
+      "end": 178.56,
+      "en": "to protect themselves by withdrawing or avoiding.",
+      "zh": "通过退缩或回避来保护自己。"
+    },
+    {
+      "start": 178.56,
+      "end": 179.6,
+      "en": "They won't reply.",
+      "zh": "他们不会回复。"
+    },
+    {
+      "start": 179.6,
+      "end": 182.2,
+      "en": "Or if they do reply, maybe they don't answer",
+      "zh": "或者即使他们回复了，也许他们不会回复"
+    },
+    {
+      "start": 182.2,
+      "end": 183.96,
+      "en": "all of the points in the email",
+      "zh": "电子邮件中的所有要点"
+    },
+    {
+      "start": 183.96,
+      "end": 191.28,
+      "en": "or they're just trying to get it off their plate. The fight response can make us belittle someone, make them feel inferior",
+      "zh": "或者他们只是想摆脱困境。打斗反应会让我们贬低某人，让他们感到自卑"
+    },
+    {
+      "start": 191.28,
+      "end": 197.84,
+      "en": "or unimportant. For example, a boss sends a group email in which they give someone else the credit",
+      "zh": "或不重要。例如，老板发送了一封群组电子邮件，其中将功劳归功于其他人"
+    },
+    {
+      "start": 197.84,
+      "end": 209.12,
+      "en": "for the work you did. The boss wants to put you in your place, an idiom meaning to show someone that they are less important than they think they are.",
+      "zh": "为了你所做的工作。老板想让你就位，这是一个习语，意思是向某人表明他们没有他们想象的那么重要。"
+    },
+    {
+      "start": 209.68,
+      "end": 215.44,
+      "en": "The flight response, meanwhile, can be seen when co-workers ignore your message",
+      "zh": "同时，当同事忽略您的消息时，可以看到飞行响应"
+    },
+    {
+      "start": 215.44,
+      "end": 217.68,
+      "en": "or give a quick, unhelpful reply.",
+      "zh": "或者给出一个快速、无益的答复。"
+    },
+    {
+      "start": 218.56,
+      "end": 221.68,
+      "en": "Such colleagues want to get work off their plate.",
+      "zh": "这些同事希望摆脱工作负担。"
+    },
+    {
+      "start": 222.24,
+      "end": 225.24,
+      "en": "Another idiom meaning to remove tasks from your own",
+      "zh": "另一个习语，意思是从自己的任务中删除任务"
+    },
+    {
+      "start": 225.24,
+      "end": 230.36,
+      "en": "workload and give them to someone else to deal with. Unfortunately, when",
+      "zh": "工作量并交给其他人来处理。不幸的是，当"
+    },
+    {
+      "start": 230.36,
+      "end": 235.8,
+      "en": "stressed and working to a deadline is hard to make sure all your emails are",
+      "zh": "压力很大并且要按时完成工作很难确保所有电子邮件都收到"
+    },
+    {
+      "start": 235.8,
+      "end": 241.2,
+      "en": "polite. That's what Emma Russell said when she spoke to BBC Radio 4's all in",
+      "zh": "有礼貌的。这是艾玛·拉塞尔 (Emma Russell) 在接受 BBC 广播 4 台“全力以赴”采访时所说的话"
+    },
+    {
+      "start": 241.2,
+      "end": 247.16,
+      "en": "the mind. Because we're operating in these environments where we are all quite frazzled, we are",
+      "zh": "头脑。因为我们在这样的环境中工作，我们都非常疲惫，所以我们"
+    },
+    {
+      "start": 247.16,
+      "end": 250.44,
+      "en": "more at risk of engaging in instability.",
+      "zh": "更有陷入不稳定的风险。"
+    },
+    {
+      "start": 250.44,
+      "end": 253.92,
+      "en": "We're more likely to be on civil when we're frazzled.",
+      "zh": "当我们疲惫不堪时，我们更有可能表现出礼貌。"
+    },
+    {
+      "start": 253.92,
+      "end": 259.44,
+      "en": "An informal adjective describing feeling tired or anxious because you're doing too many",
+      "zh": "一个非正式的形容词，描述因为做了太多而感到疲倦或焦虑"
+    },
+    {
+      "start": 259.44,
+      "end": 261.64,
+      "en": "things at the same time.",
+      "zh": "事情同时发生。"
+    },
+    {
+      "start": 261.64,
+      "end": 264.12,
+      "en": "Luckily, there were ways to help.",
+      "zh": "幸运的是，有一些方法可以提供帮助。"
+    },
+    {
+      "start": 264.12,
+      "end": 266.96,
+      "en": "If you feel angry when writing an email,",
+      "zh": "如果您在写电子邮件时感到生气，"
+    },
+    {
+      "start": 266.96,
+      "end": 269.36,
+      "en": "pause before you hit send,",
+      "zh": "在点击发送之前暂停，"
+    },
+    {
+      "start": 269.36,
+      "end": 272.56,
+      "en": "one day it might save your friendship",
+      "zh": "有一天它可能会拯救你的友谊"
+    },
+    {
+      "start": 272.56,
+      "end": 274.6,
+      "en": "or even your job.",
+      "zh": "甚至是你的工作。"
+    },
+    {
+      "start": 274.6,
+      "end": 278.4,
+      "en": "Okay, Becca, I'm going to politely ask you",
+      "zh": "好吧，贝卡，我会礼貌地问你"
+    },
+    {
+      "start": 278.4,
+      "end": 282.28,
+      "en": "to please reveal the answer to your question.",
+      "zh": "请透露您问题的答案。"
+    },
+    {
+      "start": 282.28,
+      "end": 284.08,
+      "en": "Of course, Bill.",
+      "zh": "当然，比尔."
+    },
+    {
+      "start": 284.08,
+      "end": 288.56,
+      "en": "I asked you who sent the email requiring workers",
+      "zh": "我问你这封需要工人的邮件是谁发的"
+    },
+    {
+      "start": 288.56,
+      "end": 291.84,
+      "en": "to justify their employment or resign?",
+      "zh": "为他们的就业或辞职辩护？"
+    },
+    {
+      "start": 291.84,
+      "end": 296,
+      "en": "I said that I thought it might have been JD Vance.",
+      "zh": "我说我认为可能是 JD Vance。"
+    },
+    {
+      "start": 296,
+      "end": 298.88,
+      "en": "Well, we're not going to fire you, Phil.",
+      "zh": "好吧，我们不会解雇你，菲尔。"
+    },
+    {
+      "start": 298.88,
+      "end": 300.08,
+      "en": "But you are wrong.",
+      "zh": "但你错了。"
+    },
+    {
+      "start": 300.08,
+      "end": 303.04,
+      "en": "The correct answer was Elon Musk.",
+      "zh": "正确答案是埃隆·马斯克。"
+    },
+    {
+      "start": 303.04,
+      "end": 306.16,
+      "en": "OK, let's recap the vocabulary we've learned.",
+      "zh": "好吧，让我们回顾一下我们学过的词汇。"
+    },
+    {
+      "start": 306.16,
+      "end": 310,
+      "en": "Starting with the idiom, put someone on the defensive,",
+      "zh": "从成语开始，让某人处于守势，"
+    },
+    {
+      "start": 310,
+      "end": 313.04,
+      "en": "meaning to make someone feel threatened or unsure.",
+      "zh": "意思是让某人感到受到威胁或不确定。"
+    },
+    {
+      "start": 313.52,
+      "end": 319.12,
+      "en": "The adjective uncivil means impolite, and we have a similar noun that's",
+      "zh": "形容词 uncivil 的意思是不礼貌，我们有一个类似的名词"
+    },
+    {
+      "start": 319.12,
+      "end": 320.48,
+      "en": "in civility.",
+      "zh": "在文明礼貌中。"
+    },
+    {
+      "start": 320.48,
+      "end": 325.64,
+      "en": "To belittle someone means to make them feel inferior or unimportant.",
+      "zh": "贬低某人意味着让他们感到自卑或不重要。"
+    },
+    {
+      "start": 325.64,
+      "end": 330.94,
+      "en": "If you put someone in their place, you show them that they're not as important as they think",
+      "zh": "如果你把某人放在他们的位置上，你就向他们表明他们并不像他们想象的那么重要"
+    },
+    {
+      "start": 330.94,
+      "end": 331.94,
+      "en": "they are.",
+      "zh": "他们是。"
+    },
+    {
+      "start": 331.94,
+      "end": 337.3,
+      "en": "To get something off your plate means to give someone else a task or problem instead",
+      "zh": "To get some things off yourplate 意味着把任务或问题交给别人"
+    },
+    {
+      "start": 337.3,
+      "end": 339.84,
+      "en": "of dealing with it yourself.",
+      "zh": "自己处理它。"
+    },
+    {
+      "start": 339.84,
+      "end": 345.52,
+      "en": "And finally, if you're frazzled, you feel tired or anxious because you're doing too much.",
+      "zh": "最后，如果你疲惫不堪，你会因为做的太多而感到疲倦或焦虑。"
+    },
+    {
+      "start": 346.48,
+      "end": 352.56,
+      "en": "Once again, our six minutes are up. If you want to know more about communication at work,",
+      "zh": "我们的六分钟时间又到了。如果您想了解更多关于工作中沟通的知识，"
+    },
+    {
+      "start": 352.56,
+      "end": 359.04,
+      "en": "check out our series Office English. It's on our website along with a quiz and a worksheet",
+      "zh": "查看我们的办公英语系列。它与测验和工作表一起在我们的网站上"
+    },
+    {
+      "start": 359.04,
+      "end": 366.08,
+      "en": "for this episode. And that's BBC LearningEnglish.com. But now, it's goodbye.",
+      "zh": "对于这一集。这就是 BBC LearningEnglish.com。但现在，是再见了。"
+    },
+    {
+      "start": 366.08,
+      "end": 366.8,
+      "en": "Bye!",
+      "zh": "再见！"
+    }
+  ]
+}

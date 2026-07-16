@@ -1,0 +1,426 @@
+{
+  "sourceId": "voa-video-01",
+  "duration": 300.373375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 13.98,
+      "en": "Let's learn English.",
+      "zh": "我们来学英语吧。"
+    },
+    {
+      "start": 13.98,
+      "end": 25.63,
+      "en": "Hi, are",
+      "zh": "嗨，你在-"
+    },
+    {
+      "start": 25.63,
+      "end": 37.28,
+      "en": "you on a-",
+      "zh": "续：嗨，你在-"
+    },
+    {
+      "start": 37.28,
+      "end": 39.24,
+      "en": "Yes, hi there, are you Pete?",
+      "zh": "是的，嗨，你是皮特吗？"
+    },
+    {
+      "start": 39.24,
+      "end": 40.24,
+      "en": "I am Pete.",
+      "zh": "我是皮特。"
+    },
+    {
+      "start": 40.24,
+      "end": 41.64,
+      "en": "Nice to meet you.",
+      "zh": "很高兴见到你。"
+    },
+    {
+      "start": 41.64,
+      "end": 43.48,
+      "en": "Oh, oh, oh.",
+      "zh": "哦，哦，哦。"
+    },
+    {
+      "start": 43.48,
+      "end": 45.4,
+      "en": "Listen. Hi. Listen.",
+      "zh": "听着。你好。听着。"
+    },
+    {
+      "start": 45.4,
+      "end": 47.4,
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "start": 49.4,
+      "end": 51.4,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 54.8,
+      "end": 56.8,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 57.4,
+      "end": 59.4,
+      "en": "I am Pete.",
+      "zh": "我是皮特。"
+    },
+    {
+      "start": 61.4,
+      "end": 63.4,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 63.4,
+      "end": 67,
+      "en": "Speak and say your name. Speak.",
+      "zh": "说并说出你的名字。说。"
+    },
+    {
+      "start": 69,
+      "end": 84,
+      "en": "Speak and say your name.",
+      "zh": "说并说出你的名字。"
+    },
+    {
+      "start": 87,
+      "end": 93,
+      "en": "Listen. Nice to meet you.",
+      "zh": "听。很高兴认识你。"
+    },
+    {
+      "start": 93,
+      "end": 108.32,
+      "en": "Speak. Let's try that again.",
+      "zh": "请说话。我们再试一次。"
+    },
+    {
+      "start": 108.32,
+      "end": 110.32,
+      "en": "I'm Anna.",
+      "zh": "我是安娜。"
+    },
+    {
+      "start": 110.32,
+      "end": 111.32,
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。"
+    },
+    {
+      "start": 111.32,
+      "end": 112.32,
+      "en": "I'm Pete.",
+      "zh": "我是皮特。"
+    },
+    {
+      "start": 112.32,
+      "end": 113.32,
+      "en": "Anna.",
+      "zh": "安娜。"
+    },
+    {
+      "start": 113.32,
+      "end": 115.36,
+      "en": "Is that A-M-A?",
+      "zh": "是 A-M-A 吗？"
+    },
+    {
+      "start": 115.36,
+      "end": 116.36,
+      "en": "No.",
+      "zh": "不。"
+    },
+    {
+      "start": 116.36,
+      "end": 117.52,
+      "en": "A-N-N-A.",
+      "zh": "A-N-N-A（拼读“安娜”）。"
+    },
+    {
+      "start": 117.52,
+      "end": 118.52,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 118.52,
+      "end": 121.52,
+      "en": "I'm Anna.",
+      "zh": "我是安娜。"
+    },
+    {
+      "start": 121.52,
+      "end": 127,
+      "en": "A-N-N-A. and A. I'm Ana",
+      "zh": "A-N-N-A。我是安娜"
+    },
+    {
+      "start": 127,
+      "end": 132,
+      "en": "A",
+      "zh": "字母 A。"
+    },
+    {
+      "start": 132,
+      "end": 133,
+      "en": "N",
+      "zh": "字母 N。"
+    },
+    {
+      "start": 133,
+      "end": 134,
+      "en": "A",
+      "zh": "字母 A。"
+    },
+    {
+      "start": 134,
+      "end": 146.89,
+      "en": "Speak and say",
+      "zh": "请说出你的名字。"
+    },
+    {
+      "start": 146.89,
+      "end": 159.79,
+      "en": "your name. Welcome",
+      "zh": "欢迎来到欧文街 140 号。"
+    },
+    {
+      "start": 159.79,
+      "end": 176.98,
+      "en": "to 140 Irving Street.",
+      "zh": "续：请说出你的名字。欢迎来到欧文街 140 号。"
+    },
+    {
+      "start": 176.98,
+      "end": 185,
+      "en": "I knew apartments. Hi. Are you on a-? Yes. Hi there. Are you Pete?",
+      "zh": "我知道公寓。你好。你在-吗？是的。你好呀。你是皮特吗？"
+    },
+    {
+      "start": 185,
+      "end": 186,
+      "en": "I am Pete.",
+      "zh": "我是皮特。"
+    },
+    {
+      "start": 186,
+      "end": 187,
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。"
+    },
+    {
+      "start": 187,
+      "end": 188,
+      "en": "Oh, oh.",
+      "zh": "哦哦。"
+    },
+    {
+      "start": 188,
+      "end": 189,
+      "en": "Oh.",
+      "zh": "哦。"
+    },
+    {
+      "start": 189,
+      "end": 190,
+      "en": "Let's try that again.",
+      "zh": "我们再试一次。"
+    },
+    {
+      "start": 190,
+      "end": 191,
+      "en": "I'm a little bit scared.",
+      "zh": "我有点害怕。"
+    },
+    {
+      "start": 201,
+      "end": 202,
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "start": 202,
+      "end": 203,
+      "en": "Are you on a-?",
+      "zh": "你在 - 吗？"
+    },
+    {
+      "start": 203,
+      "end": 204,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 204,
+      "end": 205.6,
+      "en": "Hi there. Are you Pete? I am Pete.",
+      "zh": "你好。你是皮特吗？我是皮特。"
+    },
+    {
+      "start": 205.6,
+      "end": 207,
+      "en": "Nice to meet you.",
+      "zh": "很高兴见到你。"
+    },
+    {
+      "start": 207,
+      "end": 208.8,
+      "en": "Oh, oh, oh.",
+      "zh": "哦，哦，哦。"
+    },
+    {
+      "start": 208.8,
+      "end": 211,
+      "en": "Let's try that again.",
+      "zh": "让我们再试一次。"
+    },
+    {
+      "start": 211,
+      "end": 213,
+      "en": "I'm on a, nice to meet you.",
+      "zh": "我在，很高兴见到你。"
+    },
+    {
+      "start": 213,
+      "end": 214.6,
+      "en": "I'm Pete.",
+      "zh": "我是皮特。"
+    },
+    {
+      "start": 214.6,
+      "end": 217.2,
+      "en": "On a, is that A-M-A?",
+      "zh": "在 a，是 A-M-A 吗？"
+    },
+    {
+      "start": 217.2,
+      "end": 220.2,
+      "en": "No, A-N-N-A.",
+      "zh": "不，A-N-N-A。"
+    },
+    {
+      "start": 220.2,
+      "end": 222.6,
+      "en": "Well, on a with two ends.",
+      "zh": "那么，在有两端的 a。"
+    },
+    {
+      "start": 222.6,
+      "end": 227,
+      "en": "Welcome to 140 Irving Street.",
+      "zh": "欢迎来到 140 欧文街。"
+    },
+    {
+      "start": 227,
+      "end": 229,
+      "en": "My new apartment.",
+      "zh": "我的新公寓。"
+    },
+    {
+      "start": 229,
+      "end": 231,
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "start": 231,
+      "end": 234,
+      "en": "Here's how to practice.",
+      "zh": "这是练习方法。"
+    },
+    {
+      "start": 234,
+      "end": 235,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 235,
+      "end": 238,
+      "en": "Appartiment.",
+      "zh": "公寓。"
+    },
+    {
+      "start": 238,
+      "end": 240,
+      "en": "Record yourself.",
+      "zh": "给自己录音。"
+    },
+    {
+      "start": 240,
+      "end": 243,
+      "en": "Appartiment.",
+      "zh": "公寓。"
+    },
+    {
+      "start": 243,
+      "end": 256,
+      "en": "Then listen. apartment apartment and listen apartment",
+      "zh": "然后听。公寓 公寓和聆听公寓"
+    },
+    {
+      "start": 256,
+      "end": 267,
+      "en": "An apartment is a rented room or set of rooms.",
+      "zh": "公寓是租用的房间或一组房间。"
+    },
+    {
+      "start": 271.68,
+      "end": 273.88,
+      "en": "Slow speech.",
+      "zh": "说话慢。"
+    },
+    {
+      "start": 273.88,
+      "end": 275.92,
+      "en": "I am Pete.",
+      "zh": "我是皮特。"
+    },
+    {
+      "start": 275.92,
+      "end": 277.52,
+      "en": "Fast speech.",
+      "zh": "说话快。"
+    },
+    {
+      "start": 277.52,
+      "end": 279.92,
+      "en": "I am Pete.",
+      "zh": "我是皮特。"
+    },
+    {
+      "start": 279.92,
+      "end": 282.12,
+      "en": "I am.",
+      "zh": "我是。"
+    },
+    {
+      "start": 282.12,
+      "end": 284.16,
+      "en": "I'm.",
+      "zh": "我。"
+    },
+    {
+      "start": 284.16,
+      "end": 286,
+      "en": "Now you try it.",
+      "zh": "现在你试试。"
+    },
+    {
+      "start": 286,
+      "end": 288,
+      "en": "Say your name.",
+      "zh": "说出你的名字。"
+    }
+  ]
+}

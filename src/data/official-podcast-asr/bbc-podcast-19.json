@@ -1,0 +1,504 @@
+{
+  "sourceId": "bbc-podcast-19",
+  "duration": 375.2693125,
+  "captions": [
+    {
+      "start": 0,
+      "end": 5.36,
+      "en": "6 New English From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com 的 6 种新英语"
+    },
+    {
+      "start": 8.32,
+      "end": 12.48,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 12.48,
+      "end": 17.04,
+      "en": "And I'm Becker. Neil, what do the following animals having common?",
+      "zh": "我是贝克尔。尼尔，以下动物有什么共同点？"
+    },
+    {
+      "start": 17.84,
+      "end": 20.96,
+      "en": "Zebra's, giant pandas and magpies.",
+      "zh": "斑马、大熊猫和喜鹊。"
+    },
+    {
+      "start": 20.96,
+      "end": 27,
+      "en": "That's pretty easy, Becker. They're all black and white. Right, but do you know",
+      "zh": "这很简单，贝克尔。它们都是黑白的。没错，但是你知道吗"
+    },
+    {
+      "start": 27,
+      "end": 33.54,
+      "en": "why these animals evolved to be black and white? Mmm, I'm not so sure, probably something",
+      "zh": "为什么这些动物进化成黑白的？嗯，我不太确定，可能有什么"
+    },
+    {
+      "start": 33.54,
+      "end": 38.8,
+      "en": "about survival. That's usually the answer, isn't it? It is. The animal world is full",
+      "zh": "关于生存。这通常就是答案，不是吗？这是。动物世界很丰富"
+    },
+    {
+      "start": 38.8,
+      "end": 44.96,
+      "en": "of color, shiny blue peacocks and bright green frogs. But in fact, hundreds of animal species",
+      "zh": "颜色，闪亮的蓝色孔雀和亮绿色的青蛙。但事实上，有数百种动物"
+    },
+    {
+      "start": 44.96,
+      "end": 45.28,
+      "en": "black and white. In this episode we'll try to find out why. While also... blue peacocks and bright green frogs. But in fact, hundreds of animal species are black",
+      "zh": "黑色和白色。在本集中，我们将尝试找出原因。同时还有……蓝孔雀和亮绿色的青蛙。但事实上，数百种动物都是黑色的"
+    },
+    {
+      "start": 45.28,
+      "end": 50.88,
+      "en": "and white. In this episode, we'll try to find out why, while also learning some useful",
+      "zh": "和白色。在本集中，我们将尝试找出原因，同时也学习一些有用的知识"
+    },
+    {
+      "start": 50.88,
+      "end": 56.48,
+      "en": "new words and phrases. And remember, all the vocabulary from this episode is available",
+      "zh": "新单词和短语。请记住，本集中的所有词汇都可用"
+    },
+    {
+      "start": 56.48,
+      "end": 59.48,
+      "en": "on our website, BBCLearningEnglish.com.",
+      "zh": "在我们的网站 BBCLearningEnglish.com 上。"
+    },
+    {
+      "start": 59.48,
+      "end": 66.24,
+      "en": "Okay, time for a question for you, Becca. According to one theory, some animals are black and white",
+      "zh": "好的，贝卡，现在该问你一个问题了。根据一种理论，有些动物是黑白相间的"
+    },
+    {
+      "start": 66.24,
+      "end": 69.7,
+      "en": "to warn potential predators that they're dangerous",
+      "zh": "警告潜在的掠食者他们很危险"
+    },
+    {
+      "start": 69.7,
+      "end": 71.54,
+      "en": "or they taste bad.",
+      "zh": "或者它们味道不好。"
+    },
+    {
+      "start": 71.54,
+      "end": 74.5,
+      "en": "But what is the scientific term for this?",
+      "zh": "但这的科学术语是什么？"
+    },
+    {
+      "start": 74.5,
+      "end": 79.5,
+      "en": "Is it a, camouflage, b, mimicry, or c,",
+      "zh": "是a，伪装，b，拟态，还是c，"
+    },
+    {
+      "start": 79.94,
+      "end": 81.14,
+      "en": "apposomatism?",
+      "zh": "附体主义？"
+    },
+    {
+      "start": 82.1,
+      "end": 88.72,
+      "en": "Well, Neil, I'm going to go with c, just because I've never heard of that word before.",
+      "zh": "好吧，尼尔，我会选择 c，因为我以前从未听说过这个词。"
+    },
+    {
+      "start": 88.72,
+      "end": 89.72,
+      "en": "OK.",
+      "zh": "好的。"
+    },
+    {
+      "start": 89.72,
+      "end": 91.52,
+      "en": "I like her style.",
+      "zh": "我喜欢她的风格。"
+    },
+    {
+      "start": 91.52,
+      "end": 96.6,
+      "en": "Some scientists think Zebra's distinctive black and white stripes prevent bites from",
+      "zh": "一些科学家认为斑马独特的黑白条纹可以防止被咬伤"
+    },
+    {
+      "start": 96.6,
+      "end": 98.84,
+      "en": "flies and other insects.",
+      "zh": "苍蝇和其他昆虫。"
+    },
+    {
+      "start": 98.84,
+      "end": 104.76,
+      "en": "Zoologists Dr Martin Howe tested this theory by covering horses, a close relative of the",
+      "zh": "动物学家马丁·豪博士通过研究马（马的近亲）来验证这一理论。"
+    },
+    {
+      "start": 104.76,
+      "end": 106,
+      "en": "Zebra, in stripes.",
+      "zh": "斑马，有条纹。"
+    },
+    {
+      "start": 106.8,
+      "end": 112,
+      "en": "Here Martin discusses his experiment with Caroline Steele from BBC World Service",
+      "zh": "马丁在这里与 BBC 国际频道的卡罗琳·斯蒂尔讨论了他的实验"
+    },
+    {
+      "start": 112,
+      "end": 117.84,
+      "en": "program Crowd Science. Do we know what it is about the stripes that's putting them off?",
+      "zh": "群体科学计划。我们知道条纹是什么让他们望而却步吗？"
+    },
+    {
+      "start": 117.84,
+      "end": 123.76,
+      "en": "Is it somehow like visually confusing? We originally set out to test whether",
+      "zh": "是不是有点像视觉上的混乱？我们最初打算测试是否"
+    },
+    {
+      "start": 123.76,
+      "end": 126.52,
+      "en": "maybe there were these optical illusions at play.",
+      "zh": "也许这些视错觉在起作用。"
+    },
+    {
+      "start": 126.52,
+      "end": 130.68,
+      "en": "So we did a whole bunch of tests where we tried different patterns of rugs, but it turned",
+      "zh": "所以我们做了一大堆测试，尝试了不同图案的地毯，但结果却相反"
+    },
+    {
+      "start": 130.68,
+      "end": 136.28,
+      "en": "out that practically every high contrast pattern, every black and white pattern we used,",
+      "zh": "发现几乎每一个高对比度图案，我们使用的每一个黑白图案，"
+    },
+    {
+      "start": 136.28,
+      "end": 139.96,
+      "en": "almost every pattern was really effective at stopping flies.",
+      "zh": "几乎每种图案都能有效地阻止苍蝇。"
+    },
+    {
+      "start": 139.96,
+      "end": 145.04,
+      "en": "Martin conducted a whole bunch of, meaning a lot of tests using different colours and",
+      "zh": "马丁进行了大量的测试，这意味着使用不同的颜色和"
+    },
+    {
+      "start": 145.04,
+      "end": 150.52,
+      "en": "patterns, black and white stripes created an optical illusion, a visual trick that makes",
+      "zh": "图案、黑白条纹创造了一种视错觉，一种视觉技巧，使"
+    },
+    {
+      "start": 150.52,
+      "end": 154.16,
+      "en": "your eyes see things differently from how they really are.",
+      "zh": "你的眼睛看到的事物与它们真实的样子不同。"
+    },
+    {
+      "start": 154.16,
+      "end": 158.84,
+      "en": "As a result, the flies were put off, they lost interest and didn't bite.",
+      "zh": "结果，苍蝇被推迟了，失去了兴趣，不再叮咬。"
+    },
+    {
+      "start": 158.84,
+      "end": 165.76,
+      "en": "So zebras stripes confuse insects, telling them to look elsewhere for food. But are there other",
+      "zh": "因此，斑马条纹会迷惑昆虫，告诉它们到别处寻找食物。但还有其他的吗"
+    },
+    {
+      "start": 165.76,
+      "end": 168.4,
+      "en": "reasons animals are black and white?",
+      "zh": "动物为什么是黑白色的？"
+    },
+    {
+      "start": 168.4,
+      "end": 173.44,
+      "en": "Nobody who's seen giant pandas in a zoo would find them hard to spot, against a grassy background",
+      "zh": "在动物园里见过大熊猫的人都不会发现它们在草地背景下很难被发现"
+    },
+    {
+      "start": 173.44,
+      "end": 178.64,
+      "en": "they stand out easily. But seen from a distance in the Snowy mountain forest where they live,",
+      "zh": "他们很容易脱颖而出。但在他们居住的雪山森林里远远望去，"
+    },
+    {
+      "start": 178.64,
+      "end": 181.52,
+      "en": "black and white makes the perfect disguise.",
+      "zh": "黑色和白色是完美的伪装。"
+    },
+    {
+      "start": 181.52,
+      "end": 185,
+      "en": "Here's Professor Tim Carro, a world authority on animal behavior,",
+      "zh": "这是蒂姆·卡罗教授，动物行为领域的世界权威，"
+    },
+    {
+      "start": 185,
+      "end": 190,
+      "en": "explaining more to Caroline Steele for BBC World Services Crowd Science.",
+      "zh": "向 BBC World Services Crowd Science 的 Caroline Steele 解释更多信息。"
+    },
+    {
+      "start": 190,
+      "end": 195,
+      "en": "The giveaway for me was 15 photos of Giant Pandas",
+      "zh": "我的赠品是 15 张大熊猫的照片"
+    },
+    {
+      "start": 195,
+      "end": 199,
+      "en": "taken either fairly close up orage of distance.",
+      "zh": "采取相当近的距离或距离。"
+    },
+    {
+      "start": 199,
+      "end": 203,
+      "en": "And in two of those photos, I was unable to see anything in the picture",
+      "zh": "在其中两张照片中，我看不到照片中的任何东西"
+    },
+    {
+      "start": 203,
+      "end": 206.76,
+      "en": "other than rocks and snow.",
+      "zh": "除了岩石和雪。"
+    },
+    {
+      "start": 206.76,
+      "end": 211.16,
+      "en": "And then later on I realised that in fact there was a giant pander in the centre of that",
+      "zh": "后来我才意识到，其实那东西的中心有一个巨大的迎合者。"
+    },
+    {
+      "start": 211.16,
+      "end": 217.24,
+      "en": "picture some distance away, but immediately that that clicked in my mind.",
+      "zh": "画面在远处，但立刻就在我脑海中闪现。"
+    },
+    {
+      "start": 217.24,
+      "end": 222.12,
+      "en": "The pandas were so well camouflaged, Tim couldn't spot them in the photos. That's when",
+      "zh": "熊猫伪装得很好，蒂姆在照片中找不到它们。就在那时"
+    },
+    {
+      "start": 222.12,
+      "end": 228.84,
+      "en": "something clicked in his mind, a phrase used when you suddenly understand something after trying for a long time.",
+      "zh": "他脑子里突然灵光乍现，这是当你尝试了很长时间后突然明白某件事时使用的短语。"
+    },
+    {
+      "start": 228.84,
+      "end": 234.52,
+      "en": "Tim understood that Pandas used colour to hide. He calls this a giveaway, something that",
+      "zh": "蒂姆明白熊猫用颜色来隐藏。他称之为赠品，"
+    },
+    {
+      "start": 234.52,
+      "end": 238.96,
+      "en": "makes it easy for people to discover something secret or unknown.",
+      "zh": "使人们很容易发现一些秘密或未知的东西。"
+    },
+    {
+      "start": 238.96,
+      "end": 245.92,
+      "en": "So, are animals black and white to repel insects like zebras? Or for camouflage like Pandas? Let's give the final word to Hannah Rowland, a researcher into another black and white to repel insects like zebras, or for camouflage like pandas. Let's give the final",
+      "zh": "那么，黑白相间的动物是为了驱除斑马等昆虫吗？或者像熊猫一样伪装？让我们把最终的结论交给汉娜·罗兰(Hannah Rowland)，她是一名研究人员，研究了另一种黑白颜色，用于驱除斑马等昆虫，或用于熊猫等伪装。让我们给出最后的"
+    },
+    {
+      "start": 245.92,
+      "end": 251.04,
+      "en": "word to Hannah Rowland, a researcher into another black and white animal penguins.",
+      "zh": "汉娜·罗兰（Hannah Rowland）是另一种黑白动物企鹅的研究员。"
+    },
+    {
+      "start": 251.84,
+      "end": 257.04,
+      "en": "Really, science never has a black and white answer. Excuse the pun,",
+      "zh": "确实，科学从来没有非黑即白的答案。原谅双关语，"
+    },
+    {
+      "start": 258.64,
+      "end": 265.48,
+      "en": "with penguins being black and white. It's often a very complex mixture of reasons.",
+      "zh": "企鹅是黑色和白色的。这通常是多种原因的非常复杂的混合。"
+    },
+    {
+      "start": 265.48,
+      "end": 270.04,
+      "en": "The answer to why animals are black and white is not black and white.",
+      "zh": "为什么动物是黑白的，答案不是黑白的。"
+    },
+    {
+      "start": 270.04,
+      "end": 275,
+      "en": "A situation described as black and white means one where it's easy to understand what's",
+      "zh": "被描述为非黑即白的情况意味着很容易理解是什么"
+    },
+    {
+      "start": 275,
+      "end": 276.48,
+      "en": "right and wrong.",
+      "zh": "对与错。"
+    },
+    {
+      "start": 276.48,
+      "end": 280.92,
+      "en": "In fact, there's no one reason why animals are black and white.",
+      "zh": "事实上，动物是黑白色的没有任何原因。"
+    },
+    {
+      "start": 280.92,
+      "end": 288,
+      "en": "Separists avoid bites, pandas hide from predators, and some animals like skunks warn other animals they're dangerous.",
+      "zh": "分离主义者避免被咬，熊猫躲避掠食者，臭鼬等一些动物警告其他动物它们很危险。"
+    },
+    {
+      "start": 288,
+      "end": 291,
+      "en": "It all depends on the specific animal.",
+      "zh": "这一切都取决于具体的动物。"
+    },
+    {
+      "start": 291,
+      "end": 295,
+      "en": "And talking of skunks reminds me of my question, Becca.",
+      "zh": "谈论臭鼬让我想起了我的问题，贝卡。"
+    },
+    {
+      "start": 295,
+      "end": 302,
+      "en": "According to one theory, some animals are black and white to warn potential predators they're dangerous or taste bad.",
+      "zh": "根据一种理论，一些动物是黑白相间的，以警告潜在的捕食者它们很危险或味道不好。"
+    },
+    {
+      "start": 302,
+      "end": 309.68,
+      "en": "But what is the scientific term? And I chose to see a pessimatism, because I never heard of it before.",
+      "zh": "但科学术语是什么？我选择看到悲观主义，因为我以前从未听说过它。"
+    },
+    {
+      "start": 309.68,
+      "end": 315.04,
+      "en": "Well, that's a great way of choosing, and it's done well for you because you're correct.",
+      "zh": "嗯，这是一个很好的选择方式，而且它对你来说很好，因为你是对的。"
+    },
+    {
+      "start": 315.04,
+      "end": 317.08,
+      "en": "Wooo!",
+      "zh": "呜呜！"
+    },
+    {
+      "start": 317.08,
+      "end": 321.92,
+      "en": "Okay, let's recap the vocabulary we've learned starting with optical illusion.",
+      "zh": "好吧，让我们回顾一下我们从视错觉开始学过的词汇。"
+    },
+    {
+      "start": 321.92,
+      "end": 325.36,
+      "en": "A visual trick where your eyes perceive things differently",
+      "zh": "一种视觉技巧，让你的眼睛以不同的方式感知事物"
+    },
+    {
+      "start": 325.36,
+      "end": 331.04,
+      "en": "from how they really are. A whole bunch of something means a lot of something.",
+      "zh": "从他们的真实情况来看。一大堆东西意味着很多东西。"
+    },
+    {
+      "start": 331.04,
+      "end": 336.28,
+      "en": "If something puts you off, it causes you to dislike it or lose interest.",
+      "zh": "如果某件事让你厌烦，它会导致你不喜欢它或失去兴趣。"
+    },
+    {
+      "start": 336.28,
+      "end": 341.2,
+      "en": "A giveaway is something that makes it easy for people to discover something secret or",
+      "zh": "赠品是让人们很容易发现秘密或东西的东西"
+    },
+    {
+      "start": 341.2,
+      "end": 342.28,
+      "en": "unknown.",
+      "zh": "未知。"
+    },
+    {
+      "start": 342.28,
+      "end": 347.28,
+      "en": "The phrase something clicked in my mind is used when you suddenly understand something",
+      "zh": "当你突然明白某事时，会使用“something clicked in my mind”这句话"
+    },
+    {
+      "start": 347.28,
+      "end": 348.52,
+      "en": "at last.",
+      "zh": "终于。"
+    },
+    {
+      "start": 348.52,
+      "end": 353.68,
+      "en": "And finally, if you describe something as black and white, you mean it's easy to understand",
+      "zh": "最后，如果你用黑与白来描述某件事，你的意思是它很容易理解"
+    },
+    {
+      "start": 353.68,
+      "end": 355.94,
+      "en": "what is right and wrong.",
+      "zh": "什么是对的，什么是错的。"
+    },
+    {
+      "start": 355.94,
+      "end": 361.64,
+      "en": "Once again, our six minutes are up, but head over to our website, BBCLearningEnglish.com,",
+      "zh": "六分钟时间又到了，请访问我们的网站 BBCLearningEnglish.com，"
+    },
+    {
+      "start": 361.64,
+      "end": 364.52,
+      "en": "for a quiz and worksheet for this episode.",
+      "zh": "本集的测验和工作表。"
+    },
+    {
+      "start": 364.52,
+      "end": 367,
+      "en": "See you there soon, but for now it's goodbye.",
+      "zh": "很快再见，但现在是再见了。"
+    },
+    {
+      "start": 367,
+      "end": 368,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 368,
+      "end": 374,
+      "en": "6 New English from BBC LearningEnglish.com",
+      "zh": "来自 BBC LearningEnglish.com 的 6 种新英语"
+    }
+  ]
+}

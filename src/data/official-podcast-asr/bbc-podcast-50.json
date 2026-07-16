@@ -1,0 +1,534 @@
+{
+  "sourceId": "bbc-podcast-50",
+  "duration": 393.420375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7.12,
+      "end": 11.56,
+      "en": "Hello and welcome to 6 Minute English from BBC Learning English.",
+      "zh": "您好，欢迎收看 BBC 英语学习的 6 分钟英语。"
+    },
+    {
+      "start": 11.56,
+      "end": 17.56,
+      "en": "I'm Phil and today we have Hannah joining us again from BBC Podcast What in the World?",
+      "zh": "我是菲尔，今天 BBC 播客汉娜再次加入我们，世界到底是什么？"
+    },
+    {
+      "start": 17.56,
+      "end": 18.76,
+      "en": "Welcome Hannah.",
+      "zh": "欢迎汉娜。"
+    },
+    {
+      "start": 18.76,
+      "end": 21.64,
+      "en": "Hey Phil, it is so great to be back here.",
+      "zh": "嘿菲尔，很高兴回到这里。"
+    },
+    {
+      "start": 21.64,
+      "end": 27.2,
+      "en": "So, I'm wondering, do you do things that you think are good for the planet?",
+      "zh": "所以，我想知道，你是否做了你认为对地球有益的事情？"
+    },
+    {
+      "start": 27.2,
+      "end": 30.96,
+      "en": "Oh, I try, but I don't think I do enough.",
+      "zh": "哦，我尝试了，但我认为我做得还不够。"
+    },
+    {
+      "start": 30.96,
+      "end": 34.88,
+      "en": "So maybe I cycle more than I drive,",
+      "zh": "所以也许我骑自行车的时间比开车的时间多，"
+    },
+    {
+      "start": 34.88,
+      "end": 36.88,
+      "en": "and I try to recycle things,",
+      "zh": "我尝试回收东西，"
+    },
+    {
+      "start": 36.88,
+      "end": 39.36,
+      "en": "but I should be doing a lot more.",
+      "zh": "但我应该做更多的事情。"
+    },
+    {
+      "start": 39.36,
+      "end": 42.96,
+      "en": "But some people think that to deal with climate change,",
+      "zh": "但也有人认为，要应对气候变化，"
+    },
+    {
+      "start": 42.96,
+      "end": 45.68,
+      "en": "we can't just rely on individuals.",
+      "zh": "我们不能仅仅依靠个人。"
+    },
+    {
+      "start": 45.68,
+      "end": 51.52,
+      "en": "Phil, it's not up to you and me. We need to actually change the way our economy works,",
+      "zh": "菲尔，这不取决于你和我。我们需要真正改变我们的经济运作方式"
+    },
+    {
+      "start": 51.52,
+      "end": 57.12,
+      "en": "and this is an idea called Degrove, and we've been investigating it at what in the world,",
+      "zh": "这是一个叫做德格罗夫的想法，我们一直在研究它到底是什么，"
+    },
+    {
+      "start": 57.12,
+      "end": 59.44,
+      "en": "and we're going to learn a bit more about it today.",
+      "zh": "今天我们将进一步了解它。"
+    },
+    {
+      "start": 59.44,
+      "end": 66.12,
+      "en": "But first, our quiz question. World leaders promised in 2015 to limit global temperature",
+      "zh": "但首先，我们的测验问题。世界领导人2015年承诺限制全球气温"
+    },
+    {
+      "start": 66.12,
+      "end": 73.04,
+      "en": "rises, but what was the limit they agreed to? Was it a 1.5 degree Celsius,",
+      "zh": "上升，但他们同意的上限是多少？是1.5摄氏度吗"
+    },
+    {
+      "start": 73.04,
+      "end": 81.8,
+      "en": "B 2.5 degrees Celsius, or C 3.5 degrees Celsius? I think I know this one,",
+      "zh": "B 2.5 摄氏度，还是 C 3.5 摄氏度？我想我认识这个"
+    },
+    {
+      "start": 81.8,
+      "end": 86,
+      "en": "Phil. I think it's 1.5 degrees Celsius.",
+      "zh": "菲尔.我认为是1.5摄氏度。"
+    },
+    {
+      "start": 86,
+      "end": 90,
+      "en": "Ooh, okay, we'll find out the answer later in the programme.",
+      "zh": "哦，好吧，我们稍后节目中就会找到答案。"
+    },
+    {
+      "start": 90,
+      "end": 94,
+      "en": "So, Hannah, you've been researching de-growth.",
+      "zh": "所以，汉娜，你一直在研究去生长。"
+    },
+    {
+      "start": 94,
+      "end": 96,
+      "en": "What does that mean?",
+      "zh": "这意味着什么？"
+    },
+    {
+      "start": 96,
+      "end": 102,
+      "en": "Well, Phil, traditionally governments have always wanted to grow the economy.",
+      "zh": "嗯，菲尔，传统上政府一直希望发展经济。"
+    },
+    {
+      "start": 102,
+      "end": 105.08,
+      "en": "More money, more jobs, more stuff.",
+      "zh": "更多的钱，更多的工作，更多的东西。"
+    },
+    {
+      "start": 105.08,
+      "end": 109.44,
+      "en": "But de-growth is a different way of thinking about things.",
+      "zh": "但去增长是一种不同的思考事物的方式。"
+    },
+    {
+      "start": 109.44,
+      "end": 113.08,
+      "en": "Some people say that to tackle the climate crisis,",
+      "zh": "有人说，要应对气候危机，"
+    },
+    {
+      "start": 113.08,
+      "end": 115.6,
+      "en": "we need to stop our economies from growing.",
+      "zh": "我们需要阻止我们的经济增长。"
+    },
+    {
+      "start": 115.6,
+      "end": 118.36,
+      "en": "We need to stop using and making more",
+      "zh": "我们需要停止使用和制造更多"
+    },
+    {
+      "start": 118.36,
+      "end": 122.52,
+      "en": "and focus on using fewer of the earth's natural resources.",
+      "zh": "并专注于使用更少的地球自然资源。"
+    },
+    {
+      "start": 122.52,
+      "end": 130.78,
+      "en": "The people who support the idea of de-growth are often called de-growthers. Right, okay, so de-growthers argue we",
+      "zh": "支持“去增长”观点的人通常被称为“去增长者”。是的，好吧，所以去增长者认为我们"
+    },
+    {
+      "start": 130.78,
+      "end": 136.82,
+      "en": "should make and use less stuff. Yes, mostly. It's a little bit more complex than",
+      "zh": "应该制作和使用更少的东西。是的，大部分是。它比"
+    },
+    {
+      "start": 136.82,
+      "end": 141.58,
+      "en": "that and I spoke to BBC journalist Alvaro Alvarez who told me more about the idea.",
+      "zh": "我采访了 BBC 记者阿尔瓦罗·阿尔瓦雷斯 (Alvaro Alvarez)，他向我详细介绍了这个想法。"
+    },
+    {
+      "start": 141.58,
+      "end": 146.24,
+      "en": "So de-growth is not saying that we need to reduce everything.",
+      "zh": "因此，去增长并不是说我们需要减少一切。"
+    },
+    {
+      "start": 146.24,
+      "end": 152.48,
+      "en": "It's saying that we need to decrease some elements of our production that are not beneficial.",
+      "zh": "这意味着我们需要减少生产中的一些无益元素。"
+    },
+    {
+      "start": 152.48,
+      "end": 159.96,
+      "en": "An example of those elements would be fast fashion, private jets, the beef meat industry.",
+      "zh": "这些元素的一个例子是快时尚、私人飞机、牛肉行业。"
+    },
+    {
+      "start": 159.96,
+      "end": 162.44,
+      "en": "So it's not about decreasing everything.",
+      "zh": "所以这并不是要减少一切。"
+    },
+    {
+      "start": 162.44,
+      "end": 168.92,
+      "en": "Alvaro says that D'Glufers believe we should reduce some elements of production.",
+      "zh": "阿尔瓦罗说，D'Glufers 认为我们应该减少一些生产要素。"
+    },
+    {
+      "start": 168.92,
+      "end": 171.96,
+      "en": "An element of something is a part of something.",
+      "zh": "某物的元素是某物的一部分。"
+    },
+    {
+      "start": 171.96,
+      "end": 178.08,
+      "en": "And according to Alvaro, these elements of production are not believed to be beneficial",
+      "zh": "根据阿尔瓦罗的说法，这些生产要素被认为没有好处"
+    },
+    {
+      "start": 178.08,
+      "end": 181.56,
+      "en": "if something's beneficial is useful or good.",
+      "zh": "如果某件事是有益的，那么它就是有用的或好的。"
+    },
+    {
+      "start": 181.56,
+      "end": 189.94,
+      "en": "One example of a kind of production that de-growthers disagree with is fast fashion. Fast fashion refers to clothes that are made",
+      "zh": "去增长者不同意的一种生产方式的一个例子是快时尚。快时尚是指制作出来的衣服"
+    },
+    {
+      "start": 189.94,
+      "end": 194.94,
+      "en": "very cheaply and quickly so that customers can afford to buy new outfits more",
+      "zh": "非常便宜且快速，以便顾客有能力购买更多新服装"
+    },
+    {
+      "start": 194.94,
+      "end": 201.98,
+      "en": "often. Exactly. And before we go any further, many economists do not think that",
+      "zh": "经常。确切地。在我们进一步讨论之前，许多经济学家并不认为"
+    },
+    {
+      "start": 201.98,
+      "end": 209.72,
+      "en": "DeGrothe is a good idea. Some of them argue that it would create more poverty, and some economists believe Degrove",
+      "zh": "德格罗特是个好主意。他们中的一些人认为这会造成更多的贫困，而一些经济学家则认为德格罗夫"
+    },
+    {
+      "start": 209.72,
+      "end": 213.54,
+      "en": "would actually make it harder to solve the climate crisis.",
+      "zh": "实际上会使解决气候危机变得更加困难。"
+    },
+    {
+      "start": 213.54,
+      "end": 219.64,
+      "en": "For example, Professor Sam van Kalser, an economist at Cambridge University in the UK,",
+      "zh": "例如，英国剑桥大学经济学家 Sam van Kalser 教授，"
+    },
+    {
+      "start": 219.64,
+      "end": 225.68,
+      "en": "spoke to you on what in the world, and he argues that De-growth could limit innovation.",
+      "zh": "与您谈论了世界上发生的事情，他认为去增长可能会限制创新。"
+    },
+    {
+      "start": 225.68,
+      "end": 233,
+      "en": "I think De-growth underestimates the power of innovation. De-growth underestimates the",
+      "zh": "我认为去增长低估了创新的力量。去增长低估了"
+    },
+    {
+      "start": 233,
+      "end": 239.64,
+      "en": "need for investment that we need in new technology and in new solutions. And De-growth",
+      "zh": "我们需要对新技术和新解决方案进行投资。和去生长"
+    },
+    {
+      "start": 239.64,
+      "end": 245,
+      "en": "underestimates the social sort of feasibility of what they propose.",
+      "zh": "低估了他们提议的社会可行性。"
+    },
+    {
+      "start": 245.84,
+      "end": 248.2,
+      "en": "So Professor Fankhauser thinks that",
+      "zh": "所以 Fankhauser 教授认为"
+    },
+    {
+      "start": 248.2,
+      "end": 252.56,
+      "en": "to degrowth underestimates many things such as innovation.",
+      "zh": "去增长低估了许多事情，例如创新。"
+    },
+    {
+      "start": 252.56,
+      "end": 254.52,
+      "en": "If you underestimate something,",
+      "zh": "如果你低估了某件事，"
+    },
+    {
+      "start": 254.52,
+      "end": 258.24,
+      "en": "you don't understand the true importance or size of it.",
+      "zh": "你不了解它的真正重要性或规模。"
+    },
+    {
+      "start": 258.24,
+      "end": 260.8,
+      "en": "Another factor that Professor Fankhauser says",
+      "zh": "Fankhauser教授所说的另一个因素"
+    },
+    {
+      "start": 260.8,
+      "end": 267.12,
+      "en": "is underestimated by degrowth is the feasibility of social change.",
+      "zh": "去增长低估了社会变革的可行性。"
+    },
+    {
+      "start": 267.12,
+      "end": 271.8,
+      "en": "Feasibility means the possibility that something can be achieved.",
+      "zh": "可行性是指实现某件事的可能性。"
+    },
+    {
+      "start": 271.8,
+      "end": 274.76,
+      "en": "It comes from the adjective feasible.",
+      "zh": "它来自形容词“可行”。"
+    },
+    {
+      "start": 274.76,
+      "end": 279.24,
+      "en": "For example, I could say that I think it's feasible for us to finish this podcast",
+      "zh": "例如，我可以说我认为我们完成这个播客是可行的"
+    },
+    {
+      "start": 279.24,
+      "end": 280.4,
+      "en": "in six minutes.",
+      "zh": "六分钟后。"
+    },
+    {
+      "start": 280.4,
+      "end": 282.24,
+      "en": "I think we can do it.",
+      "zh": "我想我们能做到。"
+    },
+    {
+      "start": 282.24,
+      "end": 284.64,
+      "en": "Well Phil, we're going to have to get a move on.",
+      "zh": "好吧，菲尔，我们得继续前进了。"
+    },
+    {
+      "start": 284.64,
+      "end": 287.56,
+      "en": "I think it's time to hear the answer to your quiz question.",
+      "zh": "我想是时候听听你的测验问题的答案了。"
+    },
+    {
+      "start": 287.56,
+      "end": 292.96,
+      "en": "I asked how much world leaders agreed to limit global temperature rises to.",
+      "zh": "我问世界领导人同意将全球气温上升限制在多少范围内。"
+    },
+    {
+      "start": 292.96,
+      "end": 296.36,
+      "en": "The answer is 1.5 degrees Celsius,",
+      "zh": "答案是1.5摄氏度，"
+    },
+    {
+      "start": 296.36,
+      "end": 301.44,
+      "en": "which scientists believe is needed to stop the worst impacts of climate change.",
+      "zh": "科学家认为，这是阻止气候变化最严重影响所必需的。"
+    },
+    {
+      "start": 301.44,
+      "end": 302.96,
+      "en": "I got it right.",
+      "zh": "我猜对了。"
+    },
+    {
+      "start": 302.96,
+      "end": 308.88,
+      "en": "OK, so let's recap some of the vocabulary we've learned, starting with the growth,",
+      "zh": "好的，让我们回顾一下我们学过的一些词汇，从成长开始，"
+    },
+    {
+      "start": 308.88,
+      "end": 314.12,
+      "en": "which is the economic idea that we should use and make less stuff.",
+      "zh": "这是我们应该使用和制造更少的东西的经济理念。"
+    },
+    {
+      "start": 314.12,
+      "end": 317.56,
+      "en": "An element of something means a part of something.",
+      "zh": "某事物的元素意味着某事物的一部分。"
+    },
+    {
+      "start": 317.56,
+      "end": 320.44,
+      "en": "Beneficial means useful or good.",
+      "zh": "有益的意思是有用或好的。"
+    },
+    {
+      "start": 320.44,
+      "end": 324.96,
+      "en": "Fast fashion refers to clothes that are made cheaply and quickly so that people can buy",
+      "zh": "快时尚是指廉价、快速制作的衣服，以便人们可以购买"
+    },
+    {
+      "start": 324.96,
+      "end": 326,
+      "en": "them more often.",
+      "zh": "他们更频繁地。"
+    },
+    {
+      "start": 326,
+      "end": 332,
+      "en": "And if you underestimate something, you don't understand the true importance or size of it.",
+      "zh": "如果你低估了某件事，你就无法理解它的真正重要性或规模。"
+    },
+    {
+      "start": 332,
+      "end": 336,
+      "en": "The feasibility of something is the likelihood that it can be achieved.",
+      "zh": "某件事的可行性是指它能够实现的可能性。"
+    },
+    {
+      "start": 336,
+      "end": 341,
+      "en": "We can also describe something as feasible or unfeasible.",
+      "zh": "我们还可以将某事描述为可行或不可行。"
+    },
+    {
+      "start": 341,
+      "end": 344,
+      "en": "We can do it. We can't do it.",
+      "zh": "我们能做到。我们做不到。"
+    },
+    {
+      "start": 344,
+      "end": 349.28,
+      "en": "Phil, once again, our six minutes are up, but there is just a little bit more time for me",
+      "zh": "菲尔，我们的六分钟又到了，但我还有一点时间"
+    },
+    {
+      "start": 349.28,
+      "end": 355.16,
+      "en": "to tell you more about my podcast What in the World. We have a new episode every single",
+      "zh": "告诉你更多关于我的播客“What in the World”的信息。我们每集都有一个新剧集"
+    },
+    {
+      "start": 355.16,
+      "end": 361.32,
+      "en": "weekday and we talk about the news trending topics. In fact, it's a great place to come",
+      "zh": "工作日和我们谈论新闻热门话题。事实上，这是一个很棒的地方"
+    },
+    {
+      "start": 361.32,
+      "end": 365.12,
+      "en": "and learn some new vocabulary about things that are happening in the world.",
+      "zh": "并学习一些关于世界上正在发生的事情的新词汇。"
+    },
+    {
+      "start": 365.12,
+      "end": 370.84,
+      "en": "Yes, if you've found this episode interesting, try watching What in the World on YouTube",
+      "zh": "是的，如果您觉得这一集很有趣，请尝试在 YouTube 上观看 What in the World"
+    },
+    {
+      "start": 370.84,
+      "end": 373.36,
+      "en": "with subtitles to practice your English.",
+      "zh": "带字幕练习英语。"
+    },
+    {
+      "start": 373.36,
+      "end": 377.84,
+      "en": "There's a link in the notes for this episode and don't forget to try the quiz and",
+      "zh": "本集的笔记中有一个链接，不要忘记尝试一下测验"
+    },
+    {
+      "start": 377.84,
+      "end": 381.08,
+      "en": "worksheet at BBCLearningEnglish.com.",
+      "zh": "BCLearningEnglish.com 上的工作表。"
+    },
+    {
+      "start": 381.08,
+      "end": 384.16,
+      "en": "Phil, thank you so much for having me again on 6 Minute English.",
+      "zh": "菲尔，非常感谢你再次邀请我参加六分钟英语节目。"
+    },
+    {
+      "start": 384.16,
+      "end": 385.04,
+      "en": "Bye for now. Bye!",
+      "zh": "暂时再见。再见！"
+    }
+  ]
+}

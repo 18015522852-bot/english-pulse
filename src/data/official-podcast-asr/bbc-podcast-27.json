@@ -1,0 +1,522 @@
+{
+  "sourceId": "bbc-podcast-27",
+  "duration": 375.5764375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.56,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.56,
+      "end": 5.36,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7.76,
+      "end": 11.52,
+      "en": "Hello, this is 6 Minute English from BBC Learning English.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。"
+    },
+    {
+      "start": 11.52,
+      "end": 12.24,
+      "en": "I'm Neil.",
+      "zh": "我是尼尔。"
+    },
+    {
+      "start": 12.24,
+      "end": 14.08,
+      "en": "And I'm Beth.",
+      "zh": "我是贝丝。"
+    },
+    {
+      "start": 14.08,
+      "end": 21.68,
+      "en": "Neil, when you're chatting with friends, do you usually have the same or different opinion on things going on in the world?",
+      "zh": "尼尔，当你和朋友聊天时，你通常对世界上发生的事情有相同还是不同的看法？"
+    },
+    {
+      "start": 21.68,
+      "end": 27.28,
+      "en": "Oh, well, that's interesting. I think I probably have quite similar",
+      "zh": "哦，好吧，这很有趣。我想我可能有很相似的"
+    },
+    {
+      "start": 27.28,
+      "end": 33.2,
+      "en": "opinions and that's kind of why we're friends. Ah, well, we might like to believe that we're",
+      "zh": "意见，这就是我们成为朋友的原因。啊，好吧，我们可能愿意相信我们是"
+    },
+    {
+      "start": 33.2,
+      "end": 39.44,
+      "en": "accepting and tolerant of others' beliefs, but for many people it can be difficult to communicate",
+      "zh": "接受和宽容他人的信仰，但对许多人来说沟通可能很困难"
+    },
+    {
+      "start": 39.44,
+      "end": 48.56,
+      "en": "with people who have very different opinions to our own. And this lack of acceptance could be increasing with our use of social media.",
+      "zh": "与那些与我们观点截然不同的人。随着我们对社交媒体的使用，这种不被接受的情况可能会加剧。"
+    },
+    {
+      "start": 48.56,
+      "end": 53.44,
+      "en": "For example, algorithms tend to show us what we already like and agree with.",
+      "zh": "例如，算法倾向于向我们展示我们已经喜欢和同意的内容。"
+    },
+    {
+      "start": 53.44,
+      "end": 56.56,
+      "en": "Of course, we can't always agree with everyone else.",
+      "zh": "当然，我们不能总是同意其他人的观点。"
+    },
+    {
+      "start": 56.56,
+      "end": 61.52,
+      "en": "We all have personal opinions and beliefs on topics like religion and politics.",
+      "zh": "我们对宗教和政治等话题都有个人观点和信仰。"
+    },
+    {
+      "start": 61.52,
+      "end": 69.12,
+      "en": "But some worry that it's becoming more and more common to react with violence when they disagree, than to solve disagreements together peacefully.",
+      "zh": "但一些人担心，当他们意见不一致时，以暴力做出反应，而不是和平地共同解决分歧，这种情况变得越来越普遍。"
+    },
+    {
+      "start": 69.12,
+      "end": 76.32,
+      "en": "So are we becoming a more divided society? Divided means in disagreement with and separated",
+      "zh": "那么我们的社会是否会变得更加分裂？分开是指意见不合、分开"
+    },
+    {
+      "start": 76.32,
+      "end": 82.44,
+      "en": "from others to not be together. And how can we be more accepting and open to the opinions",
+      "zh": "来自别人的不在一起。我们怎样才能更加接受和开放意见"
+    },
+    {
+      "start": 82.44,
+      "end": 86.32,
+      "en": "of others? That's what we'll be discussing in this program,",
+      "zh": "其他人的？这就是我们将在本期节目中讨论的内容"
+    },
+    {
+      "start": 86.32,
+      "end": 92.56,
+      "en": "and as usual, we'll be learning some useful new words and phrases. Remember, you can find",
+      "zh": "和往常一样，我们将学习一些有用的新单词和短语。记住，你可以找到"
+    },
+    {
+      "start": 92.56,
+      "end": 97.92,
+      "en": "all the vocabulary from this program on our website, BBClearningenglish.com.",
+      "zh": "该计划的所有词汇均位于我们的网站 BBClearningenglish.com 上。"
+    },
+    {
+      "start": 97.92,
+      "end": 103.2,
+      "en": "But first, I have a question for you, Beth. According to a recent Ipsos poll,",
+      "zh": "但首先，我有一个问题要问你，贝丝。根据益普索 (Ipsos) 最近的一项民意调查显示，"
+    },
+    {
+      "start": 103.2,
+      "end": 107.76,
+      "en": "What percentage of the British population believes society is divided?",
+      "zh": "有多少英国人认为社会是分裂的？"
+    },
+    {
+      "start": 107.76,
+      "end": 112.96,
+      "en": "Is it A, 20%, B, 50% or C, 80%?",
+      "zh": "是A，20%，B，50%还是C，80%？"
+    },
+    {
+      "start": 112.96,
+      "end": 116.4,
+      "en": "Oh, I'm going to say 50%.",
+      "zh": "哦，我想说50%。"
+    },
+    {
+      "start": 116.4,
+      "end": 119.84,
+      "en": "Well, we'll find out the answer later in the program.",
+      "zh": "好吧，我们稍后会在节目中找到答案。"
+    },
+    {
+      "start": 119.84,
+      "end": 124.72,
+      "en": "Paul Dolan, Professor of Behavioral Science at the London School of Economics,",
+      "zh": "Paul Dolan，伦敦经济学院行为科学教授，"
+    },
+    {
+      "start": 124.72,
+      "end": 130.1,
+      "en": "thinks we should learn how to control our emotions and be open to discussions when we disagree.",
+      "zh": "认为我们应该学会如何控制自己的情绪，并在意见不一致时进行讨论。"
+    },
+    {
+      "start": 130.1,
+      "end": 136,
+      "en": "Here he explains more about how to do this on BBC World Service program all in the mind.",
+      "zh": "在这里，他在 BBC World Service 节目中详细解释了如何做到这一点。"
+    },
+    {
+      "start": 136,
+      "end": 143,
+      "en": "Generally, we're going to be making better decisions and more respectfully if we calm down.",
+      "zh": "一般来说，如果我们冷静下来，我们会做出更好、更尊重的决定。"
+    },
+    {
+      "start": 143,
+      "end": 145.76,
+      "en": "It takes 15 minutes when you're proper aroused",
+      "zh": "当你处于适当的兴奋状态时需要15分钟"
+    },
+    {
+      "start": 145.76,
+      "end": 147.4,
+      "en": "for the amygdala to calm down,",
+      "zh": "让杏仁核平静下来"
+    },
+    {
+      "start": 147.4,
+      "end": 149.72,
+      "en": "but within a few seconds it can start calming down, right?",
+      "zh": "但几秒钟之内它就会开始平静下来，对吗？"
+    },
+    {
+      "start": 149.72,
+      "end": 152.04,
+      "en": "You take a deep breath and you start feeling calmer.",
+      "zh": "你深吸一口气，你开始感觉平静一些。"
+    },
+    {
+      "start": 152.04,
+      "end": 154.64,
+      "en": "It's not to say that always being calm is good,",
+      "zh": "并不是说总是保持冷静就很好，"
+    },
+    {
+      "start": 154.64,
+      "end": 156.04,
+      "en": "anger can be motivational,",
+      "zh": "愤怒可以成为动力，"
+    },
+    {
+      "start": 156.04,
+      "end": 158.6,
+      "en": "and positive emotions actually can be very good for us.",
+      "zh": "积极的情绪实际上对我们非常有好处。"
+    },
+    {
+      "start": 158.6,
+      "end": 160.32,
+      "en": "Generally people make better decisions",
+      "zh": "一般来说，人们会做出更好的决定"
+    },
+    {
+      "start": 160.32,
+      "end": 163.08,
+      "en": "and are more engaging and more open when they're happier.",
+      "zh": "当他们更快乐时，他们会更投入、更开放。"
+    },
+    {
+      "start": 163.08,
+      "end": 166,
+      "en": "But much of the time it will be just the case of calming down,",
+      "zh": "但很多时候只是平静下来，"
+    },
+    {
+      "start": 166,
+      "end": 169,
+      "en": "so try and take some of the heat out of the environment.",
+      "zh": "因此，请尝试从环境中带走一些热量。"
+    },
+    {
+      "start": 169,
+      "end": 173,
+      "en": "Paul thinks we should take time to calm down when we feel aroused,",
+      "zh": "保罗认为当我们感到兴奋时我们应该花时间冷静下来，"
+    },
+    {
+      "start": 173,
+      "end": 177,
+      "en": "which here means to feel anger or strong disagreements.",
+      "zh": "这里的意思是感到愤怒或强烈的分歧。"
+    },
+    {
+      "start": 177,
+      "end": 180,
+      "en": "He said it takes 15 minutes for the amygdala,",
+      "zh": "他说杏仁核需要15分钟，"
+    },
+    {
+      "start": 180,
+      "end": 183,
+      "en": "the part of the brain that experiences emotions",
+      "zh": "大脑中体验情绪的部分"
+    },
+    {
+      "start": 183,
+      "end": 185,
+      "en": "to calm down when we're aroused.",
+      "zh": "当我们被唤醒时冷静下来。"
+    },
+    {
+      "start": 185,
+      "end": 190,
+      "en": "Well, anger can be motivational, make us more determined and enthusiastic.",
+      "zh": "嗯，愤怒可以激励人，让我们更加坚定和热情。"
+    },
+    {
+      "start": 190,
+      "end": 194,
+      "en": "Paul says people can speak more openly when they're happier,",
+      "zh": "保罗说人们在更快乐的时候可以更开诚布公地说话，"
+    },
+    {
+      "start": 194,
+      "end": 197,
+      "en": "when heat is taken out of the environment.",
+      "zh": "当热量从环境中被带走时。"
+    },
+    {
+      "start": 197,
+      "end": 201,
+      "en": "Heat in this context means an intense feeling like anger.",
+      "zh": "在这种情况下，热意味着一种强烈的感觉，比如愤怒。"
+    },
+    {
+      "start": 201,
+      "end": 209.28,
+      "en": "Now, one recent dating experiment looked into what people say they want in an ideal partner,",
+      "zh": "现在，最近的一项约会实验调查了人们对理想伴侣的期望，"
+    },
+    {
+      "start": 209.28,
+      "end": 214.64,
+      "en": "according to their dating profile. Research has found that many single people included",
+      "zh": "根据他们的约会资料。研究发现，许多单身人士包括"
+    },
+    {
+      "start": 214.64,
+      "end": 220.4,
+      "en": "details on things like what they want their partner to look like, their height, the political",
+      "zh": "诸如他们希望伴侣是什么样子、身高、政治倾向等细节"
+    },
+    {
+      "start": 220.4,
+      "end": 226.04,
+      "en": "party they vote for, but many also say they want a partner who is open-minded",
+      "zh": "他们投票支持的政党，但许多人也表示他们想要一个思想开放的合作伙伴"
+    },
+    {
+      "start": 226.04,
+      "end": 231.52,
+      "en": "and tolerant of different views. If you are open-minded, you're willing to listen to and",
+      "zh": "并包容不同的观点。如果你思想开放，你愿意倾听并倾听"
+    },
+    {
+      "start": 231.52,
+      "end": 233.16,
+      "en": "consider new ideas.",
+      "zh": "考虑新想法。"
+    },
+    {
+      "start": 233.16,
+      "end": 238.68,
+      "en": "However, the researchers concluded that while people want a partner to be open-minded and",
+      "zh": "然而，研究人员得出的结论是，虽然人们希望伴侣思想开放、"
+    },
+    {
+      "start": 238.68,
+      "end": 244.2,
+      "en": "tolerant, they don't want to be very open-minded themselves. So how can we be more open",
+      "zh": "宽容，他们不想自己心胸很开阔。那么我们如何才能更加开放"
+    },
+    {
+      "start": 244.2,
+      "end": 245.68,
+      "en": "to getting to know people",
+      "zh": "去认识人"
+    },
+    {
+      "start": 245.68,
+      "end": 250.64,
+      "en": "that we might disagree with? Here's Paul Dolan again talking to presenter Claudia Hammond",
+      "zh": "我们可能不同意？保罗·多兰再次与主持人克劳迪娅·哈蒙德交谈"
+    },
+    {
+      "start": 250.64,
+      "end": 256.64,
+      "en": "of BBC World Services All in the Mind. So I guess one very obvious answer is to get off",
+      "zh": "BBC 世界服务全心全意。所以我想一个非常明显的答案就是下车"
+    },
+    {
+      "start": 256.64,
+      "end": 261.18,
+      "en": "line. I mean, it's actually just get out more and meet people because it's what political",
+      "zh": "线。我的意思是，实际上只是多出去走走，结识一些人，因为这就是政治意义"
+    },
+    {
+      "start": 261.18,
+      "end": 264.12,
+      "en": "scientists think is the silver bullet. You know, the more you're around people that are",
+      "zh": "科学家认为这是灵丹妙药。你知道，你周围的人越多"
+    },
+    {
+      "start": 264.12,
+      "end": 268.72,
+      "en": "different, the more you realise that actually they've not that different and you become more tolerant like the money.",
+      "zh": "不同，你越意识到实际上他们并没有那么不同，你就会变得更加宽容，就像金钱一样。"
+    },
+    {
+      "start": 268.72,
+      "end": 274.52,
+      "en": "So, being around people that are different, I think that's probably the way that we're going to tackle that problem.",
+      "zh": "因此，与不同的人在一起，我认为这可能是我们解决这个问题的方法。"
+    },
+    {
+      "start": 274.52,
+      "end": 280.08,
+      "en": "Paul says political scientists think the silver bullet is to get offline and meet people.",
+      "zh": "保罗说，政治学家认为灵丹妙药是下线并与人见面。"
+    },
+    {
+      "start": 280.08,
+      "end": 284.16,
+      "en": "A silver bullet means a simple solution to a complicated problem.",
+      "zh": "银弹意味着复杂问题的简单解决方案。"
+    },
+    {
+      "start": 284.16,
+      "end": 289.04,
+      "en": "By meeting people who have different opinions and beliefs to you, the more you'll realize",
+      "zh": "通过遇到与你有不同观点和信仰的人，你会意识到更多"
+    },
+    {
+      "start": 289.04,
+      "end": 291.4,
+      "en": "they're not that different to you at all.",
+      "zh": "他们对你来说并没有什么不同。"
+    },
+    {
+      "start": 291.4,
+      "end": 296.96,
+      "en": "And that could make you more accepting and lead to a society that is less divided.",
+      "zh": "这可以让你更容易接受并导致一个更少分裂的社会。"
+    },
+    {
+      "start": 296.96,
+      "end": 301.76,
+      "en": "And speaking of divided, isn't it time you revealed the answer to your question, Neil?",
+      "zh": "说到分歧，尼尔，现在不正是你揭晓问题答案的时候吗？"
+    },
+    {
+      "start": 301.76,
+      "end": 311,
+      "en": "Yes, I asked what percentage of the British population believes society is divided according to a recent poll by the organisation, Ipsos.",
+      "zh": "是的，我问根据益普索组织最近的一项民意调查，有多少英国人认为社会存在分裂。"
+    },
+    {
+      "start": 311,
+      "end": 318,
+      "en": "I said 50% was that correct? It was not correct. It is in fact 80%.",
+      "zh": "我说50%对吗？这是不正确的。事实上是80%。"
+    },
+    {
+      "start": 318,
+      "end": 323.48,
+      "en": "Wow, that's a lot. Okay, let's recap the vocabulary we've learned in this program, starting",
+      "zh": "哇，这么多。好的，让我们回顾一下我们在这个程序中学到的词汇，开始"
+    },
+    {
+      "start": 323.48,
+      "end": 325.28,
+      "en": "with divided, which means",
+      "zh": "与分开，这意味着"
+    },
+    {
+      "start": 325.28,
+      "end": 327.24,
+      "en": "in disagreement, not together.",
+      "zh": "意见不合，不在一起。"
+    },
+    {
+      "start": 327.24,
+      "end": 330.88,
+      "en": "A roused means feel a strong emotion like anger.",
+      "zh": "被唤醒意味着感受到强烈的情绪，例如愤怒。"
+    },
+    {
+      "start": 330.88,
+      "end": 335.92,
+      "en": "If something is motivational, it makes us determined and enthusiastic.",
+      "zh": "如果某件事具有激励性，它就会让我们下定决心并充满热情。"
+    },
+    {
+      "start": 335.92,
+      "end": 339.28,
+      "en": "Heat means an intense feeling like anger.",
+      "zh": "热意味着一种强烈的感觉，比如愤怒。"
+    },
+    {
+      "start": 339.28,
+      "end": 344,
+      "en": "If you are open-minded, you are willing to listen to and consider new ideas.",
+      "zh": "如果你思想开放，你愿意倾听并考虑新的想法。"
+    },
+    {
+      "start": 344,
+      "end": 345.68,
+      "en": "And finally, a silver bullet",
+      "zh": "最后，银弹"
+    },
+    {
+      "start": 345.68,
+      "end": 352.48,
+      "en": "means a simple solution to a complicated problem. Once again our six minutes are up. If you've",
+      "zh": "意味着用简单的方法解决复杂的问题。我们的六分钟又到了。如果你有"
+    },
+    {
+      "start": 352.48,
+      "end": 358,
+      "en": "enjoyed this programme, why not try practicing the new vocabulary you've learnt with our worksheets?",
+      "zh": "喜欢这个节目，为什么不尝试用我们的工作表练习你学到的新词汇呢？"
+    },
+    {
+      "start": 358,
+      "end": 364.08,
+      "en": "It's available to download now from our website, BBCLearningEnglish.com, and you could also",
+      "zh": "现在可以从我们的网站 BBCLearningEnglish.com 下载，您也可以"
+    },
+    {
+      "start": 364.08,
+      "end": 367,
+      "en": "try out the quiz while you're there. Goodbye for now!",
+      "zh": "在那里尝试一下测验。暂时再见了！"
+    },
+    {
+      "start": 367,
+      "end": 368,
+      "en": "Goodbye!",
+      "zh": "再见！"
+    },
+    {
+      "start": 368,
+      "end": 370,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 370,
+      "end": 373,
+      "en": "From BBC LearningEnglish.com",
+      "zh": "来自 BBC LearningEnglish.com"
+    }
+  ]
+}

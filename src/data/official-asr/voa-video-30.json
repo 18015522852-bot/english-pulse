@@ -1,0 +1,378 @@
+{
+  "sourceId": "voa-video-30",
+  "duration": 300.3036875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 18.64,
+      "en": "Hello!",
+      "zh": "你好！"
+    },
+    {
+      "start": 18.64,
+      "end": 22.68,
+      "en": "Washington, D.C. sits on the Potomac River.",
+      "zh": "华盛顿特区坐落在波托马克河畔。"
+    },
+    {
+      "start": 22.68,
+      "end": 26.32,
+      "en": "This river is important to the history and culture of the city.",
+      "zh": "这条河对这座城市的历史和文化很重要。"
+    },
+    {
+      "start": 26.32,
+      "end": 35.4,
+      "en": "Today, I am at an outdoor seafood market near the Potomac River. Some say it is the oldest",
+      "zh": "今天，我在波托马克河附近的一个露天海鲜市场。有人说这是最古老的"
+    },
+    {
+      "start": 35.4,
+      "end": 42.4,
+      "en": "outdoor seafood market in the United States. I am here to buy seafood. Let's see what",
+      "zh": "美国的露天海鲜市场。我是来买海鲜的。让我们看看是什么"
+    },
+    {
+      "start": 42.4,
+      "end": 43.4,
+      "en": "They have.",
+      "zh": "他们有。"
+    },
+    {
+      "start": 48,
+      "end": 50,
+      "en": "Excuse me, Can you help me?",
+      "zh": "对不起，你能帮我吗？"
+    },
+    {
+      "start": 50,
+      "end": 52,
+      "en": "Sure. What do you need?",
+      "zh": "当然。你需要什么？"
+    },
+    {
+      "start": 52,
+      "end": 53,
+      "en": "Kate.",
+      "zh": "凯特."
+    },
+    {
+      "start": 53,
+      "end": 54,
+      "en": "Anna.",
+      "zh": "安娜."
+    },
+    {
+      "start": 54,
+      "end": 56,
+      "en": "What are you doing here?",
+      "zh": "你在这里做什么？"
+    },
+    {
+      "start": 56,
+      "end": 58,
+      "en": "I work here.",
+      "zh": "我在这里工作。"
+    },
+    {
+      "start": 58,
+      "end": 61,
+      "en": "You know, it's not easy to be a writer.",
+      "zh": "你知道，当一名作家并不容易。"
+    },
+    {
+      "start": 61,
+      "end": 63,
+      "en": "Yeah, I heard that.",
+      "zh": "是的，我听到了。"
+    },
+    {
+      "start": 63,
+      "end": 64,
+      "en": "Sorry.",
+      "zh": "对不起。"
+    },
+    {
+      "start": 64,
+      "end": 68.32,
+      "en": "But this job is great. I work outside by the",
+      "zh": "但这个工作很棒。我在外面工作"
+    },
+    {
+      "start": 68.32,
+      "end": 77.04,
+      "en": "river and I can eat all the free seafood I want. That is great pizza. In fact, I am here",
+      "zh": "河和我可以吃所有我想要的免费海鲜。那是很棒的披萨。其实我在这里"
+    },
+    {
+      "start": 77.04,
+      "end": 83.52,
+      "en": "to buy some seafood from my dinner party. You came to the right place. They have the freshest",
+      "zh": "从我的晚宴上买一些海鲜。您来对地方了。他们有最新鲜的"
+    },
+    {
+      "start": 83.52,
+      "end": 86.32,
+      "en": "seafood in town. How much money can you spend?",
+      "zh": "镇上的海鲜。你能花多少钱？"
+    },
+    {
+      "start": 86.32,
+      "end": 89.28,
+      "en": "I can only spend $50.",
+      "zh": "我只能花50美元。"
+    },
+    {
+      "start": 90.12,
+      "end": 92.12,
+      "en": "Okay, what do you want?",
+      "zh": "好吧，你想要什么？"
+    },
+    {
+      "start": 92.12,
+      "end": 95.52,
+      "en": "First, I want to buy some shrimp.",
+      "zh": "首先，我想买一些虾。"
+    },
+    {
+      "start": 96.52,
+      "end": 98.52,
+      "en": "Sure thing, follow me.",
+      "zh": "当然可以，跟着我吧。"
+    },
+    {
+      "start": 101.72,
+      "end": 111.72,
+      "en": "How much money can you spend?",
+      "zh": "你能花多少钱？"
+    },
+    {
+      "start": 111.72,
+      "end": 129.94,
+      "en": "I can only spend $50. How much shrimp do you want?",
+      "zh": "我只能花50美元。你要多少虾？"
+    },
+    {
+      "start": 129.94,
+      "end": 131.56,
+      "en": "How much do I need?",
+      "zh": "我需要多少？"
+    },
+    {
+      "start": 131.56,
+      "end": 135.92,
+      "en": "Four, five people.",
+      "zh": "四、五个人。"
+    },
+    {
+      "start": 135.92,
+      "end": 139.44,
+      "en": "Giver a pound of shrimp.",
+      "zh": "给一斤虾。"
+    },
+    {
+      "start": 139.44,
+      "end": 148.84,
+      "en": "Okay, now I want to buy some crabs.",
+      "zh": "好吧，现在我想买一些螃蟹。"
+    },
+    {
+      "start": 148.84,
+      "end": 151.84,
+      "en": "The crabs here are delicious.",
+      "zh": "这里的螃蟹很好吃。"
+    },
+    {
+      "start": 151.84,
+      "end": 157.96,
+      "en": "They are the best because they come from the nearby Chesapeake Bay.",
+      "zh": "它们是最好的，因为它们来自附近的切萨皮克湾。"
+    },
+    {
+      "start": 157.96,
+      "end": 169.8,
+      "en": "Walk this way. How many crabs do you want?",
+      "zh": "往这边走。你想要多少只螃蟹？"
+    },
+    {
+      "start": 169.8,
+      "end": 172.72,
+      "en": "I want a dozen crabs.",
+      "zh": "我想要十几只螃蟹。"
+    },
+    {
+      "start": 172.72,
+      "end": 175.04,
+      "en": "You should get the larger crabs.",
+      "zh": "你应该买更大的螃蟹。"
+    },
+    {
+      "start": 175.04,
+      "end": 177.2,
+      "en": "They have the most meat.",
+      "zh": "他们的肉最多。"
+    },
+    {
+      "start": 177.2,
+      "end": 181.32,
+      "en": "Then I want a dozen large crabs.",
+      "zh": "那我要十几只大螃蟹。"
+    },
+    {
+      "start": 181.32,
+      "end": 183.64,
+      "en": "Please.",
+      "zh": "请。"
+    },
+    {
+      "start": 183.64,
+      "end": 189.94,
+      "en": "Is that everything you need? Let's see see I have shrimp and crabs and a",
+      "zh": "这就是你所需要的一切吗？让我们看看我有虾、螃蟹和一个"
+    },
+    {
+      "start": 189.94,
+      "end": 196.08,
+      "en": "friend is bringing a salad and many ears of corn on the cob is that all the",
+      "zh": "朋友带来了沙拉和许多玉米棒子，所有的"
+    },
+    {
+      "start": 196.08,
+      "end": 205.36,
+      "en": "seafood that you need yes that'll be 49 95.95. Cash or credit?",
+      "zh": "你需要的海鲜是 49 95.95。现金还是信用卡？"
+    },
+    {
+      "start": 205.36,
+      "end": 206.48,
+      "en": "Credit, please.",
+      "zh": "请信用。"
+    },
+    {
+      "start": 211.72,
+      "end": 214.52,
+      "en": "You should get the larger crabs.",
+      "zh": "你应该买更大的螃蟹。"
+    },
+    {
+      "start": 222.68,
+      "end": 227,
+      "en": "They have the most meat.",
+      "zh": "他们的肉最多。"
+    },
+    {
+      "start": 227,
+      "end": 236,
+      "en": "On a... you love to eat seafood.",
+      "zh": "你喜欢吃海鲜。"
+    },
+    {
+      "start": 236,
+      "end": 239,
+      "en": "Can you grow up on the water?",
+      "zh": "你能在水里长大吗？"
+    },
+    {
+      "start": 239,
+      "end": 241,
+      "en": "No, I didn't.",
+      "zh": "不，我没有。"
+    },
+    {
+      "start": 241,
+      "end": 243,
+      "en": "But I love the water.",
+      "zh": "但我喜欢水。"
+    },
+    {
+      "start": 243,
+      "end": 245,
+      "en": "And I love being on the water.",
+      "zh": "我喜欢在水上。"
+    },
+    {
+      "start": 245,
+      "end": 247,
+      "en": "Do you know how to say?",
+      "zh": "你知道怎么说吗？"
+    },
+    {
+      "start": 247,
+      "end": 251,
+      "en": "Well, this afternoon, I am going on a boat.",
+      "zh": "嗯，今天下午，我要去坐船。"
+    },
+    {
+      "start": 251,
+      "end": 255,
+      "en": "You are full of surprises.",
+      "zh": "你充满了惊喜。"
+    },
+    {
+      "start": 255,
+      "end": 257,
+      "en": "What kind of boat is it?",
+      "zh": "这是一条什么样的船？"
+    },
+    {
+      "start": 257,
+      "end": 259,
+      "en": "A motor boat or a sailboat?",
+      "zh": "摩托艇还是帆船？"
+    },
+    {
+      "start": 259,
+      "end": 262,
+      "en": "It's a special boat, Pete.",
+      "zh": "这是一艘特别的船，皮特。"
+    },
+    {
+      "start": 262,
+      "end": 266,
+      "en": "Well, thanks for your help. See you later.",
+      "zh": "嗯，谢谢你的帮助。稍后见。"
+    },
+    {
+      "start": 266,
+      "end": 268,
+      "en": "See you on a...",
+      "zh": "再见，在..."
+    },
+    {
+      "start": 268,
+      "end": 269,
+      "en": "Wow.",
+      "zh": "哇。"
+    },
+    {
+      "start": 269,
+      "end": 271,
+      "en": "Honors a sailor.",
+      "zh": "向水手致敬。"
+    },
+    {
+      "start": 271,
+      "end": 276,
+      "en": "Who knew?",
+      "zh": "谁知道？"
+    },
+    {
+      "start": 276,
+      "end": 282,
+      "en": "Yes, rivers are important to the history and culture of Washington DC.",
+      "zh": "是的，河流对华盛顿特区的历史和文化很重要。"
+    },
+    {
+      "start": 282,
+      "end": 288.4,
+      "en": "And now I am part of this city's interesting waterfront culture.",
+      "zh": "现在我已成为这座城市有趣的海滨文化的一部分。"
+    },
+    {
+      "start": 289.68,
+      "end": 298.8,
+      "en": "Till next time!",
+      "zh": "下次再见！"
+    }
+  ]
+}

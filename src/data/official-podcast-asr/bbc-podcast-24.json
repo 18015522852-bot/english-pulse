@@ -1,0 +1,576 @@
+{
+  "sourceId": "bbc-podcast-24",
+  "duration": 392.1763125,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 Minute English",
+      "zh": "6分钟英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7.68,
+      "end": 11.68,
+      "en": "Hello and welcome to 6 Minute English from BBC Learning English.",
+      "zh": "您好，欢迎收看 BBC 英语学习的 6 分钟英语。"
+    },
+    {
+      "start": 11.68,
+      "end": 16.24,
+      "en": "I'm Neil and today we're joined by Hannah from the What in the World Podcast.",
+      "zh": "我是尼尔，今天来自 What in the World 播客的 Hannah 也加入了我们的行列。"
+    },
+    {
+      "start": 16.24,
+      "end": 24.08,
+      "en": "Hey Neil, it's great to be back. So Neil, do you think you're good at preparing for the future or for unexpected events?",
+      "zh": "嘿尼尔，很高兴回来。那么尼尔，你认为你擅长为未来或意外事件做准备吗？"
+    },
+    {
+      "start": 24.08,
+      "end": 28.4,
+      "en": "Mmm, reasonably good, I suppose.",
+      "zh": "嗯，我想还算不错。"
+    },
+    {
+      "start": 28.4,
+      "end": 30.64,
+      "en": "Depends what kind of event we're talking about.",
+      "zh": "取决于我们谈论的是哪种事件。"
+    },
+    {
+      "start": 30.64,
+      "end": 32.32,
+      "en": "All kinds of events.",
+      "zh": "各种事件。"
+    },
+    {
+      "start": 32.32,
+      "end": 34.96,
+      "en": "Now, I think I'm pretty organised,",
+      "zh": "现在我觉得我已经很有条理了"
+    },
+    {
+      "start": 34.96,
+      "end": 39.44,
+      "en": "but I only have enough food to last me about a week.",
+      "zh": "但我的食物只够维持一周左右。"
+    },
+    {
+      "start": 39.44,
+      "end": 43.04,
+      "en": "And today, we're talking all about preppers.",
+      "zh": "今天，我们谈论的是末日准备者。"
+    },
+    {
+      "start": 43.04,
+      "end": 48.56,
+      "en": "A prepper is someone who believes that disaster is likely to happen soon, and so they",
+      "zh": "末日准备者是相信灾难可能很快就会发生的人，因此他们"
+    },
+    {
+      "start": 48.56,
+      "end": 49.96,
+      "en": "prepare for it.",
+      "zh": "做好准备。"
+    },
+    {
+      "start": 49.96,
+      "end": 54.72,
+      "en": "A prepper might learn survival skills, or they might build a bunker and underground shelter.",
+      "zh": "末日准备者可能会学习生存技能，或者他们可能会建造一个掩体和地下避难所。"
+    },
+    {
+      "start": 54.72,
+      "end": 59.64,
+      "en": "Yes, and recently, many famous billionaires from the tech industry have made the news",
+      "zh": "是的，最近，许多科技行业的著名亿万富翁都上了新闻"
+    },
+    {
+      "start": 59.64,
+      "end": 62.4,
+      "en": "for building luxury bunkers.",
+      "zh": "用于建造豪华掩体。"
+    },
+    {
+      "start": 62.4,
+      "end": 66.56,
+      "en": "So what these bunkers need to do is to keep you safe from danger,",
+      "zh": "所以这些掩体需要做的就是让你远离危险，"
+    },
+    {
+      "start": 66.56,
+      "end": 71.04,
+      "en": "but they're also like something out of a spy film. They're huge, and they've got cool",
+      "zh": "但它们也像间谍电影中的东西。它们很大，而且很酷"
+    },
+    {
+      "start": 71.04,
+      "end": 76.64,
+      "en": "features like gyms or home cinemas. They allow someone to live a comfortable life while",
+      "zh": "健身房或家庭影院等功能。他们让人们过上舒适的生活，同时"
+    },
+    {
+      "start": 76.64,
+      "end": 78.32,
+      "en": "staying safe from danger.",
+      "zh": "远离危险。"
+    },
+    {
+      "start": 78.32,
+      "end": 83.98,
+      "en": "A very comfortable life. We're going to be talking about these luxury bunkers, the people",
+      "zh": "非常舒适的生活。我们要谈论的是这些豪华地堡，人们"
+    },
+    {
+      "start": 83.98,
+      "end": 85.16,
+      "en": "building them, and what",
+      "zh": "建造它们，以及什么"
+    },
+    {
+      "start": 85.16,
+      "end": 86.8,
+      "en": "they're so afraid of.",
+      "zh": "他们很害怕。"
+    },
+    {
+      "start": 86.8,
+      "end": 90.14,
+      "en": "But first, Neil, I've got a question for you.",
+      "zh": "但首先，尼尔，我有一个问题要问你。"
+    },
+    {
+      "start": 90.14,
+      "end": 95.86,
+      "en": "Mark Zuckerberg, the CEO of Meta, which owns Facebook, Instagram, and WhatsApp, is building",
+      "zh": "Meta 的首席执行官马克·扎克伯格 (Mark Zuckerberg) 正在建设 Facebook、Instagram 和 WhatsApp。"
+    },
+    {
+      "start": 95.86,
+      "end": 102.06,
+      "en": "a property in Hawaii, which is reported to include a huge underground bunker.",
+      "zh": "夏威夷的一处房产，据报道其中包括一个巨大的地下掩体。"
+    },
+    {
+      "start": 102.06,
+      "end": 106.48,
+      "en": "So Neil, how much is he reportedly spending on the project? Is",
+      "zh": "那么尼尔，据报道他在这个项目上花了多少钱？是"
+    },
+    {
+      "start": 106.48,
+      "end": 115,
+      "en": "it a $10 million? B. $50 million, or C. $100 million.",
+      "zh": "1000万美元吗？ B. 5000 万美元，或 C. 1 亿美元。"
+    },
+    {
+      "start": 115,
+      "end": 121.64,
+      "en": "Well, Hannah, I don't know, but he's a pretty rich guy, so I think a hundred million.",
+      "zh": "嗯，汉娜，我不知道，但他是个很有钱的人，所以我想有一亿。"
+    },
+    {
+      "start": 121.64,
+      "end": 125.6,
+      "en": "Well, I will reveal the answer at the end of the program.",
+      "zh": "好吧，我会在节目最后揭晓答案。"
+    },
+    {
+      "start": 125.6,
+      "end": 130.4,
+      "en": "Hannah, you've been looking into these luxury bunkers like the one Mark Zuckerberg is reported",
+      "zh": "汉娜，你一直在研究这些豪华掩体，就像报道中马克·扎克伯格的那个一样"
+    },
+    {
+      "start": 130.4,
+      "end": 134.08,
+      "en": "to be building on what in the world, what have you discovered?",
+      "zh": "建立在你发现了什么的基础上？"
+    },
+    {
+      "start": 134.08,
+      "end": 140.32,
+      "en": "Well, I was joined by BBC reporter Natalia Jimenez to talk about preppers. And I started off",
+      "zh": "嗯，BBC 记者娜塔莉亚·希门尼斯 (Natalia Jimenez) 和我一起谈论了末日准备者。我开始了"
+    },
+    {
+      "start": 140.32,
+      "end": 145.2,
+      "en": "by asking whether she had ever considered building a bunker and preparing for disaster.",
+      "zh": "询问她是否考虑过建造一个掩体并为灾难做准备。"
+    },
+    {
+      "start": 145.2,
+      "end": 149.68,
+      "en": "I love this question because I've actually been thinking about it for a while.",
+      "zh": "我喜欢这个问题，因为我实际上已经思考这个问题有一段时间了。"
+    },
+    {
+      "start": 149.68,
+      "end": 150.68,
+      "en": "Fun fact.",
+      "zh": "有趣的事实。"
+    },
+    {
+      "start": 150.68,
+      "end": 151.68,
+      "en": "Thank you.",
+      "zh": "谢谢。"
+    },
+    {
+      "start": 151.68,
+      "end": 156,
+      "en": "If you're a prep desk, then you watch TV in the US.",
+      "zh": "如果您是一名准备人员，那么您会在美国看电视。"
+    },
+    {
+      "start": 156,
+      "end": 160.36,
+      "en": "When you turn on a kind of US TV channel, what happens is that there's usually some ads",
+      "zh": "当您打开美国电视频道时，通常会出现一些广告"
+    },
+    {
+      "start": 160.36,
+      "end": 161.76,
+      "en": "about freeze-dried food.",
+      "zh": "关于冻干食品。"
+    },
+    {
+      "start": 161.76,
+      "end": 162.76,
+      "en": "I'm not kidding.",
+      "zh": "我不是在开玩笑。"
+    },
+    {
+      "start": 162.76,
+      "end": 166.56,
+      "en": "They pop up quite regularly and it's all about",
+      "zh": "它们经常出现，而且都是关于"
+    },
+    {
+      "start": 166.56,
+      "end": 171.36,
+      "en": "kind of the prepper mentality. What are you going to do when the apocalypse happens? Natalia has",
+      "zh": "一种准备者心态。当世界末日发生时你会做什么？娜塔莉亚有"
+    },
+    {
+      "start": 171.36,
+      "end": 176.16,
+      "en": "thought about building a bunker and getting prepared because she sees adverts for freeze-dried",
+      "zh": "考虑建造一个掩体并做好准备，因为她看到了冻干的广告"
+    },
+    {
+      "start": 176.16,
+      "end": 182.08,
+      "en": "food that would last a long time on TV in the US. When she talks about the adverts, she says,",
+      "zh": "在美国电视上可以保存很长时间的食物。当她谈到这些广告时，她说："
+    },
+    {
+      "start": 182.08,
+      "end": 189.36,
+      "en": "I'm not kidding, which means I'm not joking. Natalia says that these adverts are part of the prepper mentality.",
+      "zh": "我不是在开玩笑，这意味着我不是在开玩笑。娜塔莉亚说，这些广告是末日准备者心态的一部分。"
+    },
+    {
+      "start": 189.36,
+      "end": 192.68,
+      "en": "A mentality is a person's way of thinking about things.",
+      "zh": "心态是一个人思考事物的方式。"
+    },
+    {
+      "start": 192.68,
+      "end": 197.28,
+      "en": "So, the prepper mentality would mean thinking about things like a prepper.",
+      "zh": "因此，末日准备者心态意味着像末日准备者一样思考事情。"
+    },
+    {
+      "start": 197.28,
+      "end": 202.8,
+      "en": "Part of the prepper mentality is to question what you would do if the apocalypse happens.",
+      "zh": "末日准备者心态的一部分是质疑如果世界末日发生你会做什么。"
+    },
+    {
+      "start": 202.8,
+      "end": 205.76,
+      "en": "An apocalypse refers to a serious event,",
+      "zh": "启示录指的是严重的事件，"
+    },
+    {
+      "start": 205.76,
+      "end": 208.44,
+      "en": "which causes destruction and change.",
+      "zh": "这会导致破坏和改变。"
+    },
+    {
+      "start": 208.44,
+      "end": 212.24,
+      "en": "So lots of people do think about preparing for bad things,",
+      "zh": "所以很多人确实会考虑为坏事做准备，"
+    },
+    {
+      "start": 212.24,
+      "end": 214.04,
+      "en": "Natalia's thought about it,",
+      "zh": "娜塔莉亚想了想，"
+    },
+    {
+      "start": 214.04,
+      "end": 216.72,
+      "en": "and for tech billionaires like Mark Zuckerberg,",
+      "zh": "对于像马克·扎克伯格这样的科技亿万富翁来说，"
+    },
+    {
+      "start": 216.72,
+      "end": 220.48,
+      "en": "they're able to spend a lot of money preparing for disaster.",
+      "zh": "他们能够花很多钱来应对灾难。"
+    },
+    {
+      "start": 220.48,
+      "end": 223.64,
+      "en": "So do you think they know something we don't?",
+      "zh": "那么你认为他们知道一些我们不知道的事情吗？"
+    },
+    {
+      "start": 223.64,
+      "end": 225.36,
+      "en": "What are they preparing for?",
+      "zh": "他们在准备什么？"
+    },
+    {
+      "start": 225.36,
+      "end": 228.76,
+      "en": "Let's hear from Natalia again, speaking to me on What in the World?",
+      "zh": "让我们再次听听娜塔莉亚的演讲，她对我说“世界上有什么？”"
+    },
+    {
+      "start": 228.76,
+      "end": 235.4,
+      "en": "So the reasons include nuclear tensions, AI risk, climate disaster, essentially any",
+      "zh": "因此，原因包括核紧张局势、人工智能风险、气候灾难，基本上任何"
+    },
+    {
+      "start": 235.4,
+      "end": 237.72,
+      "en": "world ending event.",
+      "zh": "世界末日事件。"
+    },
+    {
+      "start": 237.72,
+      "end": 242.4,
+      "en": "But secondly, it's also a mark of societal status.",
+      "zh": "但其次，它也是社会地位的标志。"
+    },
+    {
+      "start": 242.4,
+      "end": 247,
+      "en": "So no matter what happens, no matter what comes our way, if you're a tech billionaire,",
+      "zh": "所以无论发生什么，无论我们遇到什么，如果你是科技亿万富翁，"
+    },
+    {
+      "start": 247,
+      "end": 256,
+      "en": "you're going to be able to live through that comfortably without compromising your lifestyle, without compromising the standard that you have.",
+      "zh": "你将能够舒适地度过这一切，而不会影响你的生活方式，也不会影响你所拥有的标准。"
+    },
+    {
+      "start": 256,
+      "end": 263,
+      "en": "So because these tech billionaires are essentially building the future, the fact that they're so afraid of it,",
+      "zh": "因为这些科技亿万富翁本质上是在建设未来，事实上他们非常害怕它，"
+    },
+    {
+      "start": 263,
+      "end": 265.04,
+      "en": "is telling within itself.",
+      "zh": "本身就在讲述。"
+    },
+    {
+      "start": 265.04,
+      "end": 267.6,
+      "en": "So, one tech billionaires are worried",
+      "zh": "所以，一位科技亿万富翁很担心"
+    },
+    {
+      "start": 267.6,
+      "end": 270.44,
+      "en": "about things like climate disaster or AI.",
+      "zh": "关于气候灾难或人工智能等事情。"
+    },
+    {
+      "start": 270.44,
+      "end": 273.84,
+      "en": "Natalia says that luxury bunkers are also a mark",
+      "zh": "娜塔莉亚说豪华掩体也是一个标志"
+    },
+    {
+      "start": 273.84,
+      "end": 278.64,
+      "en": "of social status or status as we would say in the UK.",
+      "zh": "正如我们在英国所说的，社会地位或地位。"
+    },
+    {
+      "start": 278.64,
+      "end": 281.12,
+      "en": "Someone's status is the amount of respect",
+      "zh": "一个人的地位就是受人尊重的程度"
+    },
+    {
+      "start": 281.12,
+      "end": 283.6,
+      "en": "or importance given to them by other people.",
+      "zh": "或其他人给予他们的重视。"
+    },
+    {
+      "start": 283.6,
+      "end": 288.76,
+      "en": "With their bunkers, tech billionaires would be able to survive without compromising their",
+      "zh": "有了他们的掩体，科技亿万富翁将能够在不损害他们的利益的情况下生存下来。"
+    },
+    {
+      "start": 288.76,
+      "end": 290.44,
+      "en": "luxury lifestyle.",
+      "zh": "奢华的生活方式。"
+    },
+    {
+      "start": 290.44,
+      "end": 293.48,
+      "en": "That means without lowering their standard of living.",
+      "zh": "这意味着不会降低他们的生活水平。"
+    },
+    {
+      "start": 293.48,
+      "end": 298.28,
+      "en": "Okay, so now I need to know the answer to that quiz question you gave me, Hannah.",
+      "zh": "好的，现在我需要知道你给我的测验问题的答案，汉娜。"
+    },
+    {
+      "start": 298.28,
+      "end": 299.28,
+      "en": "Yes, Neil.",
+      "zh": "是的，尼尔。"
+    },
+    {
+      "start": 299.28,
+      "end": 306.12,
+      "en": "So my question was, Mark Zuckerberg, the CEO of Meta, is building a property in Hawaii which is said to include",
+      "zh": "所以我的问题是，Meta 的首席执行官马克扎克伯格正在夏威夷建造一处房产，据说其中包括"
+    },
+    {
+      "start": 306.12,
+      "end": 310.9,
+      "en": "a huge underground bunker. How much has he reported to be spending on the project?",
+      "zh": "一个巨大的地下掩体。据报道，他在该项目上花费了多少钱？"
+    },
+    {
+      "start": 310.9,
+      "end": 315.48,
+      "en": "Well, I think I gave options C which was $100 million.",
+      "zh": "嗯，我想我给出了选项 C，价值 1 亿美元。"
+    },
+    {
+      "start": 315.48,
+      "end": 320.96,
+      "en": "You're right, Neil. The property is said to include a large underground bunker, although",
+      "zh": "你是对的，尼尔。据说该地产包括一个大型地下掩体，尽管"
+    },
+    {
+      "start": 320.96,
+      "end": 323.68,
+      "en": "Zuckerberg says it's just a little shelter.",
+      "zh": "扎克伯格说这只是一个小庇护所。"
+    },
+    {
+      "start": 323.68,
+      "end": 329,
+      "en": "Okay, it's time to recap the language we've learnt during the programme, starting with Prepper.",
+      "zh": "好的，现在是时候回顾一下我们在课程中学到的语言了，从 Prepper 开始。"
+    },
+    {
+      "start": 329,
+      "end": 333.6,
+      "en": "Someone who thinks disaster is likely to happen soon and so prepares for it.",
+      "zh": "认为灾难可能很快就会发生并因此做好准备的人。"
+    },
+    {
+      "start": 333.6,
+      "end": 335.36,
+      "en": "Kidding means joking.",
+      "zh": "开玩笑就是开玩笑的意思。"
+    },
+    {
+      "start": 335.36,
+      "end": 338.4,
+      "en": "Your mentality is the way you think about things.",
+      "zh": "你的心态是你思考事物的方式。"
+    },
+    {
+      "start": 338.4,
+      "end": 343.28,
+      "en": "And apocalypse refers to a serious event which causes destruction and change.",
+      "zh": "启示录指的是导致破坏和变化的严重事件。"
+    },
+    {
+      "start": 343.28,
+      "end": 349.12,
+      "en": "Your status or status in society is the amount of respect and importance other people",
+      "zh": "你在社会中的地位或地位是指其他人对你的尊重和重视程度"
+    },
+    {
+      "start": 349.12,
+      "end": 350.28,
+      "en": "give you.",
+      "zh": "给你。"
+    },
+    {
+      "start": 350.28,
+      "end": 354.92,
+      "en": "And if you compromise something, like your lifestyle, you lower the standard of it.",
+      "zh": "如果你在某些事情上妥协，比如你的生活方式，你就会降低它的标准。"
+    },
+    {
+      "start": 354.92,
+      "end": 359.4,
+      "en": "That's it for this episode of Six Minute English, but how now where can people find more",
+      "zh": "这就是这一集的六分钟英语，但是现在人们如何才能找到更多内容"
+    },
+    {
+      "start": 359.4,
+      "end": 360.72,
+      "en": "what in the world?",
+      "zh": "到底是什么？"
+    },
+    {
+      "start": 360.72,
+      "end": 369,
+      "en": "Well, you can listen to us wherever you get your BBC podcasts, or you can watch us on the BBC World Service YouTube channel.",
+      "zh": "那么，无论您在哪里观看 BBC 播客，都可以收听我们的节目，也可以在 BBC World Service YouTube 频道上观看我们的节目。"
+    },
+    {
+      "start": 369,
+      "end": 374,
+      "en": "Just search for what in the world in the studio, or click on the link in the notes for this programme.",
+      "zh": "只需搜索工作室中的世界，或单击该程序注释中的链接即可。"
+    },
+    {
+      "start": 374,
+      "end": 381,
+      "en": "And don't forget to test what you've learnt in this programme with the quiz on our website, BBCLearningEnglish.com. Goodbye for now!",
+      "zh": "并且不要忘记通过我们网站 BBCLearningEnglish.com 上的测验来测试您在此计划中学到的内容。暂时再见了！"
+    },
+    {
+      "start": 381,
+      "end": 384,
+      "en": "Goodbye! And if you're a prepper, good luck!",
+      "zh": "再见！如果您是一名准备者，祝您好运！"
+    }
+  ]
+}

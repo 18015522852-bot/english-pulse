@@ -1,0 +1,522 @@
+{
+  "sourceId": "bbc-podcast-49",
+  "duration": 375.0754375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.56,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.56,
+      "end": 5.6,
+      "en": "From BBCLearningEnglish.com",
+      "zh": "来自 BBCLearningEnglish.com"
+    },
+    {
+      "start": 7.76,
+      "end": 11.48,
+      "en": "Hello, this is 6 Minute English from BBCLearningEnglish.",
+      "zh": "大家好，这是来自 BBCLearningEnglish 的 6 分钟英语。"
+    },
+    {
+      "start": 11.48,
+      "end": 13.76,
+      "en": "I'm Phil and I'm Georgie.",
+      "zh": "我是菲尔，我是乔吉。"
+    },
+    {
+      "start": 13.76,
+      "end": 18.52,
+      "en": "We hear a lot about the difficulty young men face growing up in the modern world",
+      "zh": "我们听到很多关于年轻人在现代世界成长所面临的困难"
+    },
+    {
+      "start": 18.52,
+      "end": 22.08,
+      "en": "and how many of them are looking online for answers.",
+      "zh": "以及有多少人在网上寻找答案。"
+    },
+    {
+      "start": 22.08,
+      "end": 31.84,
+      "en": "This has created a situation which has been given the name the Manosphere. What exactly is the Manosphere? Here's a neaterani presenter of BBC Radio",
+      "zh": "这创造了一种被称为“Manosphere”的情况。 Manosphere 到底是什么？这是 BBC 广播电台的主播"
+    },
+    {
+      "start": 31.84,
+      "end": 38.08,
+      "en": "4's Woman's Hour with one definition. The Manosphere consists of online communities and",
+      "zh": "4 的“女人时刻”只有一个定义。 Manosphere 由在线社区和"
+    },
+    {
+      "start": 38.08,
+      "end": 42.48,
+      "en": "influences that promote the idea that emotional control, material wealth, physical",
+      "zh": "促进情绪控制、物质财富、身体健康的观念的影响"
+    },
+    {
+      "start": 42.48,
+      "end": 45.36,
+      "en": "appearance and dominance, especially over women,",
+      "zh": "外表和统治地位，尤其是对女性而言，"
+    },
+    {
+      "start": 45.36,
+      "end": 47.88,
+      "en": "armarkers of male worth.",
+      "zh": "男性价值的标记。"
+    },
+    {
+      "start": 47.88,
+      "end": 52.12,
+      "en": "The Manosphere describes attitudes expressed online that men are superior.",
+      "zh": "Manosphere 描述了网上表达的男性优越的态度。"
+    },
+    {
+      "start": 52.12,
+      "end": 59.04,
+      "en": "You won't find any website named www.manosphere.com, but in social media posts, tick-tock",
+      "zh": "您不会找到任何名为 www.manosphere.com 的网站，但在社交媒体帖子中，会出现滴答声"
+    },
+    {
+      "start": 59.04,
+      "end": 66,
+      "en": "videos and other online content, ideas about how to be a man are finding a young male audience,",
+      "zh": "视频和其他在线内容，关于如何成为男人的想法正在寻找年轻的男性观众，"
+    },
+    {
+      "start": 66,
+      "end": 71.52,
+      "en": "sometimes with damaging results. In this episode, we'll hear from Will Adulfi, a",
+      "zh": "有时会带来破坏性的结果。在本集中，我们将听到威尔·阿杜尔菲 (Will Adulfi) 的发言，"
+    },
+    {
+      "start": 71.52,
+      "end": 76.8,
+      "en": "young British man who followed the manosphere until in his mid-20s he suffered a breakdown,",
+      "zh": "一位年轻的英国男子，一直追随马诺圈，直到二十多岁才崩溃，"
+    },
+    {
+      "start": 76.8,
+      "end": 81.2,
+      "en": "and as usual, we'll learn some useful new words and phrases. And remember,",
+      "zh": "像往常一样，我们将学习一些有用的新单词和短语。请记住，"
+    },
+    {
+      "start": 81.2,
+      "end": 86.48,
+      "en": "you'll find all the vocabulary from this episode on our website, bbclarningenglish.com",
+      "zh": "您可以在我们的网站 bbclarningenglish.com 上找到本集的所有词汇"
+    },
+    {
+      "start": 86.48,
+      "end": 92.96,
+      "en": "But first, I have a question for you, Georgie. According to men's self-help group, the",
+      "zh": "但首先，我有一个问题要问你，乔治。据男性自助团体称，"
+    },
+    {
+      "start": 92.96,
+      "end": 99.88,
+      "en": "Movember Foundation, a majority of British young men regularly engage with masculinity influences online.",
+      "zh": "Movember 基金会表示，大多数英国年轻人经常在网上受到男性气质的影响。"
+    },
+    {
+      "start": 99.88,
+      "end": 109.6,
+      "en": "but how many exactly is it a, 2 thirds, B, three quarters or C, eight tenths?",
+      "zh": "但到底是多少个A、三分之二、B、四分之三或C、十分之八呢？"
+    },
+    {
+      "start": 109.6,
+      "end": 112.96,
+      "en": "I'm going to guess A two thirds.",
+      "zh": "我猜三分之二是A。"
+    },
+    {
+      "start": 112.96,
+      "end": 117.28,
+      "en": "Okay, well, we'll find out the answer later in the program.",
+      "zh": "好吧，我们稍后会在节目中找到答案。"
+    },
+    {
+      "start": 117.28,
+      "end": 122.4,
+      "en": "The atmosphere includes the idea that the world is biased against men.",
+      "zh": "这种氛围包括世界对男性存在偏见的想法。"
+    },
+    {
+      "start": 122.4,
+      "end": 125.04,
+      "en": "According to the social media influencers",
+      "zh": "根据社交媒体影响者的说法"
+    },
+    {
+      "start": 125.04,
+      "end": 126.8,
+      "en": "who promote these views,",
+      "zh": "宣扬这些观点的人，"
+    },
+    {
+      "start": 126.8,
+      "end": 129.8,
+      "en": "being a man means being strong, rich,",
+      "zh": "做人就意味着坚强、富有、"
+    },
+    {
+      "start": 129.8,
+      "end": 132.64,
+      "en": "and controlling others, especially women.",
+      "zh": "并控制他人，尤其是女性。"
+    },
+    {
+      "start": 132.64,
+      "end": 136.52,
+      "en": "As a young boy, Will Adolphie was unlike other boys at school",
+      "zh": "作为一个小男孩，威尔·阿道菲与学校里的其他男孩不同"
+    },
+    {
+      "start": 136.52,
+      "end": 138.32,
+      "en": "and as he grew into a teenager,",
+      "zh": "当他长成青少年时，"
+    },
+    {
+      "start": 138.32,
+      "end": 141.08,
+      "en": "he started engaging with some of these ideas.",
+      "zh": "他开始思考其中的一些想法。"
+    },
+    {
+      "start": 141.08,
+      "end": 143.68,
+      "en": "Here he tells BBC Radio 4 program,",
+      "zh": "他在这里告诉 BBC 广播 4 台节目，"
+    },
+    {
+      "start": 143.68,
+      "end": 145.8,
+      "en": "Woman's Hour, how it all started.",
+      "zh": "女人的时刻，这一切是如何开始的。"
+    },
+    {
+      "start": 145.8,
+      "end": 149.96,
+      "en": "I didn't quite fit in the box, you know, I was doing ballet, I wanted to be an actor,",
+      "zh": "我不太适应这个框框，你知道，我在做芭蕾舞，我想成为一名演员，"
+    },
+    {
+      "start": 149.96,
+      "end": 154.68,
+      "en": "I wrote poetry, and I was an easy target. By the time I got to 14 years old, if you",
+      "zh": "我写诗，我很容易成为目标。到我14岁的时候，如果你"
+    },
+    {
+      "start": 154.68,
+      "end": 159.4,
+      "en": "look at pictures of me, you can see bravado, you can see a mask, I see it. I unknowingly",
+      "zh": "看看我的照片，你可以看到虚张声势，你可以看到面具，我看到了。我在不知不觉中"
+    },
+    {
+      "start": 159.4,
+      "end": 165.96,
+      "en": "did my best to adhere to what we call the man box, which is a kind of rigid set of ideals and rules",
+      "zh": "我尽力遵守我们所说的“男人框”，这是一套严格的理想和规则"
+    },
+    {
+      "start": 165.96,
+      "end": 170,
+      "en": "that I may feel pressure as a boy to follow in order to be a quote unquote real man.",
+      "zh": "作为一个男孩，我可能会感到有压力，要成为一个真正的男人。"
+    },
+    {
+      "start": 170,
+      "end": 173,
+      "en": "The teenage years can be difficult for someone who's different.",
+      "zh": "对于不同的人来说，青少年时期可能会很困难。"
+    },
+    {
+      "start": 173,
+      "end": 178,
+      "en": "Will enjoyed poetry and ballet, and he says this made him an easy target,",
+      "zh": "威尔喜欢诗歌和芭蕾舞，他说这让他很容易成为目标，"
+    },
+    {
+      "start": 178,
+      "end": 181,
+      "en": "someone who's vulnerable and easily taken advantage of.",
+      "zh": "脆弱且容易被利用的人。"
+    },
+    {
+      "start": 181,
+      "end": 185.36,
+      "en": "Will responded with bravado, a show of bravery",
+      "zh": "威尔以虚张声势回应，这是一种勇敢的表现"
+    },
+    {
+      "start": 185.36,
+      "end": 187.64,
+      "en": "to impress other people but which often",
+      "zh": "给别人留下深刻印象，但往往"
+    },
+    {
+      "start": 187.64,
+      "end": 190.04,
+      "en": "hides someone's true feelings.",
+      "zh": "隐藏某人的真实感受。"
+    },
+    {
+      "start": 190.04,
+      "end": 194.32,
+      "en": "He felt pressure to present himself as a quote, unquote,",
+      "zh": "他感到有压力，必须将自己引述出来，不引述，"
+    },
+    {
+      "start": 194.32,
+      "end": 195.88,
+      "en": "real man.",
+      "zh": "真正的男人。"
+    },
+    {
+      "start": 195.88,
+      "end": 198.92,
+      "en": "The phrase quote, unquote, can be used",
+      "zh": "可以使用短语 quote、unquote"
+    },
+    {
+      "start": 198.92,
+      "end": 201.88,
+      "en": "to show you repeating someone else's words,",
+      "zh": "向你展示重复别人的话，"
+    },
+    {
+      "start": 201.88,
+      "end": 204.16,
+      "en": "especially if you don't agree with them.",
+      "zh": "特别是如果你不同意他们的观点。"
+    },
+    {
+      "start": 204.16,
+      "end": 208.72,
+      "en": "But behind the bravado, Will struggled to get a girlfriend or hold down a job.",
+      "zh": "但在虚张声势的背后，威尔却很难找到女朋友或保住工作。"
+    },
+    {
+      "start": 208.72,
+      "end": 214.24,
+      "en": "Offline, his life seemed to reflect messages he saw in the videos he was watching online,",
+      "zh": "在线下，他的生活似乎反映了他在网上观看的视频中看到的信息，"
+    },
+    {
+      "start": 214.24,
+      "end": 216.64,
+      "en": "that his problems were caused by women.",
+      "zh": "他的问题是由女性造成的。"
+    },
+    {
+      "start": 216.64,
+      "end": 221.04,
+      "en": "His Will again, sharing more with BBC Radio 4's Women's Hour.",
+      "zh": "再次发表他的遗嘱，通过 BBC 广播 4 台的“女性时刻”分享更多内容。"
+    },
+    {
+      "start": 221.04,
+      "end": 225.76,
+      "en": "When I went online to search for answers, I had an influence of telling me the world hates",
+      "zh": "当我上网寻找答案时，我受到了一种影响，告诉我这个世界讨厌"
+    },
+    {
+      "start": 225.76,
+      "end": 231.68,
+      "en": "men, which really felt true and it kind of distorted my worldview where it got painted",
+      "zh": "男人，这真的感觉很真实，而且有点扭曲了我的世界观"
+    },
+    {
+      "start": 231.68,
+      "end": 236.4,
+      "en": "over this whole brush, where I started to feel that was really true that everyone hates",
+      "zh": "在这整笔刷子上，我开始觉得每个人都讨厌这是真的"
+    },
+    {
+      "start": 236.4,
+      "end": 239.44,
+      "en": "men so it's an us versus them.",
+      "zh": "男人，所以这是我们与他们的对抗。"
+    },
+    {
+      "start": 239.44,
+      "end": 244.8,
+      "en": "Will's view of the world became distorted, twisted out of shape and unrealistic.",
+      "zh": "威尔的世界观变得扭曲、扭曲、不切实际。"
+    },
+    {
+      "start": 244.8,
+      "end": 249.78,
+      "en": "He started seeing everyone as an enemy. Wilts says he painted everyone with the same",
+      "zh": "他开始将所有人视为敌人。威尔茨说他给每个人画的都是一样的"
+    },
+    {
+      "start": 249.78,
+      "end": 256.22,
+      "en": "brush, an idea meaning to unfairly think everyone has the same bad qualities as a certain",
+      "zh": "刷子，一种想法，意思是不公平地认为每个人都与某个人具有相同的坏品质"
+    },
+    {
+      "start": 256.22,
+      "end": 257.22,
+      "en": "person.",
+      "zh": "人。"
+    },
+    {
+      "start": 257.22,
+      "end": 262.26,
+      "en": "Wilts saw the world as us versus them, a phrase which is used to show hostility between",
+      "zh": "威尔茨将世界视为我们与他们的对立，这句话用来表示我们与他们之间的敌意"
+    },
+    {
+      "start": 262.26,
+      "end": 264.14,
+      "en": "two opposing groups.",
+      "zh": "两个对立的群体。"
+    },
+    {
+      "start": 264.14,
+      "end": 269.24,
+      "en": "In this case, the men in the Manosphere and everyone else, especially women, progressives",
+      "zh": "在这种情况下，马诺圈中的男性和其他所有人，尤其是女性，都是进步人士"
+    },
+    {
+      "start": 269.24,
+      "end": 274.08,
+      "en": "and the mainstream media, who he believed wanted to limit their power.",
+      "zh": "以及主流媒体，他认为主流媒体想要限制自己的权力。"
+    },
+    {
+      "start": 274.08,
+      "end": 280.76,
+      "en": "Luckily for Will, his experiences in the online world of the Manosphere ended, but not",
+      "zh": "对威尔来说幸运的是，他在马诺菲尔网络世界的经历结束了，但并没有结束"
+    },
+    {
+      "start": 280.76,
+      "end": 289.44,
+      "en": "before his mental health had declined to the point of a breakdown. Now he visits schools around the UK telling his story to young people,",
+      "zh": "在他的精神健康状况恶化到崩溃之前。现在他走访英国各地的学校，向年轻人讲述他的故事，"
+    },
+    {
+      "start": 289.44,
+      "end": 293.76,
+      "en": "reminding them always to question what they see and hear online.",
+      "zh": "提醒他们始终质疑自己在网上看到和听到的内容。"
+    },
+    {
+      "start": 293.76,
+      "end": 297.96,
+      "en": "OK Phil, I think it's time to reveal the answer to your question.",
+      "zh": "好吧，菲尔，我想是时候揭晓你的问题的答案了。"
+    },
+    {
+      "start": 297.96,
+      "end": 306.4,
+      "en": "Yes, I asked you how many British young men regularly engage with masculinity influences online.",
+      "zh": "是的，我问过有多少英国年轻人经常在网上受到男性气质的影响。"
+    },
+    {
+      "start": 306.4,
+      "end": 308.56,
+      "en": "And I said A, two thirds.",
+      "zh": "我说A，三分之二。"
+    },
+    {
+      "start": 308.56,
+      "end": 311,
+      "en": "Which was the correct answer? Well done.",
+      "zh": "哪个是正确答案？干得好。"
+    },
+    {
+      "start": 311,
+      "end": 314.68,
+      "en": "Thank you. Okay. Let's recap the vocabulary we've learned,",
+      "zh": "谢谢。好的。让我们回顾一下我们学过的词汇"
+    },
+    {
+      "start": 314.68,
+      "end": 316.88,
+      "en": "starting with an easy target,",
+      "zh": "从一个简单的目标开始，"
+    },
+    {
+      "start": 316.88,
+      "end": 320.48,
+      "en": "a vulnerable person who is easily taken advantage of.",
+      "zh": "一个容易被利用的脆弱的人。"
+    },
+    {
+      "start": 320.48,
+      "end": 324.84,
+      "en": "Brevardo is a show of bravery or confidence to impress people.",
+      "zh": "Brevardo 是一种勇敢或自信的表现，可以给人们留下深刻的印象。"
+    },
+    {
+      "start": 324.84,
+      "end": 330.32,
+      "en": "The phrase, quote unquote, could be used to show you are repeating someone else's words,",
+      "zh": "这个短语，quote unquote，可以用来表示你在重复别人的话，"
+    },
+    {
+      "start": 330.32,
+      "end": 333.04,
+      "en": "especially if you do not agree.",
+      "zh": "特别是如果你不同意的话。"
+    },
+    {
+      "start": 333.04,
+      "end": 338.96,
+      "en": "Something which is distorted has become misshapen so that it looks strange or unnatural.",
+      "zh": "扭曲的东西已经变得畸形，看起来很奇怪或不自然。"
+    },
+    {
+      "start": 338.96,
+      "end": 344.76,
+      "en": "The phrase us versus them is used to show hostility between two opposing groups.",
+      "zh": "“我们与他们”一词用于表示两个对立群体之间的敌意。"
+    },
+    {
+      "start": 344.76,
+      "end": 350.72,
+      "en": "And finally, if you paint everyone with the same brush, you want to fairly think everyone",
+      "zh": "最后，如果你用同一把画笔描绘每个人，你就会想公平地思考每个人"
+    },
+    {
+      "start": 350.72,
+      "end": 354.92,
+      "en": "has the same bad qualities of one person.",
+      "zh": "一个人有同样的坏品质。"
+    },
+    {
+      "start": 354.92,
+      "end": 357.16,
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟时间又到了。"
+    },
+    {
+      "start": 357.16,
+      "end": 361.8,
+      "en": "But if you enjoyed this episode, why not check out the worksheet and I'm quiz both",
+      "zh": "但如果你喜欢这一集，为什么不看看工作表，我正在测验两者"
+    },
+    {
+      "start": 361.8,
+      "end": 366.56,
+      "en": "available now at BBCLearningEnglish.com. Goodbye for now.",
+      "zh": "现已在 BCLearningEnglish.com 上提供。暂时再见了。"
+    },
+    {
+      "start": 366.56,
+      "end": 367.04,
+      "en": "Bye!",
+      "zh": "再见！"
+    }
+  ]
+}

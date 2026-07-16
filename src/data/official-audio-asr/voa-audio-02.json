@@ -1,0 +1,462 @@
+{
+  "sourceId": "voa-audio-02",
+  "duration": 300.373375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 5,
+      "en": "Music",
+      "zh": "音乐"
+    },
+    {
+      "start": 7,
+      "end": 11,
+      "en": "Ms Weaver is giving new assignments out.",
+      "zh": "韦弗女士正在布置新的作业。"
+    },
+    {
+      "start": 11,
+      "end": 15,
+      "en": "I am ready to take on anything she gives me.",
+      "zh": "我准备好接受她给我的任何东西。"
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "en": "Well, except reporting traffic from a helicopter.",
+      "zh": "好吧，除了从直升机报告交通情况。"
+    },
+    {
+      "start": 20,
+      "end": 23,
+      "en": "Wish me luck.",
+      "zh": "祝我好运。"
+    },
+    {
+      "start": 23,
+      "end": 27,
+      "en": "I wonder what Anna's new assignment will be.",
+      "zh": "我想知道安娜的新作业是什么。"
+    },
+    {
+      "start": 27,
+      "end": 30,
+      "en": "Professor Bot here, while you are watching",
+      "zh": "博特教授在这里，当你在看时"
+    },
+    {
+      "start": 30,
+      "end": 34,
+      "en": "look for a phrasal for two word verbs.",
+      "zh": "寻找两个单词动词的短语。"
+    },
+    {
+      "start": 34,
+      "end": 38,
+      "en": "Some stay together, like go back,",
+      "zh": "有些呆在一起，比如回去，"
+    },
+    {
+      "start": 38,
+      "end": 42,
+      "en": "and some can come apart, like give out.",
+      "zh": "有些可以分开，比如"
+    },
+    {
+      "start": 42,
+      "end": 44,
+      "en": "Good luck, Anna.",
+      "zh": "祝你好运，安娜。"
+    },
+    {
+      "start": 44,
+      "end": 48.32,
+      "en": "So, as I said at the meeting last week,",
+      "zh": "所以，正如我在上周的会议上所说，"
+    },
+    {
+      "start": 48.32,
+      "end": 54.52,
+      "en": "I have new assignments for everyone at the studio on a,",
+      "zh": "我为工作室的每个人都安排了新的任务，"
+    },
+    {
+      "start": 54.52,
+      "end": 57.48,
+      "en": "your good at asking questions.",
+      "zh": "你善于提问。"
+    },
+    {
+      "start": 57.48,
+      "end": 61.92,
+      "en": "So I want you to go back to hosting and reporting.",
+      "zh": "所以我希望你回去主持和报告。"
+    },
+    {
+      "start": 61.92,
+      "end": 64.56,
+      "en": "That sounds great.",
+      "zh": "听起来很棒。"
+    },
+    {
+      "start": 64.56,
+      "end": 65,
+      "en": "You're also a team player. So, I want you to team up. and reporting. That sounds great.",
+      "zh": "你也是一个团队合作者。所以，我希望你们能组队。和报告。听起来不错。"
+    },
+    {
+      "start": 65,
+      "end": 68,
+      "en": "You're also a team player.",
+      "zh": "你也是一个团队合作者。"
+    },
+    {
+      "start": 68,
+      "end": 71,
+      "en": "So, I want you to team up with someone.",
+      "zh": "所以，我希望你与某人合作。"
+    },
+    {
+      "start": 71,
+      "end": 74,
+      "en": "That sounds even better.",
+      "zh": "这听起来更好。"
+    },
+    {
+      "start": 74,
+      "end": 78,
+      "en": "Someone who is very different from you.",
+      "zh": "一个与你非常不同的人。"
+    },
+    {
+      "start": 78,
+      "end": 83,
+      "en": "That sounds what you mean difference.",
+      "zh": "这听起来就是你所说的差异。"
+    },
+    {
+      "start": 83,
+      "end": 85.2,
+      "en": "Well, you are very cheerful.",
+      "zh": "嗯，你很开朗。"
+    },
+    {
+      "start": 85.2,
+      "end": 87.28,
+      "en": "You're a people person.",
+      "zh": "你是一个善于交际的人。"
+    },
+    {
+      "start": 87.28,
+      "end": 91.78,
+      "en": "I want you to team up with someone who isn't.",
+      "zh": "我希望你与一个不是这样的人合作。"
+    },
+    {
+      "start": 91.78,
+      "end": 95.98,
+      "en": "Ms. Weaver, I will find that person.",
+      "zh": "韦弗，我会找到那个人。"
+    },
+    {
+      "start": 95.98,
+      "end": 114.96,
+      "en": "Thank you. Excuse me, are you using the shirt?",
+      "zh": "谢谢你。打扰一下，你穿这件衬衫吗？"
+    },
+    {
+      "start": 114.96,
+      "end": 115.92,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 115.92,
+      "end": 122.84,
+      "en": "Pete, hi, thanks for meeting me.",
+      "zh": "皮特，嗨，谢谢你见到我。"
+    },
+    {
+      "start": 122.84,
+      "end": 126.16,
+      "en": "Sure, but I don't have lots of time, Anna.",
+      "zh": "当然，但我没有很多时间，安娜。"
+    },
+    {
+      "start": 126.16,
+      "end": 127.64,
+      "en": "I'm busy.",
+      "zh": "我很忙。"
+    },
+    {
+      "start": 127.64,
+      "end": 129.68,
+      "en": "Looking for work.",
+      "zh": "在找工作。"
+    },
+    {
+      "start": 129.68,
+      "end": 134.32,
+      "en": "Pete, you can tear these one ads up and throw them away.",
+      "zh": "皮特，你可以把这些广告撕掉然后扔掉。"
+    },
+    {
+      "start": 134.32,
+      "end": 135.96,
+      "en": "I have good news.",
+      "zh": "我有个好消息。"
+    },
+    {
+      "start": 135.96,
+      "end": 138.96,
+      "en": "Anna, I was working on that crossword puzzle.",
+      "zh": "安娜，我正在做那个填字游戏。"
+    },
+    {
+      "start": 138.96,
+      "end": 140.16,
+      "en": "Oh, sorry.",
+      "zh": "哦，抱歉。"
+    },
+    {
+      "start": 140.16,
+      "end": 142.08,
+      "en": "Sorry.",
+      "zh": "对不起。"
+    },
+    {
+      "start": 142.08,
+      "end": 144.84,
+      "en": "Pete, forget about the crossword puzzle.",
+      "zh": "皮特，别再玩填字游戏了。"
+    },
+    {
+      "start": 144.84,
+      "end": 147,
+      "en": "I have a job offer for you.",
+      "zh": "我给你提供了一份工作机会。"
+    },
+    {
+      "start": 148,
+      "end": 149,
+      "en": "I'm listening.",
+      "zh": "我在听。"
+    },
+    {
+      "start": 149,
+      "end": 154,
+      "en": "My boss wants me to team up with someone to host a talk show.",
+      "zh": "我的老板要我和某人组队主持脱口秀。"
+    },
+    {
+      "start": 154,
+      "end": 157.5,
+      "en": "But the person must be different from me.",
+      "zh": "但这个人必须和我不一样。"
+    },
+    {
+      "start": 157.5,
+      "end": 159.5,
+      "en": "So I thought of you.",
+      "zh": "所以我想到了你。"
+    },
+    {
+      "start": 159.5,
+      "end": 161,
+      "en": "Different from you.",
+      "zh": "和你不一样。"
+    },
+    {
+      "start": 161,
+      "end": 162.5,
+      "en": "What do you mean?",
+      "zh": "你是什么意思？"
+    },
+    {
+      "start": 162.5,
+      "end": 164,
+      "en": "I'm sorry Pete.",
+      "zh": "对不起皮特。"
+    },
+    {
+      "start": 164,
+      "end": 165.96,
+      "en": "I don't have time right now.",
+      "zh": "我没有时间。现在。"
+    },
+    {
+      "start": 165.96,
+      "end": 167.96,
+      "en": "Here's my boss's address.",
+      "zh": "这是我老板的地址。"
+    },
+    {
+      "start": 167.96,
+      "end": 171.24,
+      "en": "Your interview is tomorrow morning at 10 a.m.",
+      "zh": "你的面试是明天早上 10 点。"
+    },
+    {
+      "start": 172.56,
+      "end": 175.2,
+      "en": "But what do you mean different?",
+      "zh": "但是你的意思不同吗？"
+    },
+    {
+      "start": 176.2,
+      "end": 177.76,
+      "en": "Just be yourself Pete.",
+      "zh": "做你自己，皮特。"
+    },
+    {
+      "start": 179.04,
+      "end": 180.12,
+      "en": "Just be yourself.",
+      "zh": "做你自己。"
+    },
+    {
+      "start": 181.32,
+      "end": 184.12,
+      "en": "You can find any two word verse,",
+      "zh": "你可以找到任何两个词的诗句，"
+    },
+    {
+      "start": 184.12,
+      "end": 189.6,
+      "en": "ears, one example, eat and throw the want dads away.",
+      "zh": "耳朵，一个例子，吃掉并扔掉想要的爸爸。"
+    },
+    {
+      "start": 189.6,
+      "end": 193.28,
+      "en": "Throw away is a two word verb.",
+      "zh": "扔掉是一个两个词的动词。"
+    },
+    {
+      "start": 193.28,
+      "end": 197.58,
+      "en": "Thanks for coming in Pete.",
+      "zh": "谢谢你来皮特。"
+    },
+    {
+      "start": 197.58,
+      "end": 199.7,
+      "en": "Thanks for the opportunity Ms. Leaver.",
+      "zh": "谢谢你机会，Leaver女士。"
+    },
+    {
+      "start": 199.7,
+      "end": 208.88,
+      "en": "I need to find out if you have the skills for this job. And I want you to be",
+      "zh": "我需要了解您是否具备这份工作的技能。我希望你"
+    },
+    {
+      "start": 208.88,
+      "end": 221.9,
+      "en": "completely honest. Okay. First, let's talk about your personal skills. Pete, are you a",
+      "zh": "完全诚实。好的。首先，我们来谈谈你的个人技能。皮特，你是一个"
+    },
+    {
+      "start": 221.9,
+      "end": 227,
+      "en": "people person? Well, okay.",
+      "zh": "善于交际的人吗？好吧，好吧。"
+    },
+    {
+      "start": 227,
+      "end": 231,
+      "en": "Sometimes, I think people talk too much.",
+      "zh": "有时候，我觉得人们说得太多了。"
+    },
+    {
+      "start": 231,
+      "end": 237,
+      "en": "Pete, what work of yours are you most proud of?",
+      "zh": "皮特，你最引以为豪的作品是什么？"
+    },
+    {
+      "start": 237,
+      "end": 243,
+      "en": "Last year, I locked myself in a cabin and brought a book.",
+      "zh": "去年，我把自己锁在小屋里，带了一本书。"
+    },
+    {
+      "start": 243,
+      "end": 246,
+      "en": "I didn't speak to anybody the entire time.",
+      "zh": "我一直没有和任何人说话。"
+    },
+    {
+      "start": 247.6,
+      "end": 254.08,
+      "en": "It was the best two months of my life. Okay, I think I've heard enough.",
+      "zh": "那是我一生中最美好的两个月。好吧，我想我已经听够了。"
+    },
+    {
+      "start": 257.28,
+      "end": 263.68,
+      "en": "Hey! Hey! Pete, how was the interview with Ms. Weaver? Well,",
+      "zh": "嘿！嘿！皮特，韦弗女士的采访怎么样？好吧，"
+    },
+    {
+      "start": 263.68,
+      "end": 269.68,
+      "en": "Well, she said I was grumpy and not good with people.",
+      "zh": "好吧，她说我脾气暴躁，不善于与人相处。"
+    },
+    {
+      "start": 269.68,
+      "end": 271.72,
+      "en": "And?",
+      "zh": "然后？"
+    },
+    {
+      "start": 271.72,
+      "end": 273.12,
+      "en": "And?",
+      "zh": "然后？"
+    },
+    {
+      "start": 273.12,
+      "end": 274.52,
+      "en": "I got a job!",
+      "zh": "我找到了工作！"
+    },
+    {
+      "start": 274.52,
+      "end": 276.36,
+      "en": "I knew it! Congratulations!",
+      "zh": "我知道！恭喜！"
+    },
+    {
+      "start": 276.36,
+      "end": 278.6,
+      "en": "Let's go celebrate!",
+      "zh": "让我们去庆祝吧！"
+    },
+    {
+      "start": 278.6,
+      "end": 280,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 283,
+      "end": 287.24,
+      "en": "Did you find all of the two word verbs?",
+      "zh": "您找到所有这两个词的动词了吗？"
+    },
+    {
+      "start": 287.24,
+      "end": 291.84,
+      "en": "Here is the list.",
+      "zh": "这是列表。"
+    },
+    {
+      "start": 291.84,
+      "end": 294.96,
+      "en": "Go to the website to learn more.",
+      "zh": "请访问网站了解更多信息。"
+    }
+  ]
+}

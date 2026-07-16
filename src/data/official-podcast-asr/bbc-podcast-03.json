@@ -1,0 +1,540 @@
+{
+  "sourceId": "bbc-podcast-03",
+  "duration": 375.463125,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "en": "Hello, this is Six Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的六分钟英语。我是尼尔。"
+    },
+    {
+      "start": 12,
+      "end": 19,
+      "en": "And I'm Georgie. Some kids hate eating broccoli. For others it's mushrooms and worst",
+      "zh": "我是乔吉。有些孩子讨厌吃西兰花。对于其他人来说，这是蘑菇，而且是最糟糕的"
+    },
+    {
+      "start": 19,
+      "end": 26.08,
+      "en": "of all, of course, are Brussels sprouts. Every parent of young children knows what food they will and won't eat.",
+      "zh": "当然，最重要的是球芽甘蓝。每个幼儿的父母都知道他们会吃什么食物，不会吃什么食物。"
+    },
+    {
+      "start": 26.08,
+      "end": 33.44,
+      "en": "What food did you dislike as a child, Georgie? Oh, when I was little I used to absolutely hate",
+      "zh": "乔治，你小时候不喜欢什么食物？哦，当我小的时候，我曾经绝对讨厌"
+    },
+    {
+      "start": 33.44,
+      "end": 40.96,
+      "en": "nuts and avocados, but now as an adult I absolutely love both of those things. I'm not surprised",
+      "zh": "坚果和鳄梨，但现在作为一个成年人，我绝对喜欢这两件事。我并不感到惊讶"
+    },
+    {
+      "start": 40.96,
+      "end": 45.16,
+      "en": "they're delicious. What about you Neil, did you dislike any foods?",
+      "zh": "它们很好吃。尼尔你呢，有不喜欢什么食物吗？"
+    },
+    {
+      "start": 45.16,
+      "end": 48.52,
+      "en": "Do you know what, I think I liked most things.",
+      "zh": "你知道吗，我想我最喜欢的东西。"
+    },
+    {
+      "start": 48.52,
+      "end": 49.96,
+      "en": "Family dinner time can be fun.",
+      "zh": "家庭晚餐时间可以很有趣。"
+    },
+    {
+      "start": 49.96,
+      "end": 54,
+      "en": "A chance to reconnect, hear about everyone's day and share a meal.",
+      "zh": "一个重新联系、了解每个人的一天并共享一顿饭的机会。"
+    },
+    {
+      "start": 54,
+      "end": 57.98,
+      "en": "But when children refuse to eat the food that's been cooked, the result is often",
+      "zh": "但当孩子拒绝吃煮熟的食物时，结果往往是"
+    },
+    {
+      "start": 57.98,
+      "end": 60.64,
+      "en": "conflict rather than family fun.",
+      "zh": "冲突而不是家庭乐趣。"
+    },
+    {
+      "start": 60.64,
+      "end": 65.8,
+      "en": "BBC Radio 4 programme The Food Chain, asked child nutritionist and mother of two, Charlotte",
+      "zh": "BBC 广播四台节目《食物链》询问儿童营养师、两个孩子的母亲夏洛特"
+    },
+    {
+      "start": 65.8,
+      "end": 69.2,
+      "en": "Stirling read whether her kids eat everything she gives them.",
+      "zh": "斯特林读到她的孩子是否吃了她给他们的所有东西。"
+    },
+    {
+      "start": 69.2,
+      "end": 70.4,
+      "en": "They definitely don't.",
+      "zh": "他们绝对不会。"
+    },
+    {
+      "start": 70.4,
+      "end": 74.96,
+      "en": "We go through multiple periods of up and down, where their appetite is much lower and",
+      "zh": "我们经历了多个起起落落的时期，他们的食欲大大降低，"
+    },
+    {
+      "start": 74.96,
+      "end": 77.2,
+      "en": "then all of a sudden it comes right back.",
+      "zh": "然后突然它又回来了。"
+    },
+    {
+      "start": 77.2,
+      "end": 80.48,
+      "en": "It depends on the weather, what they've been doing that day.",
+      "zh": "这取决于天气以及他们当天做了什么。"
+    },
+    {
+      "start": 80.48,
+      "end": 82.4,
+      "en": "It can depend on their mood.",
+      "zh": "这可能取决于他们的心情。"
+    },
+    {
+      "start": 82.4,
+      "end": 86.8,
+      "en": "At dinner time, Charlotte's children go through ups and downs, a phrase meaning that",
+      "zh": "晚餐时间，夏洛特的孩子们经历了起起落落，这句话的意思是"
+    },
+    {
+      "start": 86.8,
+      "end": 89.8,
+      "en": "a mixture of good and bad things happen to them.",
+      "zh": "他们身上发生的事情有好有坏。"
+    },
+    {
+      "start": 89.8,
+      "end": 93.92,
+      "en": "Sometimes they eat everything happily, other times they don't.",
+      "zh": "有时他们高兴地吃所有东西，有时则不然。"
+    },
+    {
+      "start": 93.92,
+      "end": 99.04,
+      "en": "It depends on many things, including their day, the weather, and their mood.",
+      "zh": "这取决于很多因素，包括他们的日子、天气和心情。"
+    },
+    {
+      "start": 99.04,
+      "end": 102.6,
+      "en": "A person's mood is the way they're feeling at a particular time.",
+      "zh": "一个人的情绪是他们在特定时间的感受。"
+    },
+    {
+      "start": 102.6,
+      "end": 106.68,
+      "en": "So, how can parents make dinner time something everyone enjoys?",
+      "zh": "那么，父母如何才能让晚餐时间成为每个人都喜欢的呢？"
+    },
+    {
+      "start": 106.68,
+      "end": 111.24,
+      "en": "In this episode we'll be hearing from three experts on young children's eating habits",
+      "zh": "在本集中，我们将听取三位专家关于幼儿饮食习惯的看法"
+    },
+    {
+      "start": 111.24,
+      "end": 114.36,
+      "en": "and learning some useful new words and phrases too.",
+      "zh": "并学习一些有用的新单词和短语。"
+    },
+    {
+      "start": 114.36,
+      "end": 118.68,
+      "en": "And remember you'll find all the vocabulary from this episode along with a quiz and",
+      "zh": "请记住，您会找到本集中的所有词汇以及测验和"
+    },
+    {
+      "start": 118.68,
+      "end": 122.24,
+      "en": "worksheet on our website, BBCLearningEnglish.com.",
+      "zh": "我们网站 BCLearningEnglish.com 上的工作表。"
+    },
+    {
+      "start": 122.24,
+      "end": 125.8,
+      "en": "But first of course Georgie I have a question for you.",
+      "zh": "首先，乔治，我有一个问题要问你。"
+    },
+    {
+      "start": 125.8,
+      "end": 128.84,
+      "en": "Charlotte Sterling Reid is a child nutritionist,",
+      "zh": "夏洛特·斯特林·里德是一名儿童营养师，"
+    },
+    {
+      "start": 128.84,
+      "end": 133.28,
+      "en": "and she has some tips for stress-free family meals.",
+      "zh": "她还提供了一些无压力家庭聚餐的建议。"
+    },
+    {
+      "start": 133.28,
+      "end": 136.36,
+      "en": "Which of these do you think she recommends?",
+      "zh": "您认为她推荐其中哪一个？"
+    },
+    {
+      "start": 136.36,
+      "end": 139.92,
+      "en": "Is it A, make sure your child eats five pieces",
+      "zh": "是A吗，确保你的孩子吃五块"
+    },
+    {
+      "start": 139.92,
+      "end": 143.32,
+      "en": "of fruit and veggie day, B, don't pressure your child",
+      "zh": "水果和蔬菜日，B，不要给你的孩子施加压力"
+    },
+    {
+      "start": 143.32,
+      "end": 144.96,
+      "en": "to eat everything on the plate,",
+      "zh": "吃掉盘子里的所有东西，"
+    },
+    {
+      "start": 144.96,
+      "end": 146,
+      "en": "or C, introduce your child to lots everything on the plate, or see,",
+      "zh": "或 C，向您的孩子介绍盘子里的很多东西，或者看看，"
+    },
+    {
+      "start": 146,
+      "end": 149.36,
+      "en": "introduce your child to lots of new flavours quickly.",
+      "zh": "快速向您的孩子介绍许多新口味。"
+    },
+    {
+      "start": 149.36,
+      "end": 155.32,
+      "en": "That's quite hard, they all seem like good tips. I'm going to go with, see, introduce",
+      "zh": "这相当困难，它们看起来都是很好的建议。我要去，看看，介绍一下"
+    },
+    {
+      "start": 155.32,
+      "end": 158,
+      "en": "your child to lots of new flavours quickly.",
+      "zh": "您的孩子很快就能接触到许多新口味。"
+    },
+    {
+      "start": 158,
+      "end": 161.32,
+      "en": "Okay, we'll find out the answer later in the programme.",
+      "zh": "好吧，我们稍后会在节目中找到答案。"
+    },
+    {
+      "start": 161.32,
+      "end": 166.04,
+      "en": "Doctor Anne Fischl is another expert in child nutrition. She co-founded the",
+      "zh": "安妮·菲舍尔医生是另一位儿童营养专家。她共同创办了"
+    },
+    {
+      "start": 166.04,
+      "end": 171.48,
+      "en": "Family Dinner Project, an organisation promoting children's healthy eating in the US.",
+      "zh": "家庭晚餐项目，一个在美国促进儿童健康饮食的组织。"
+    },
+    {
+      "start": 171.48,
+      "end": 177.12,
+      "en": "Here Anne explains one reason why meal times can become stressful to Ruth Alexander",
+      "zh": "安妮在这里解释了为什么进餐时间会给露丝·亚历山大带来压力的原因之一"
+    },
+    {
+      "start": 177.12,
+      "end": 180.44,
+      "en": "for BBC World Service program The Food Chain.",
+      "zh": "BBC 世界服务节目《食物链》。"
+    },
+    {
+      "start": 180.44,
+      "end": 189.6,
+      "en": "Many parents say, dinner time can become a battleground. So why is it that what you're eating can't trigger so much tension?",
+      "zh": "许多家长说，晚餐时间可以成为战场。那么为什么你吃的东西不会引发如此大的紧张呢？"
+    },
+    {
+      "start": 189.6,
+      "end": 194.8,
+      "en": "I think for small children it's one of the few areas that they have control over.",
+      "zh": "我认为对于小孩子来说，这是他们可以控制的少数几个领域之一。"
+    },
+    {
+      "start": 194.8,
+      "end": 202.1,
+      "en": "I mean parents can cook what they want and serve it when they want, but it's up to kids to decide whether they're going to eat it.",
+      "zh": "我的意思是，父母可以做他们想吃的东西，并在他们想要的时候提供，但要不要吃则由孩子们决定。"
+    },
+    {
+      "start": 202.1,
+      "end": 205.68,
+      "en": "And for young kids that's a big deal. They have some control.",
+      "zh": "对于年幼的孩子来说，这是一件大事。他们有一定的控制权。"
+    },
+    {
+      "start": 205.68,
+      "end": 211.08,
+      "en": "Dinnertime often becomes a battleground, a place where argument or conflict happens.",
+      "zh": "晚餐时间常常成为一个战场，一个发生争论或冲突的地方。"
+    },
+    {
+      "start": 211.08,
+      "end": 215.56,
+      "en": "And things that's because it's one of the few areas where children have control. For",
+      "zh": "这是因为它是孩子们能够控制的少数领域之一。为了"
+    },
+    {
+      "start": 215.56,
+      "end": 220.76,
+      "en": "kids, controlling what they're willing to eat is a big deal, something of special importance",
+      "zh": "孩子们，控制他们愿意吃的东西是一件大事，特别重要的事情"
+    },
+    {
+      "start": 220.76,
+      "end": 221.76,
+      "en": "to them.",
+      "zh": "给他们。"
+    },
+    {
+      "start": 221.76,
+      "end": 228.4,
+      "en": "If experts like Charlotte and Anne struggle at meal times, imagine how hard it could be if your child has a food allergy, a",
+      "zh": "如果像夏洛特和安妮这样的专家在进餐时遇到困难，想象一下如果您的孩子有食物过敏、"
+    },
+    {
+      "start": 228.4,
+      "end": 233.52,
+      "en": "condition where the body makes you sick after eating certain foods. That was",
+      "zh": "食用某些食物后身体使您生病的情况。那是"
+    },
+    {
+      "start": 233.52,
+      "end": 238.48,
+      "en": "the experience of Sharon Wee, a food writer from Singapore who speaks here with",
+      "zh": "来自新加坡的美食作家 Sharon Wee 的经历"
+    },
+    {
+      "start": 238.48,
+      "end": 244.24,
+      "en": "BBC World Service program, the food chain. My daughter was born with allergies and",
+      "zh": "BBC 世界服务节目，食物链。我女儿一出生就有过敏症"
+    },
+    {
+      "start": 244.24,
+      "end": 245.68,
+      "en": "it was quite a struggle",
+      "zh": "这真是一场斗争"
+    },
+    {
+      "start": 245.68,
+      "end": 251.48,
+      "en": "at first and to be honest with you we found the winning formula which was",
+      "zh": "首先，老实说，我们找到了获胜的秘诀，那就是"
+    },
+    {
+      "start": 251.48,
+      "end": 256.16,
+      "en": "rice and beans. She grew up eating rice and beans probably for the first five",
+      "zh": "大米和豆类。她是吃米饭和豆子长大的，前五年可能是这样的"
+    },
+    {
+      "start": 256.16,
+      "end": 260.48,
+      "en": "years of her life. Sharon's daughter's allergies restricted what she could eat",
+      "zh": "她生命中的岁月。莎伦女儿的过敏症限制了她的饮食"
+    },
+    {
+      "start": 260.48,
+      "end": 265.16,
+      "en": "making cooking for the whole family a struggle. Luckily Sharon discovered",
+      "zh": "为全家人做饭变得很困难。幸运的是莎朗发现了"
+    },
+    {
+      "start": 265.16,
+      "end": 270.08,
+      "en": "the winning formula, something her daughter could safely eat, rice and beans. A winning",
+      "zh": "获胜的配方是她女儿可以安全食用的东西：大米和豆类。一个获胜的"
+    },
+    {
+      "start": 270.08,
+      "end": 274.72,
+      "en": "formula is a method or strategy that produces successful results.",
+      "zh": "公式是产生成功结果的方法或策略。"
+    },
+    {
+      "start": 274.72,
+      "end": 279.64,
+      "en": "So Georgie, how can parents help their children develop good eating habits? Well, there",
+      "zh": "那么Georgie，家长如何帮助孩子养成良好的饮食习惯呢？嗯，有"
+    },
+    {
+      "start": 279.64,
+      "end": 285.6,
+      "en": "are some things that our experts all agree upon. For one, give children a choice, for example",
+      "zh": "我们的专家都同意一些事情。一方面，给孩子一个选择，例如"
+    },
+    {
+      "start": 285.6,
+      "end": 290.88,
+      "en": "by offering small, healthy snacks and dips before the meal. And most importantly,",
+      "zh": "餐前提供健康的小零食和蘸酱。最重要的是，"
+    },
+    {
+      "start": 290.88,
+      "end": 297,
+      "en": "of all, create a stress free atmosphere by not pressurizing kids to finish everything on their",
+      "zh": "最重要的是，不要强迫孩子完成他们的所有事情，从而营造一个无压力的氛围"
+    },
+    {
+      "start": 297,
+      "end": 298,
+      "en": "plate.",
+      "zh": "盘子。"
+    },
+    {
+      "start": 298,
+      "end": 302.04,
+      "en": "Right, well that also helps with your quiz question, Neil, so why not go ahead and",
+      "zh": "好吧，尼尔，这对你的测验问题也有帮助，所以为什么不继续呢？"
+    },
+    {
+      "start": 302.04,
+      "end": 303.76,
+      "en": "reveal the correct answer.",
+      "zh": "揭示正确答案。"
+    },
+    {
+      "start": 303.76,
+      "end": 310.64,
+      "en": "I asked you what child food nutritionist Charlotte Sterling read recommends for stress-free family meals.",
+      "zh": "我问你儿童食品营养学家夏洛特·斯特林（Charlotte Sterling）读到了什么关于无压力家庭膳食的建议。"
+    },
+    {
+      "start": 310.64,
+      "end": 315.2,
+      "en": "Yes, I said C, introduce your child to lots of new flavours quickly.",
+      "zh": "是的，我说C，快速向您的孩子介绍许多新口味。"
+    },
+    {
+      "start": 315.2,
+      "end": 322.08,
+      "en": "I'm afraid you are wrong Georgie, the answer is actually B, don't pressure your child to eat everything on the plate.",
+      "zh": "恐怕你错了，乔吉，答案实际上是B，不要强迫你的孩子吃掉盘子里的所有东西。"
+    },
+    {
+      "start": 323.52,
+      "end": 325.96,
+      "en": "Okay, let's recap the vocabulary we've learned,",
+      "zh": "好吧，让我们回顾一下我们学过的词汇，"
+    },
+    {
+      "start": 325.96,
+      "end": 327.96,
+      "en": "starting with ups and downs.",
+      "zh": "从起起落落开始。"
+    },
+    {
+      "start": 327.96,
+      "end": 331.04,
+      "en": "A phrase describing the mixture of good and bad things",
+      "zh": "形容事物好坏参半的成语"
+    },
+    {
+      "start": 331.04,
+      "end": 332.24,
+      "en": "that happen to someone.",
+      "zh": "这发生在某人身上。"
+    },
+    {
+      "start": 332.24,
+      "end": 335.24,
+      "en": "Your mood is how you feel at a particular time.",
+      "zh": "你的心情是你在特定时间的感受。"
+    },
+    {
+      "start": 335.24,
+      "end": 337.56,
+      "en": "A battleground is a place or situation",
+      "zh": "战场是一个地方或情况"
+    },
+    {
+      "start": 337.56,
+      "end": 339.84,
+      "en": "where argument or conflict happens.",
+      "zh": "发生争论或冲突的地方。"
+    },
+    {
+      "start": 339.84,
+      "end": 341.6,
+      "en": "If something is a big deal,",
+      "zh": "如果有什么大事的话"
+    },
+    {
+      "start": 341.6,
+      "end": 343.6,
+      "en": "it's of special importance to you.",
+      "zh": "这对你来说特别重要。"
+    },
+    {
+      "start": 343.6,
+      "end": 348.64,
+      "en": "A food allergy is a medical condition where certain foods make your body sick.",
+      "zh": "食物过敏是一种医疗状况，某些食物会使您的身体生病。"
+    },
+    {
+      "start": 348.64,
+      "end": 354.48,
+      "en": "And, finally, a winning formula is a method or strategy that produces successful results.",
+      "zh": "最后，制胜公式是一种能够产生成功结果的方法或策略。"
+    },
+    {
+      "start": 354.48,
+      "end": 359.76,
+      "en": "Once again, our six minutes are up, but if you'd like to learn more vocabulary on the topic of food,",
+      "zh": "我们的六分钟时间又到了，但是如果您想学习更多有关食物主题的词汇，"
+    },
+    {
+      "start": 359.76,
+      "end": 364.4,
+      "en": "you can head to our topic page on our website, BBCLearningEnglish.com.",
+      "zh": "您可以前往我们网站 BBCLearningEnglish.com 上的主题页面。"
+    },
+    {
+      "start": 364.4,
+      "end": 366.8,
+      "en": "See you again soon, but for now it's goodbye.",
+      "zh": "很快就会再见到你，但现在是再见了。"
+    },
+    {
+      "start": 366.8,
+      "end": 367.84,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    }
+  ]
+}

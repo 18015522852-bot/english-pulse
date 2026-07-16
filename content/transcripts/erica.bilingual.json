@@ -1,0 +1,360 @@
+{
+  "source": "content\\transcripts\\erica.asr.json",
+  "translationStatus": "ai_generated_pending_review",
+  "chunks": [
+    {
+      "start": 0,
+      "end": 6.68,
+      "en": "I didn't grow up with money, but I hit the lottery because I had my mom.",
+      "zh": "我长大的时候没有钱 但我中了彩票 因为我有妈妈"
+    },
+    {
+      "start": 6.68,
+      "end": 9,
+      "en": "She thought I could do anything.",
+      "zh": "她以为我能做任何事"
+    },
+    {
+      "start": 9,
+      "end": 14.88,
+      "en": "I'd become a waitress, a home healthy, and a nurse.",
+      "zh": "我当女服务员 家里健康 护士"
+    },
+    {
+      "start": 14.88,
+      "end": 18.4,
+      "en": "Since she's passed, I found myself still thinking.",
+      "zh": "自从她去世了,我发现自己还在思考"
+    },
+    {
+      "start": 18.4,
+      "end": 20.2,
+      "en": "What would mom say?",
+      "zh": "妈妈会怎么说?"
+    },
+    {
+      "start": 20.2,
+      "end": 27.34,
+      "en": "What would she say if she knew I ran COVID testing at one of the hardest hit hospitals in the country?",
+      "zh": "如果她知道我在这个国家最受打击的医院之一 进行了COVID测试 她会怎么说?"
+    },
+    {
+      "start": 28.68,
+      "end": 33.34,
+      "en": "And what would she say if she knew the president of the United States?",
+      "zh": "如果她认识美国总统 她会怎么说?"
+    },
+    {
+      "start": 33.34,
+      "end": 34.52,
+      "en": "Her could hear me.",
+      "zh": "她能听见我说话"
+    },
+    {
+      "start": 35.36,
+      "end": 36.74,
+      "en": "Wanted to hear about it.",
+      "zh": "很想听听这个消息"
+    },
+    {
+      "start": 39.62,
+      "end": 41.64,
+      "en": "I understand your mom was ill.",
+      "zh": "我知道你妈妈生病了"
+    },
+    {
+      "start": 42.4,
+      "end": 43.38,
+      "en": "It took care of your mom.",
+      "zh": "它照顾了你妈妈"
+    },
+    {
+      "start": 43.5,
+      "end": 45.28,
+      "en": "For many, many, many years,",
+      "zh": "多年来,很多年,很多年,"
+    },
+    {
+      "start": 45.28,
+      "end": 47.88,
+      "en": "I actually have her here with me",
+      "zh": "其实我把她也带在这里"
+    },
+    {
+      "start": 47.88,
+      "end": 49.44,
+      "en": "because I know she's present,",
+      "zh": "因为我知道她在场"
+    },
+    {
+      "start": 49.44,
+      "end": 51.74,
+      "en": "but I have a photo of her behind us.",
+      "zh": "但我有她的照片 后面我们。"
+    },
+    {
+      "start": 51.74,
+      "end": 53.8,
+      "en": "But, yeah, I can see her.",
+      "zh": "不过,是的,我能看到她"
+    },
+    {
+      "start": 53.8,
+      "end": 55.32,
+      "en": "Yes, I can see her.",
+      "zh": "是的,我能看到她。 。 。"
+    },
+    {
+      "start": 55.32,
+      "end": 56.16,
+      "en": "I think I can see her.",
+      "zh": "我想我能看到她了 感觉她很像"
+    },
+    {
+      "start": 56.16,
+      "end": 57,
+      "en": "I can see her.",
+      "zh": "我能看见她"
+    },
+    {
+      "start": 57,
+      "end": 57.84,
+      "en": "I think I can see her.",
+      "zh": "我想我能看到她了 感觉她很像"
+    },
+    {
+      "start": 57.84,
+      "end": 58.68,
+      "en": "I'm not sure what I'm doing.",
+      "zh": "我不知道我在做什么。 。 。"
+    },
+    {
+      "start": 58.68,
+      "end": 59.52,
+      "en": "I still do.",
+      "zh": "我仍然记得"
+    },
+    {
+      "start": 59.52,
+      "end": 60.36,
+      "en": "I still do.",
+      "zh": "我仍然记得"
+    },
+    {
+      "start": 60.36,
+      "end": 63.84,
+      "en": "What do you think is the most important thing",
+      "zh": "你觉得什么是最重要的事情"
+    },
+    {
+      "start": 63.84,
+      "end": 66.48,
+      "en": "that I should be doing with regard to COVID right now?",
+      "zh": "说我现在应该做COVID的事吗?"
+    },
+    {
+      "start": 66.48,
+      "end": 70.48,
+      "en": "It's what's on the front of my mind. It would make me the proudest right now",
+      "zh": "这正是我心中最自豪的"
+    },
+    {
+      "start": 70.48,
+      "end": 74.48,
+      "en": "is to see that everyone who wants a vaccine is able to get one.",
+      "zh": "就是要看到每一个想要疫苗的人都能得到疫苗。"
+    },
+    {
+      "start": 74.48,
+      "end": 82.24,
+      "en": "We've gone out and we've now signed contracts for 600 million doses by the middle of the summer.",
+      "zh": "我们出去,现在签了合同 夏天中点前6亿剂量"
+    },
+    {
+      "start": 82.24,
+      "end": 86.88,
+      "en": "Tell me what you'd do at the hospital. Do you have any mass vaccination capacity?",
+      "zh": "告诉我你在医院会做什么 你有大规模免疫能力吗?"
+    },
+    {
+      "start": 86.88,
+      "end": 89.94,
+      "en": "I'm very proud to say that we're able to vaccinate",
+      "zh": "我很自豪地说,我们能够 接种疫苗"
+    },
+    {
+      "start": 89.94,
+      "end": 93.24,
+      "en": "the community hundreds and hundreds of people a day.",
+      "zh": "每天有数百人和数百人"
+    },
+    {
+      "start": 93.24,
+      "end": 97.56,
+      "en": "We've vaccinated now, I think, about 10,000 people.",
+      "zh": "我们现在已经接种了疫苗,我想,大概有1万人。"
+    },
+    {
+      "start": 97.56,
+      "end": 99.28,
+      "en": "You know, it might seem like a small task,",
+      "zh": "你知道,这似乎 似乎是一个小任务,"
+    },
+    {
+      "start": 99.28,
+      "end": 101.52,
+      "en": "but it is a huge big task.",
+      "zh": "但它是一个巨大的任务。"
+    },
+    {
+      "start": 101.52,
+      "end": 102.52,
+      "en": "Gigantic.",
+      "zh": "巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人 巨人."
+    },
+    {
+      "start": 102.52,
+      "end": 104.76,
+      "en": "We really want the president to make sure",
+      "zh": "我们真的希望总统能确保"
+    },
+    {
+      "start": 104.76,
+      "end": 105.6,
+      "en": "that we have the",
+      "zh": "和我们拥有"
+    },
+    {
+      "start": 105.6,
+      "end": 110.72,
+      "en": "resources we need to keep this horrible disease contained. I've asked the",
+      "zh": "资源,我们需要控制这个可怕的疾病。"
+    },
+    {
+      "start": 110.72,
+      "end": 115.6,
+      "en": "Congress to pass this thing called American Rescue Plan, which puts $160",
+      "zh": "国会通过这个叫美国救援计划的计划 总共160美元"
+    },
+    {
+      "start": 115.6,
+      "end": 119.72,
+      "en": "billion to help you and other frontline workers to make sure you have the",
+      "zh": "帮助您和其他前线工人确保您拥有"
+    },
+    {
+      "start": 119.72,
+      "end": 124.96,
+      "en": "supplies, the testing equipment, the vaccines, the ability to distribute the",
+      "zh": "疫苗、分发疫苗的能力"
+    },
+    {
+      "start": 124.96,
+      "end": 125.92,
+      "en": "axes quickly and also provide it $350 billion for emergency. supplies, the testing equipment, the vaccines, the ability to distribute the vaccines quickly",
+      "zh": "迅速提供3 500亿美元用于紧急紧急用品、测试设备、疫苗、迅速分发疫苗的能力"
+    },
+    {
+      "start": 125.92,
+      "end": 131.84,
+      "en": "and also provide it $350 billion for emergency funding to state and local.",
+      "zh": "并提供3 500亿美元,用于向州和地方提供紧急资金。"
+    },
+    {
+      "start": 131.84,
+      "end": 135.08,
+      "en": "The proudest moment was working as a team here.",
+      "zh": "最自豪的时刻是在这里作为一个团队工作。"
+    },
+    {
+      "start": 135.08,
+      "end": 138.12,
+      "en": "The team work that we have now is so incredible.",
+      "zh": "我们现在的团队工作 实在是太不可思议了"
+    },
+    {
+      "start": 138.12,
+      "end": 144.56,
+      "en": "We've never failed at getting anything important done in America when we've done it together.",
+      "zh": "我们在美国做重要的事情 从来没有失败过 当我们一起做的时候"
+    },
+    {
+      "start": 144.56,
+      "end": 146,
+      "en": "People are starting to come together now.",
+      "zh": "人们开始走到一起了"
+    },
+    {
+      "start": 146,
+      "end": 149,
+      "en": "I hope if you ever gonna be down and washing the way.",
+      "zh": "我希望你能下来洗洗过"
+    },
+    {
+      "start": 149,
+      "end": 150,
+      "en": "I mean it's sincerely now.",
+      "zh": "我是说现在是真心诚意的了"
+    },
+    {
+      "start": 150,
+      "end": 152,
+      "en": "Let us know. I'd love to see you in the White House.",
+      "zh": "通知我们,我很想在白宫见你"
+    },
+    {
+      "start": 152,
+      "end": 154,
+      "en": "Wow, thank you so much.",
+      "zh": "哇,非常感谢你。"
+    },
+    {
+      "start": 154,
+      "end": 156,
+      "en": "That's just the flat invitation.",
+      "zh": "刚才的只是平板邀请"
+    },
+    {
+      "start": 156,
+      "end": 158,
+      "en": "You're doing God's work.",
+      "zh": "你在做上帝的工作"
+    },
+    {
+      "start": 158,
+      "end": 159,
+      "en": "Thank you so much.",
+      "zh": "非常感谢"
+    },
+    {
+      "start": 159,
+      "end": 160,
+      "en": "Thank you.",
+      "zh": "谢谢"
+    },
+    {
+      "start": 160,
+      "end": 161,
+      "en": "Before I let you know.",
+      "zh": "在我告诉你之前"
+    },
+    {
+      "start": 161,
+      "end": 162,
+      "en": "Absolutely.",
+      "zh": "绝对的"
+    },
+    {
+      "start": 145.62,
+      "end": 163,
+      "en": "day.",
+      "zh": "一天,一天。 一天。 一天。"
+    },
+    {
+      "start": 163,
+      "end": 165,
+      "en": "Alright, thank you.",
+      "zh": "好吧,谢谢。"
+    }
+  ]
+}

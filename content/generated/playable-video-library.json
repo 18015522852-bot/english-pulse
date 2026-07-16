@@ -1,0 +1,90 @@
+[
+  {
+    "id": "michele",
+    "title": "A Weekly Conversation: On the Line with Michele",
+    "category": "Daily Life",
+    "categoryZh": "日常生活",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/A_Weekly_Conversation-_On_the_Line_with_Michele.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation-_On_the_Line_with_Michele.webm",
+    "license": "Public domain",
+    "video": "//media/library/michele.mp4",
+    "status": "playable"
+  },
+  {
+    "id": "samir-neal",
+    "title": "A Weekly Conversation: Samir and Neal",
+    "category": "Conversation",
+    "categoryZh": "日常对话",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/A_Weekly_Conversation-_On_the_Line_with_Samir_and_Neal.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation-_On_the_Line_with_Samir_and_Neal.webm",
+    "license": "Public domain",
+    "video": "//media/library/samir-neal.mp4",
+    "status": "playable"
+  },
+  {
+    "id": "tammy",
+    "title": "A Weekly Conversation: On the Line with Tammy",
+    "category": "Daily Life",
+    "categoryZh": "日常生活",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_Weekly_Conversation-_On_the_Line_with_Tammy.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation-_On_the_Line_with_Tammy.webm",
+    "license": "Public domain",
+    "video": "//media/library/tammy.mp4",
+    "status": "playable"
+  },
+  {
+    "id": "mike-store",
+    "title": "A Weekly Conversation: Mike at W. S. Jenks and Son",
+    "category": "Work",
+    "categoryZh": "工作职场",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/A_Weekly_Conversation-_With_Mike_at_W._S._Jenks_%26_Son.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation-_With_Mike_at_W._S._Jenks_%26_Son.webm",
+    "license": "Public domain",
+    "video": "//media/library/mike-store.mp4",
+    "status": "playable"
+  },
+  {
+    "id": "jocelyn",
+    "title": "A Weekly Conversation: On the Line with Jocelyn",
+    "category": "Conversation",
+    "categoryZh": "日常对话",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/A_Weekly_Conversation-_On_the_Line_with_Jocelyn.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation-_On_the_Line_with_Jocelyn.webm",
+    "license": "Public domain",
+    "video": "//media/library/jocelyn.mp4",
+    "status": "playable"
+  },
+  {
+    "id": "susie",
+    "title": "A Weekly Conversation: Susie from Texas",
+    "category": "Daily Life",
+    "categoryZh": "日常生活",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/A_Weekly_Conversation-_On_the_Line_with_Susie_from_Texas.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation-_On_the_Line_with_Susie_from_Texas.webm",
+    "license": "Public domain",
+    "video": "//media/library/susie.mp4",
+    "status": "playable"
+  },
+  {
+    "id": "louis",
+    "title": "A Weekly Conversation: On the Line with Louis",
+    "category": "Conversation",
+    "categoryZh": "日常对话",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/A_Weekly_Conversation-_On_The_Line_With_Louis.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation-_On_The_Line_With_Louis.webm",
+    "license": "Public domain",
+    "video": "//media/library/louis.mp4",
+    "status": "playable"
+  },
+  {
+    "id": "eldraen",
+    "title": "A Weekly Conversation: On the Line with Eldraen",
+    "category": "Conversation",
+    "categoryZh": "日常对话",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/A_Weekly_Conversation_-_On_The_Line_With_Eldraen.webm",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Weekly_Conversation_-_On_The_Line_With_Eldraen.webm",
+    "license": "Public domain",
+    "video": "//media/library/eldraen.mp4",
+    "status": "playable"
+  }
+]

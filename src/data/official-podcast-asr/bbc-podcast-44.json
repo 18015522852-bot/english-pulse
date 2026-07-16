@@ -1,0 +1,474 @@
+{
+  "sourceId": "bbc-podcast-44",
+  "duration": 375.1775625,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 8.08,
+      "end": 12.24,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Phil",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是菲尔"
+    },
+    {
+      "start": 12.24,
+      "end": 13.48,
+      "en": "And I'm Beth",
+      "zh": "我是贝丝"
+    },
+    {
+      "start": 13.48,
+      "end": 18.68,
+      "en": "A list is a collection of items with a single item written on each line",
+      "zh": "列表是项目的集合，每行写有一个项目"
+    },
+    {
+      "start": 18.68,
+      "end": 20.24,
+      "en": "And they're everywhere",
+      "zh": "他们无处不在"
+    },
+    {
+      "start": 20.24,
+      "end": 23.76,
+      "en": "Shopping lists to do lists even bucket lists",
+      "zh": "购物清单、待办事项清单甚至遗愿清单"
+    },
+    {
+      "start": 23.76,
+      "end": 27.68,
+      "en": "A list of all the things a person would like to do before they die.",
+      "zh": "一个人死前想做的所有事情的清单。"
+    },
+    {
+      "start": 27.68,
+      "end": 31.32,
+      "en": "In fact, there's an episode of Six Minute English all about them.",
+      "zh": "事实上，《六分钟英语》有一集就是关于他们的。"
+    },
+    {
+      "start": 31.32,
+      "end": 35.64,
+      "en": "Imagine you're at the supermarket and find someone's shopping list.",
+      "zh": "想象一下您在超市并找到某人的购物清单。"
+    },
+    {
+      "start": 35.64,
+      "end": 43.08,
+      "en": "This happens a lot to Joe Nolan, a linguistics researcher whose new book explores our love of lists.",
+      "zh": "语言学研究员乔·诺兰（Joe Nolan）经常遇到这种情况，他的新书探讨了我们对列表的热爱。"
+    },
+    {
+      "start": 43.08,
+      "end": 46.96,
+      "en": "Here's Joe reading her shopping list on BBC Radio",
+      "zh": "这是乔在 BBC 电台上阅读她的购物清单"
+    },
+    {
+      "start": 46.96,
+      "end": 53.44,
+      "en": "for programme Word of Mouth. I only list the first four items, but the list read,",
+      "zh": "对于节目口碑。我只列出了前四项，但列表上写着，"
+    },
+    {
+      "start": 53.44,
+      "end": 66.84,
+      "en": "Narnas, I-I, Pig, Shrooms. Narnas, I-I, Pig, Shrooms? Can you work out what Joe was buying at the supermarket",
+      "zh": "纳纳斯、我-我、猪、蘑菇。纳纳斯、我-我、猪、蘑菇？你能算出乔在超市买了什么吗"
+    },
+    {
+      "start": 66.84,
+      "end": 72.96,
+      "en": "fill? Okay, well I'm gonna guess that Narnas are bananas and shrooms, they've",
+      "zh": "充满？好吧，我猜纳纳斯是香蕉和蘑菇，他们已经"
+    },
+    {
+      "start": 72.96,
+      "end": 78.68,
+      "en": "got to be mushrooms, right? Okay, but what about Ii and puke, what could they mean?",
+      "zh": "应该是蘑菇吧？好的，但是 Ii 和 puke 呢，它们意味着什么？"
+    },
+    {
+      "start": 78.68,
+      "end": 87.24,
+      "en": "Well, here's Joe's explanation to Michael Rosen, presenter of BBC Radio 4's Word of Mouth.",
+      "zh": "好吧，这是乔对 BBC 广播四台口碑节目主持人迈克尔·罗森的解释。"
+    },
+    {
+      "start": 87.24,
+      "end": 89.68,
+      "en": "And let's just come back to Puke.",
+      "zh": "让我们回到普克。"
+    },
+    {
+      "start": 89.68,
+      "end": 91.48,
+      "en": "I mean, were you instructing yourself",
+      "zh": "我的意思是，你是在教导自己吗？"
+    },
+    {
+      "start": 91.48,
+      "end": 92.96,
+      "en": "to be sick in the supermarket?",
+      "zh": "在超市生病了？"
+    },
+    {
+      "start": 92.96,
+      "end": 94.12,
+      "en": "I'd just a bit lost there.",
+      "zh": "我只是有点迷失在那里。"
+    },
+    {
+      "start": 94.12,
+      "end": 96.28,
+      "en": "No, it's slightly grotesque.",
+      "zh": "不，这有点怪诞。"
+    },
+    {
+      "start": 96.28,
+      "end": 98.52,
+      "en": "My husband doesn't like cucumber.",
+      "zh": "我丈夫不喜欢吃黄瓜。"
+    },
+    {
+      "start": 98.52,
+      "end": 100.6,
+      "en": "Any abbreviation for cucumber would be Cuc.",
+      "zh": "黄瓜的任何缩写都是 Cuc。"
+    },
+    {
+      "start": 100.6,
+      "end": 103.04,
+      "en": "So he is always referred to it as Puke.",
+      "zh": "所以他总是被称为Puke。"
+    },
+    {
+      "start": 103.04,
+      "end": 104.52,
+      "en": "Ah ha!",
+      "zh": "啊哈！"
+    },
+    {
+      "start": 104.52,
+      "end": 110,
+      "en": "Cucumbers make Joanna's husband puke a slang word for vomit.",
+      "zh": "黄瓜让乔安娜的丈夫吐了一个俚语，意为呕吐物。"
+    },
+    {
+      "start": 110,
+      "end": 113,
+      "en": "And puke rhymes with Cuc.",
+      "zh": "并且 puke 与 Cuc 押韵。"
+    },
+    {
+      "start": 113,
+      "end": 117,
+      "en": "So it's a way of reminding her to buy cucumbers.",
+      "zh": "所以这是提醒她买黄瓜的一种方式。"
+    },
+    {
+      "start": 117,
+      "end": 120,
+      "en": "Wow, sometimes lists are like secret codes.",
+      "zh": "哇，有时列表就像密码。"
+    },
+    {
+      "start": 120,
+      "end": 124,
+      "en": "In this episode, we'll find out why people love lists",
+      "zh": "在本集中，我们将了解为什么人们喜欢列表"
+    },
+    {
+      "start": 124,
+      "end": 127,
+      "en": "and learn some useful new words and phrases.",
+      "zh": "并学习一些有用的新单词和短语。"
+    },
+    {
+      "start": 127,
+      "end": 135,
+      "en": "And remember, you'll find another list of all the vocabulary used on our website, BBClearningenglish.com.",
+      "zh": "请记住，您会在我们的网站 BBClearningenglish.com 上找到所有使用的词汇的另一个列表。"
+    },
+    {
+      "start": 135,
+      "end": 142,
+      "en": "But first, a question for you, Beth. According to the list on the internet movie database website,",
+      "zh": "但首先，有个问题要问你，贝丝。根据互联网电影数据库网站的列表，"
+    },
+    {
+      "start": 142,
+      "end": 151.76,
+      "en": "Which movie has made the most money ever? Is it A, Titanic? B, Avengers Endgame?",
+      "zh": "哪部电影有史以来赚的钱最多？是A，泰坦尼克号吗？ B、复仇者联盟终局之战？"
+    },
+    {
+      "start": 151.76,
+      "end": 160.24,
+      "en": "We'll see Avatar. I think it might be Avatar, although that might have been the most expensive",
+      "zh": "我们会看到阿凡达。我认为它可能是《阿凡达》，尽管那可能是最贵的"
+    },
+    {
+      "start": 160.24,
+      "end": 164.48,
+      "en": "to make. I'm not sure. Okay, well we'll find out at the end of the program.",
+      "zh": "使.我不知道。好吧，我们会在节目结束时找到答案。"
+    },
+    {
+      "start": 164.48,
+      "end": 166,
+      "en": "popular songs are full of lists the end of the program.",
+      "zh": "节目结束时，满是流行歌曲的榜单。"
+    },
+    {
+      "start": 166,
+      "end": 171.6,
+      "en": "Popular songs are full of lists, and one of the most famous is my favorite things.",
+      "zh": "流行歌曲列满了名单，其中最著名的就是我最喜欢的东西。"
+    },
+    {
+      "start": 171.6,
+      "end": 177,
+      "en": "Song by Judy Andrews in the film The Sound of Music. The song lists all her favorite",
+      "zh": "朱迪·安德鲁斯在电影《音乐之声》中演唱的歌曲。这首歌列出了所有她最喜欢的"
+    },
+    {
+      "start": 177,
+      "end": 184.48,
+      "en": "things from raindrops on roses to whiskers on kittens. Here, Joe Nolan and Michael",
+      "zh": "从玫瑰上的雨滴到小猫上的胡须。在这里，乔·诺兰和迈克尔"
+    },
+    {
+      "start": 184.48,
+      "end": 187.76,
+      "en": "rose and discuss the song on BBC Radio 4",
+      "zh": "站起来并在 BBC 广播 4 台上讨论这首歌"
+    },
+    {
+      "start": 187.76,
+      "end": 192.8,
+      "en": "programme Word of Mouth. I feel like you get a lot, you get a big bearing for your back in that",
+      "zh": "节目口碑。我觉得你得到了很多，你的背部承受了很大的压力"
+    },
+    {
+      "start": 192.8,
+      "end": 197.44,
+      "en": "song. Maybe it's the positivity, it's a bit saccharine, maybe that's also part of the issue.",
+      "zh": "歌曲。也许这就是积极性，有点甜蜜，也许这也是问题的一部分。"
+    },
+    {
+      "start": 197.44,
+      "end": 204.56,
+      "en": "The listing courage is you to think really efficiently and economically. So I think you don't waste",
+      "zh": "上市的勇气是你真正高效、经济地思考。所以我认为你不会浪费"
+    },
+    {
+      "start": 204.56,
+      "end": 206.34,
+      "en": "a lot of time and effort",
+      "zh": "大量的时间和精力"
+    },
+    {
+      "start": 206.34,
+      "end": 212.88,
+      "en": "making a nice sentence or using long words. You just get to the number of things quite",
+      "zh": "造一个漂亮的句子或使用长单词。你只需得到相当数量的东西"
+    },
+    {
+      "start": 212.88,
+      "end": 214.24,
+      "en": "quickly.",
+      "zh": "迅速地。"
+    },
+    {
+      "start": 214.24,
+      "end": 219.64,
+      "en": "The song's list of favourite things is long, and Joe says you get a big bang for your",
+      "zh": "这首歌列出的最喜欢的东西很长，乔说你会因为你的事情而大爆炸"
+    },
+    {
+      "start": 219.64,
+      "end": 225.68,
+      "en": "buck, an idiom meaning that you gain a lot in return for the money or effort you spend on",
+      "zh": "Buck，一个成语，意思是你付出的金钱或努力得到了很多回报"
+    },
+    {
+      "start": 225.68,
+      "end": 231.92,
+      "en": "something, but not everyone likes the song. Some call it saccharine, an adjective meaning",
+      "zh": "一些东西，但并不是每个人都喜欢这首歌。有人称之为糖精，形容词的意思"
+    },
+    {
+      "start": 231.92,
+      "end": 236.8,
+      "en": "excessively sweet, sentimental or insincere.",
+      "zh": "过于甜蜜、多愁善感或不真诚。"
+    },
+    {
+      "start": 236.8,
+      "end": 242.72,
+      "en": "Lists often abbreviate the items they contain, so you get to the number of things quickly.",
+      "zh": "列表通常会缩写其中包含的项目，因此您可以快速了解项目的数量。"
+    },
+    {
+      "start": 242.72,
+      "end": 247.04,
+      "en": "The number of something means the most important or essential point about it.",
+      "zh": "某事物的数量意味着它最重要或最本质的点。"
+    },
+    {
+      "start": 247.04,
+      "end": 249.68,
+      "en": "Lists can be useful as well.",
+      "zh": "列表也很有用。"
+    },
+    {
+      "start": 249.68,
+      "end": 256.44,
+      "en": "Here's Joan Olin giving an example of a useful list to BBC Radio 4's Word of Mouth.",
+      "zh": "以下是 Joan Olin 给出的 BBC 广播 4 台口碑传播有用列表的示例。"
+    },
+    {
+      "start": 256.44,
+      "end": 261.84,
+      "en": "A friend of mine who makes pros and cons lists finds that it really helps her resolve a situation.",
+      "zh": "我的一位朋友列出了利弊清单，发现这确实有助于她解决问题。"
+    },
+    {
+      "start": 261.84,
+      "end": 268,
+      "en": "She halves her page, pros, cons, and she's set by the end of it. She knows what she's doing.",
+      "zh": "她把页面分成两半，列出优点、缺点，最后她就已经定型了。她知道自己在做什么。"
+    },
+    {
+      "start": 268,
+      "end": 274.08,
+      "en": "Lists help us make decisions by writing down all the pros and cons of a situation.",
+      "zh": "列表通过写下某种情况的所有利弊来帮助我们做出决定。"
+    },
+    {
+      "start": 274.08,
+      "end": 279.84,
+      "en": "The pros and cons is another way of saying the advantages and disadvantages of something,",
+      "zh": "优点和缺点是表达某事物的优点和缺点的另一种方式，"
+    },
+    {
+      "start": 279.84,
+      "end": 283.04,
+      "en": "especially when you're trying to choose between them.",
+      "zh": "尤其是当你试图在它们之间做出选择时。"
+    },
+    {
+      "start": 283.04,
+      "end": 289.24,
+      "en": "The more you think about it, the more you see lists everywhere, in menus and bank statements,",
+      "zh": "你想得越多，你就越能在菜单和银行对账单中看到随处可见的列表，"
+    },
+    {
+      "start": 289.24,
+      "end": 294.8,
+      "en": "for example, and therapists even recommend listing all the good things in your life",
+      "zh": "例如，治疗师甚至建议列出你生活中所有美好的事物"
+    },
+    {
+      "start": 294.8,
+      "end": 299.48,
+      "en": "to feel happier. Not bad for a few words on a scrap of paper.",
+      "zh": "感到更快乐。在一张纸上写几句话也不错。"
+    },
+    {
+      "start": 299.48,
+      "end": 309.8,
+      "en": "OK, it's time to reveal the answer to my question. Beth, I asked you which movie had made the most money ever.",
+      "zh": "好吧，是时候揭晓我的问题的答案了。贝丝，我问你哪部电影有史以来赚的钱最多。"
+    },
+    {
+      "start": 309.8,
+      "end": 316.92,
+      "en": "And you said, Avatar, and now according to the internet movie database, that's exactly right.",
+      "zh": "你说，《阿凡达》，现在根据互联网电影数据库，这是完全正确的。"
+    },
+    {
+      "start": 316.92,
+      "end": 317.92,
+      "en": "Yay!",
+      "zh": "耶！"
+    },
+    {
+      "start": 317.92,
+      "end": 323.6,
+      "en": "Okay, let's recap the vocabulary we've learned starting with bucket list.",
+      "zh": "好吧，让我们回顾一下从遗愿清单开始学过的词汇。"
+    },
+    {
+      "start": 323.6,
+      "end": 325.18,
+      "en": "All the things you would like to do",
+      "zh": "所有你想做的事情"
+    },
+    {
+      "start": 325.18,
+      "end": 331.56,
+      "en": "before you die. Puke is slang for vomit or sick. If something gives bang for your",
+      "zh": "在你死之前。 Puke 是表示呕吐或生病的俚语。如果某件事给你带来冲击"
+    },
+    {
+      "start": 331.56,
+      "end": 336.28,
+      "en": "buck, you gain a lot of extra value in return for the money or effort you put",
+      "zh": "巴克，你付出的金钱或努力会获得很多额外的价值"
+    },
+    {
+      "start": 336.28,
+      "end": 341.56,
+      "en": "into it. If you call something saccharine, you criticize it for being too sweet or",
+      "zh": "进入其中。如果你称某种东西为糖精，你会批评它太甜或"
+    },
+    {
+      "start": 341.56,
+      "end": 345.76,
+      "en": "sentimental. The number of a problem or situation is the most",
+      "zh": "感伤的。问题或情况的数量最多"
+    },
+    {
+      "start": 345.76,
+      "end": 352.4,
+      "en": "important or essential thing about it. And finally, something's pros and cons are its",
+      "zh": "关于它的重要或本质的事情。最后，某物的优点和缺点都是它的"
+    },
+    {
+      "start": 352.4,
+      "end": 358.72,
+      "en": "advantages and disadvantages. Once again, our six minutes are up, but remember you'll find",
+      "zh": "优点和缺点。再说一次，我们的六分钟到了，但请记住，你会发现"
+    },
+    {
+      "start": 358.72,
+      "end": 365.04,
+      "en": "a quiz and worksheet for this episode over on our website, BBCLaningEnglish.com.",
+      "zh": "本集的测验和工作表位于我们的网站 BBCLaningEnglish.com 上。"
+    },
+    {
+      "start": 365.04,
+      "end": 366.08,
+      "en": "Goodbye for now.",
+      "zh": "暂时再见了。"
+    },
+    {
+      "start": 366.08,
+      "end": 366.8,
+      "en": "Bye.",
+      "zh": "再见。"
+    }
+  ]
+}

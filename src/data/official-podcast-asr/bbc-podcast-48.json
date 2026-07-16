@@ -1,0 +1,528 @@
+{
+  "sourceId": "bbc-podcast-48",
+  "duration": 373.2319375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.56,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.56,
+      "end": 5.36,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 8.56,
+      "end": 12.88,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Phil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是菲尔。"
+    },
+    {
+      "start": 12.88,
+      "end": 16.64,
+      "en": "And I'm Georgie. Now you probably know the word well-being.",
+      "zh": "我是乔吉。现在你可能知道幸福这个词了。"
+    },
+    {
+      "start": 16.64,
+      "end": 22.16,
+      "en": "It's a general feeling of health and happiness, but have you ever heard of flourishing?",
+      "zh": "这是一种普遍的健康和幸福的感觉，但是你听说过繁荣吗？"
+    },
+    {
+      "start": 22.16,
+      "end": 25.84,
+      "en": "It's an idea which Claudia Hammond has been investigating for BBC",
+      "zh": "克劳迪娅·哈蒙德 (Claudia Hammond) 一直在为 BBC 调查这个想法"
+    },
+    {
+      "start": 25.84,
+      "end": 28.84,
+      "en": "Radio 4 programme all in the mind.",
+      "zh": "广播4台的节目都在心里。"
+    },
+    {
+      "start": 28.84,
+      "end": 34,
+      "en": "I wonder if you all feel that you are flourishing in life. This is another psychological",
+      "zh": "不知道你们是否都觉得自己的人生蒸蒸日上呢？这是另一种心理"
+    },
+    {
+      "start": 34,
+      "end": 38.84,
+      "en": "buzzword with added evidence. Now if you've not heard that term before, it's not just",
+      "zh": "带有更多证据的流行语。现在，如果您以前没有听说过这个术语，那么它不仅仅是"
+    },
+    {
+      "start": 38.84,
+      "end": 42.4,
+      "en": "about well-being, it's about your whole life being good.",
+      "zh": "关于幸福，是关于你一生的美好。"
+    },
+    {
+      "start": 42.4,
+      "end": 49.68,
+      "en": "Flourishing is a psychological buzzword. A word or phrase that has become fashionable and is being used a lot,",
+      "zh": "繁荣是一个心理学流行语。一个已经变得流行并且被广泛使用的单词或短语，"
+    },
+    {
+      "start": 49.68,
+      "end": 56.32,
+      "en": "especially on television and in newspapers. People who are flourishing feel good about all aspects",
+      "zh": "尤其是在电视和报纸上。事业蒸蒸日上的人，各方面都感觉良好"
+    },
+    {
+      "start": 56.32,
+      "end": 62.8,
+      "en": "of their life, including happiness, health, relationships and financial security. Do you feel",
+      "zh": "他们的生活，包括幸福、健康、人际关系和财务安全。你有没有感觉"
+    },
+    {
+      "start": 62.8,
+      "end": 68.4,
+      "en": "you're flourishing, Georgie? Yeah, I think I'm quite lucky, actually. I really like my job.",
+      "zh": "你很开心吗，乔吉？是的，事实上我觉得我很幸运。我真的很喜欢我的工作。"
+    },
+    {
+      "start": 68.4,
+      "end": 73.92,
+      "en": "I have a good family and friends. Yeah, everything's going well. What about you, Phil?",
+      "zh": "我有一个很好的家人和朋友。是的，一切都很顺利。你呢，菲尔？"
+    },
+    {
+      "start": 73.92,
+      "end": 78.24,
+      "en": "I think the same. I think I'm happy and I've got everything I need. Lovely.",
+      "zh": "我也这么认为。我想我很快乐，我已经拥有了我需要的一切。迷人的。"
+    },
+    {
+      "start": 78.96,
+      "end": 83.36,
+      "en": "In this episode, we'll hear about the global flourishing study.",
+      "zh": "在本集中，我们将了解全球繁荣研究。"
+    },
+    {
+      "start": 83.36,
+      "end": 87.68,
+      "en": "A new survey into the lives of over 200,000 people",
+      "zh": "对超过 200,000 人生活的新调查"
+    },
+    {
+      "start": 87.68,
+      "end": 92.32,
+      "en": "in 22 countries will learn some useful new words and phrases.",
+      "zh": "在22个国家将学习一些有用的新单词和短语。"
+    },
+    {
+      "start": 92.32,
+      "end": 94.8,
+      "en": "And remember, you'll find all this episodes for",
+      "zh": "请记住，您会找到所有这些剧集"
+    },
+    {
+      "start": 94.8,
+      "end": 98.92,
+      "en": "capdary on our website, BBClearningenglish.com.",
+      "zh": "Capdary 在我们的网站 BBClearningenglish.com 上。"
+    },
+    {
+      "start": 98.92,
+      "end": 102,
+      "en": "Yes, but first, Phil, I have a question for you",
+      "zh": "是的，但首先，菲尔，我有一个问题要问你"
+    },
+    {
+      "start": 102,
+      "end": 104.28,
+      "en": "about the global flourishing study.",
+      "zh": "关于全球蓬勃发展的研究。"
+    },
+    {
+      "start": 104.28,
+      "end": 109.88,
+      "en": "In terms of overall flourishing, which country do you think came out on top?",
+      "zh": "就整体繁荣而言，您认为哪个国家排名最高？"
+    },
+    {
+      "start": 109.88,
+      "end": 114.52,
+      "en": "Was it A, Indonesia, B, Denmark or C, Brazil?",
+      "zh": "是A，印度尼西亚，B，丹麦还是C，巴西？"
+    },
+    {
+      "start": 114.52,
+      "end": 118.84,
+      "en": "Ooh, I'm going to guess B, Denmark, I think.",
+      "zh": "哦，我想我会猜B，丹麦。"
+    },
+    {
+      "start": 118.84,
+      "end": 123.16,
+      "en": "Okay Phil, well we'll find out the correct answer later in the programme.",
+      "zh": "好的，菲尔，我们稍后会在节目中找出正确答案。"
+    },
+    {
+      "start": 123.16,
+      "end": 126.24,
+      "en": "Now the study investigated six areas of life,",
+      "zh": "现在这项研究调查了生活的六个领域，"
+    },
+    {
+      "start": 126.24,
+      "end": 129.48,
+      "en": "including health, finances, social relationships,",
+      "zh": "包括健康、财务、社会关系、"
+    },
+    {
+      "start": 129.48,
+      "end": 130.72,
+      "en": "and religion.",
+      "zh": "和宗教。"
+    },
+    {
+      "start": 130.72,
+      "end": 132.34,
+      "en": "Let's listen as Claudia Hammond",
+      "zh": "让我们听听克劳迪娅·哈蒙德的声音"
+    },
+    {
+      "start": 132.34,
+      "end": 133.84,
+      "en": "discusses some of the findings",
+      "zh": "讨论一些发现"
+    },
+    {
+      "start": 133.84,
+      "end": 136.28,
+      "en": "with psychologist Dr. Peter Osaga",
+      "zh": "与心理学家 Peter Osaga 博士"
+    },
+    {
+      "start": 136.28,
+      "end": 139.52,
+      "en": "for BBC Radio 4's All in the Mind.",
+      "zh": "BBC 广播 4 台的《All in the Mind》。"
+    },
+    {
+      "start": 139.52,
+      "end": 141.64,
+      "en": "What were the most interesting nuggets there",
+      "zh": "那里最有趣的金块是什么"
+    },
+    {
+      "start": 141.64,
+      "end": 143.36,
+      "en": "you've been diving into it?",
+      "zh": "你已经投入其中了吗？"
+    },
+    {
+      "start": 143.36,
+      "end": 150,
+      "en": "Some of the sort of headlines were high income countries, so Sweden, the USA for example, scored higher on some of the more",
+      "zh": "其中一些头条新闻是高收入国家，因此瑞典，例如美国，在一些更高的国家得分更高"
+    },
+    {
+      "start": 150,
+      "end": 155.2,
+      "en": "material aspects of flourishing, so things like finance, middle income countries, so Mexico,",
+      "zh": "物质方面的繁荣，比如金融，中等收入国家，比如墨西哥，"
+    },
+    {
+      "start": 155.2,
+      "end": 162.32,
+      "en": "for example, scored more highly on things like meaning of relationships and kindness and social cohesion.",
+      "zh": "例如，在人际关系的意义、友善和社会凝聚力等方面得分更高。"
+    },
+    {
+      "start": 162.32,
+      "end": 168.24,
+      "en": "Collodia asks about the study's most interesting nuggets. A nugget means a small piece of",
+      "zh": "科洛迪亚询问了这项研究中最有趣的部分。金块的意思是一小块"
+    },
+    {
+      "start": 168.24,
+      "end": 172.64,
+      "en": "something good like wisdom or precious like a nugget of gold.",
+      "zh": "像智慧这样好的东西，或者像金块这样珍贵的东西。"
+    },
+    {
+      "start": 172.64,
+      "end": 175.92,
+      "en": "While richer countries scored higher on material happiness,",
+      "zh": "虽然较富裕的国家在物质幸福感方面得分较高，"
+    },
+    {
+      "start": 175.92,
+      "end": 180.48,
+      "en": "middle income countries did better in terms of kindness and social connection.",
+      "zh": "中等收入国家在友善和社会联系方面做得更好。"
+    },
+    {
+      "start": 180.48,
+      "end": 184.88,
+      "en": "There were interesting differences between men and women. For example, in Japan,",
+      "zh": "男性和女性之间存在有趣的差异。例如，在日本，"
+    },
+    {
+      "start": 184.88,
+      "end": 188.56,
+      "en": "women flourished more than men, while in Brazil, the opposite was",
+      "zh": "女性比男性更繁荣，而在巴西，情况恰恰相反"
+    },
+    {
+      "start": 188.56,
+      "end": 194,
+      "en": "true, and across all countries, flourishing increased after the age of 50.",
+      "zh": "确实如此，在所有国家中，50 岁以后，繁荣都会增加。"
+    },
+    {
+      "start": 194,
+      "end": 197.64,
+      "en": "So, does flourishing depend on your nationality?",
+      "zh": "那么，繁荣取决于你的国籍吗？"
+    },
+    {
+      "start": 197.64,
+      "end": 201.64,
+      "en": "Or are there things anyone can do to feel happier wherever they live?",
+      "zh": "或者，无论住在哪里，任何人都可以做一些事情来感到更快乐？"
+    },
+    {
+      "start": 201.64,
+      "end": 205.48,
+      "en": "Let's find out, as Claudia Hammond talks more with Peter Olusaga",
+      "zh": "让我们看看克劳迪娅·哈蒙德 (Claudia Hammond) 与彼得·奥卢萨加 (Peter Olusaga) 的更多对话"
+    },
+    {
+      "start": 205.48,
+      "end": 208.76,
+      "en": "for BBC Radio 4's All in the Mind.",
+      "zh": "BBC 广播 4 台的《All in the Mind》。"
+    },
+    {
+      "start": 208.76,
+      "end": 210.92,
+      "en": "So what can any of us do to help ourselves",
+      "zh": "那么我们可以做些什么来帮助自己"
+    },
+    {
+      "start": 210.92,
+      "end": 212.6,
+      "en": "to flourish? That's the big question.",
+      "zh": "蓬勃发展？这是个大问题。"
+    },
+    {
+      "start": 212.6,
+      "end": 213.84,
+      "en": "Well, there's a few things that we can do,",
+      "zh": "嗯，我们可以做一些事情，"
+    },
+    {
+      "start": 213.84,
+      "end": 215.6,
+      "en": "and they are supported by research as well.",
+      "zh": "并且它们也得到了研究的支持。"
+    },
+    {
+      "start": 215.6,
+      "end": 217.16,
+      "en": "So things that are simple",
+      "zh": "所以简单的事情"
+    },
+    {
+      "start": 217.16,
+      "end": 218.96,
+      "en": "is just practicing gratitude,",
+      "zh": "只是练习感恩，"
+    },
+    {
+      "start": 218.96,
+      "end": 221.12,
+      "en": "being thankful for what we have as a way",
+      "zh": "感谢我们所拥有的一切"
+    },
+    {
+      "start": 221.12,
+      "end": 222.96,
+      "en": "of increasing the amount of flourishing",
+      "zh": "增加繁荣的数量"
+    },
+    {
+      "start": 222.96,
+      "end": 228.64,
+      "en": "that we have in our lives, showing kindness, which helps us to develop connection with other people,",
+      "zh": "我们在生活中表现出善意，这有助于我们与他人建立联系，"
+    },
+    {
+      "start": 228.64,
+      "end": 232.24,
+      "en": "and just celebrating our own accomplishments. I think we've spoken on the program before about",
+      "zh": "并庆祝我们自己的成就。我想我们之前已经在这个节目中谈过"
+    },
+    {
+      "start": 232.24,
+      "end": 236.56,
+      "en": "savoring. Oh yeah, we have, yes, savoring those good moments. Exactly, just taking the time to",
+      "zh": "品味。哦，是的，我们有，是的，享受那些美好的时刻。确实，只是花时间"
+    },
+    {
+      "start": 236.56,
+      "end": 242.16,
+      "en": "really appreciate some of those small wins. Claudia asks the big question. In other words,",
+      "zh": "真的很感激其中的一些小胜利。克劳迪娅问了一个大问题。换句话说，"
+    },
+    {
+      "start": 242.16,
+      "end": 245.68,
+      "en": "the thing everyone would like to know, how do people flourish?",
+      "zh": "每个人都想知道，人如何繁荣？"
+    },
+    {
+      "start": 245.68,
+      "end": 252.88,
+      "en": "There are simple things anyone can do, starting with gratitude, feeling thankful and appreciative for what you have.",
+      "zh": "任何人都可以做一些简单的事情，从感恩开始，对自己所拥有的感到感激和欣赏。"
+    },
+    {
+      "start": 252.88,
+      "end": 258.24,
+      "en": "Being kind and connecting with others are also indicators of flourishing.",
+      "zh": "友善并与他人保持联系也是繁荣的标志。"
+    },
+    {
+      "start": 258.24,
+      "end": 265.92,
+      "en": "The study also recommends savoring life. To savour means to fully enjoy something by experiencing it slowly",
+      "zh": "该研究还建议品味生活。品味意味着通过慢慢体验来充分享受某事物"
+    },
+    {
+      "start": 265.92,
+      "end": 270.88,
+      "en": "and mindfully. It involves taking time out to enjoy good moments, to stop and smell",
+      "zh": "并用心地。它包括抽出时间来享受美好时光，停下来闻一闻"
+    },
+    {
+      "start": 270.88,
+      "end": 276.16,
+      "en": "the roses as we say. This links to the phrase, Small Wins. Minor",
+      "zh": "正如我们所说的玫瑰。这链接到短语“小胜”。次要的"
+    },
+    {
+      "start": 276.16,
+      "end": 282.04,
+      "en": "achievements or successes which bring you a little closer to your long term goals in life.",
+      "zh": "使您更接近人生长期目标的成就或成功。"
+    },
+    {
+      "start": 282.04,
+      "end": 286.04,
+      "en": "There's an old saying, A journey of a thousand miles starts with a",
+      "zh": "古人云：行万里路，始于足下。"
+    },
+    {
+      "start": 286.04,
+      "end": 293.92,
+      "en": "single step. And savoring each small win along the way is vital to flourishing. Flourishing",
+      "zh": "单步。享受一路走来的每一次小胜利对于蓬勃发展至关重要。芊芊"
+    },
+    {
+      "start": 293.92,
+      "end": 299.68,
+      "en": "seems to be a big new idea in some countries at least, which reminds me of your question,",
+      "zh": "至少在某些国家似乎是一个很大的新想法，这让我想起了你的问题，"
+    },
+    {
+      "start": 299.68,
+      "end": 306,
+      "en": "Georgie. Yes, Phil, I asked you in the Global Flourishing Study which country came out on top and",
+      "zh": "乔吉.是的，菲尔，我在全球繁荣研究中问过你哪个国家名列前茅，"
+    },
+    {
+      "start": 306,
+      "end": 309.68,
+      "en": "the options were Indonesia, Denmark or Brazil.",
+      "zh": "选项是印度尼西亚、丹麦或巴西。"
+    },
+    {
+      "start": 309.68,
+      "end": 311.32,
+      "en": "And I said Denmark.",
+      "zh": "我说的是丹麦。"
+    },
+    {
+      "start": 311.32,
+      "end": 314.16,
+      "en": "Which Phil, I'm afraid that is the wrong answer.",
+      "zh": "哪个菲尔，恐怕这是错误的答案。"
+    },
+    {
+      "start": 314.16,
+      "end": 316.36,
+      "en": "The correct answer is Indonesia.",
+      "zh": "正确答案是印度尼西亚。"
+    },
+    {
+      "start": 316.36,
+      "end": 321.04,
+      "en": "Okay, let's recap the vocabulary we've learned starting with buzzword.",
+      "zh": "好吧，让我们从流行语开始回顾一下我们学过的词汇。"
+    },
+    {
+      "start": 321.04,
+      "end": 331.16,
+      "en": "A word or expression on a certain topic that has become fashionable and much used. A nugget is a small piece of something good or precious, such as a negative",
+      "zh": "关于某个主题的词或表达方式已变得流行且广泛使用。金块是一小块好的或珍贵的东西，例如负片"
+    },
+    {
+      "start": 331.16,
+      "end": 337.12,
+      "en": "gold or a negative wisdom. The big question is the thing everyone would like to know.",
+      "zh": "黄金或消极的智慧。最大的问题是每个人都想知道的事情。"
+    },
+    {
+      "start": 337.12,
+      "end": 341.56,
+      "en": "Gratitude means being thankful for what you have. If you've saved us something, you",
+      "zh": "感恩意味着感谢你所拥有的。如果你救了我们一些东西，你"
+    },
+    {
+      "start": 341.56,
+      "end": 345.36,
+      "en": "enjoy something as much as possible by experiencing it slowly.",
+      "zh": "慢慢地体验​​某件事，尽可能地享受它。"
+    },
+    {
+      "start": 345.36,
+      "end": 352,
+      "en": "And finally, small wins are minor successes which contribute to a larger life goal.",
+      "zh": "最后，小胜利是小成功，有助于实现更大的人生目标。"
+    },
+    {
+      "start": 352,
+      "end": 356.8,
+      "en": "Once again, our six minutes are up, but if you want ways to help your English flourish,",
+      "zh": "我们的六分钟时间又到了，但如果你想找到方法来提高你的英语水平，"
+    },
+    {
+      "start": 356.8,
+      "end": 362.52,
+      "en": "try the quiz and worksheet for this episode, available now on our website, BBCLearningEnglish.com.",
+      "zh": "尝试一下本集的测验和工作表，现在可以在我们的网站 BBCLearningEnglish.com 上获取。"
+    },
+    {
+      "start": 362.52,
+      "end": 364,
+      "en": "Goodbye for now.",
+      "zh": "暂时再见了。"
+    },
+    {
+      "start": 364,
+      "end": 366.4,
+      "en": "Goodbye. website, BBCLearningEnglish.com. Goodbye for now. Goodbye!",
+      "zh": "再见。网站 BBCLearningEnglish.com。暂时再见了。再见！"
+    }
+  ]
+}

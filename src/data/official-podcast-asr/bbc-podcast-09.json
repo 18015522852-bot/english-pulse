@@ -1,0 +1,558 @@
+{
+  "sourceId": "bbc-podcast-09",
+  "duration": 373.0826875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 8.32,
+      "en": "6 New English From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com 的 6 种新英语"
+    },
+    {
+      "start": 8.32,
+      "end": 12.96,
+      "en": "Hello, welcome to 6 Minute English from BBC Learning English.",
+      "zh": "您好，欢迎收看 BBC 英语学习的 6 分钟英语。"
+    },
+    {
+      "start": 12.96,
+      "end": 14.8,
+      "en": "I'm Becca and I'm Georgie.",
+      "zh": "我是贝卡，我是乔吉。"
+    },
+    {
+      "start": 14.8,
+      "end": 19.92,
+      "en": "Remember, you can find all this episodes for vocabulary along with a transcript and worksheet",
+      "zh": "请记住，您可以找到所有这些剧集的词汇以及成绩单和工作表"
+    },
+    {
+      "start": 19.92,
+      "end": 22.96,
+      "en": "on our website, BBClearningenglish.com.",
+      "zh": "在我们的网站 BBClearningenglish.com 上。"
+    },
+    {
+      "start": 22.96,
+      "end": 24.88,
+      "en": "Now Becca, do you read a lot?",
+      "zh": "贝卡，你读书很多吗？"
+    },
+    {
+      "start": 24.88,
+      "end": 27.32,
+      "en": "Hmm, I don't read often.",
+      "zh": "嗯，我不常读书。"
+    },
+    {
+      "start": 27.32,
+      "end": 29.6,
+      "en": "I just feel like I don't have the time, Georgie.",
+      "zh": "我只是觉得我没有时间，乔吉。"
+    },
+    {
+      "start": 29.6,
+      "end": 31,
+      "en": "How about yourself?",
+      "zh": "你自己呢？"
+    },
+    {
+      "start": 31,
+      "end": 33.16,
+      "en": "I would love to read more,",
+      "zh": "我很想读更多的书"
+    },
+    {
+      "start": 33.16,
+      "end": 35.04,
+      "en": "but I don't read very much at the moment.",
+      "zh": "但我现在读书不多。"
+    },
+    {
+      "start": 35.04,
+      "end": 38.48,
+      "en": "I read mostly before bed because I feel like it helps me",
+      "zh": "我主要在睡前阅读，因为我觉得这对我有帮助"
+    },
+    {
+      "start": 38.48,
+      "end": 39.96,
+      "en": "relax and go to sleep.",
+      "zh": "放松并睡觉。"
+    },
+    {
+      "start": 39.96,
+      "end": 40.96,
+      "en": "Hmm.",
+      "zh": "唔。"
+    },
+    {
+      "start": 40.96,
+      "end": 43.2,
+      "en": "And today we're talking all about reading.",
+      "zh": "今天我们谈论的都是阅读。"
+    },
+    {
+      "start": 43.2,
+      "end": 44.8,
+      "en": "We'll be hearing from some experts",
+      "zh": "我们将听取一些专家的意见"
+    },
+    {
+      "start": 44.8,
+      "end": 49.8,
+      "en": "about how reading can change our brains. And as usual we'll be learning some useful new words",
+      "zh": "关于阅读如何改变我们的大脑。像往常一样，我们将学习一些有用的新单词"
+    },
+    {
+      "start": 49.8,
+      "end": 50.8,
+      "en": "and phrases.",
+      "zh": "和短语。"
+    },
+    {
+      "start": 50.8,
+      "end": 55.88,
+      "en": "Let's start with a quiz question. The longest novel in the world is Why Be Thought",
+      "zh": "让我们从一个测验问题开始。世界上最长的小说是《Why Be Thought》"
+    },
+    {
+      "start": 55.88,
+      "end": 62.84,
+      "en": "to Be by Friend author Marcel Prusst, a book which, when translated into English, means",
+      "zh": "to Be by Friend 作者 Marcel Prusst，这本书翻译成英文后的意思是"
+    },
+    {
+      "start": 62.84,
+      "end": 67.2,
+      "en": "remembrance of things past. But how many words does the book contain?",
+      "zh": "对过去的事情的回忆。但这本书有多少字呢？"
+    },
+    {
+      "start": 67.2,
+      "end": 70.48,
+      "en": "Is it A, 130,000?",
+      "zh": "是A，13万吗？"
+    },
+    {
+      "start": 70.48,
+      "end": 74.64,
+      "en": "B, 1.3 million, or C, 13 million?",
+      "zh": "B，130 万，还是 C，1300 万？"
+    },
+    {
+      "start": 74.64,
+      "end": 77.28,
+      "en": "Okay, the longest novel in the world.",
+      "zh": "好吧，世界上最长的小说。"
+    },
+    {
+      "start": 77.28,
+      "end": 80.8,
+      "en": "I still think 13 million words sounds too many,",
+      "zh": "我还是觉得1300万字听起来太多了"
+    },
+    {
+      "start": 80.8,
+      "end": 83.68,
+      "en": "so I'm going to go with B, 1.3 million.",
+      "zh": "所以我选B，130万。"
+    },
+    {
+      "start": 83.68,
+      "end": 86.8,
+      "en": "All right, we'll find out at the end of the program.",
+      "zh": "好吧，我们会在节目结束时找到答案。"
+    },
+    {
+      "start": 86.8,
+      "end": 92.4,
+      "en": "Now, we might think of reading as like speaking. We're born with the potential to do it,",
+      "zh": "现在，我们可能认为阅读就像说话一样。我们生来就有潜力做到这一点"
+    },
+    {
+      "start": 92.4,
+      "end": 97.6,
+      "en": "and then we learn. It's natural. If something is natural, it's something you were born with,",
+      "zh": "然后我们学习。这是很自然的。如果某件事是自然的，那就是你与生俱来的，"
+    },
+    {
+      "start": 97.6,
+      "end": 103.04,
+      "en": "or that comes from nature. But Marianne Wolf, author of the book, Reader Come Home,",
+      "zh": "或者来自大自然。但是玛丽安·沃尔夫，《读者回家》一书的作者，"
+    },
+    {
+      "start": 103.04,
+      "end": 105.96,
+      "en": "says that this isn't true.",
+      "zh": "说这不是真的。"
+    },
+    {
+      "start": 105.96,
+      "end": 113.08,
+      "en": "We think of languages natural, and reading is written language, so it must be natural.",
+      "zh": "我们认为语言是自然的，阅读是书面语言，所以它必须是自然的。"
+    },
+    {
+      "start": 113.08,
+      "end": 114.44,
+      "en": "But it isn't.",
+      "zh": "但事实并非如此。"
+    },
+    {
+      "start": 114.44,
+      "end": 117.12,
+      "en": "It isn't natural at all.",
+      "zh": "这根本不自然。"
+    },
+    {
+      "start": 117.12,
+      "end": 121.96,
+      "en": "Scientific studies suggest that when we're born, our brains already have the networks",
+      "zh": "科学研究表明，当我们出生时，我们的大脑就已经拥有了网络"
+    },
+    {
+      "start": 121.96,
+      "end": 125.36,
+      "en": "that allow our eyes to see see and our vocal cords to produce",
+      "zh": "让我们的眼睛能够看到，让我们的声带产生"
+    },
+    {
+      "start": 125.36,
+      "end": 130.88,
+      "en": "sounds, but not with the pathways we need to read. Let's hear more from psychologist and",
+      "zh": "听起来不错，但不符合我们需要阅读的路径。让我们听听心理学家的更多说法"
+    },
+    {
+      "start": 130.88,
+      "end": 136.64,
+      "en": "neuroscientist Rebecca Gottlieb speaking to the BBC World Service. From an evolutionary",
+      "zh": "神经科学家丽贝卡·戈特利布 (Rebecca Gottlieb) 向 BBC 国际频道发表讲话。来自进化论"
+    },
+    {
+      "start": 136.64,
+      "end": 143.04,
+      "en": "time skill, our brain hasn't had enough time to develop a dedicated reading brain. And so to build",
+      "zh": "时间技能，我们的大脑还没有足够的时间来培养专门的阅读大脑。如此构建"
+    },
+    {
+      "start": 143.04,
+      "end": 145.64,
+      "en": "a reading brain network, we co-op",
+      "zh": "阅读大脑网络，我们合作"
+    },
+    {
+      "start": 145.64,
+      "end": 150.92,
+      "en": "parts of the brain involved in vision and auditory processing and language",
+      "zh": "大脑中涉及视觉、听觉处理和语言的部分"
+    },
+    {
+      "start": 150.92,
+      "end": 157.44,
+      "en": "and attention and affect. Reading is really a whole brain process. It involves",
+      "zh": "以及关注和影响。阅读确实是一个全脑过程。它涉及到"
+    },
+    {
+      "start": 157.44,
+      "end": 163.5,
+      "en": "activation in all four lobes of the cortex, the process of developing a",
+      "zh": "皮质所有四个叶的激活，开发一个"
+    },
+    {
+      "start": 163.5,
+      "end": 173,
+      "en": "reading brain, alters everything from brain activity to brain structure and brain connectivity.",
+      "zh": "阅读大脑，改变从大脑活动到大脑结构和大脑连接的一切。"
+    },
+    {
+      "start": 173,
+      "end": 182,
+      "en": "The power of deep reading is really fundamental to our humanity. When we read deeply, we change our brains and we change who we are.",
+      "zh": "深度阅读的力量对于我们的人性来说确实至关重要。当我们深入阅读时，我们会改变我们的大脑，我们会改变我们自己。"
+    },
+    {
+      "start": 182,
+      "end": 187.32,
+      "en": "Rebecca says that our brains haven't evolved to include a dedicated reading brain.",
+      "zh": "丽贝卡说，我们的大脑还没有进化到拥有专门的阅读大脑。"
+    },
+    {
+      "start": 187.32,
+      "end": 191.56,
+      "en": "Dedicated here means designed and used for one particular purpose.",
+      "zh": "这里的专用是指为某一特定目的而设计和使用的。"
+    },
+    {
+      "start": 191.56,
+      "end": 195.76,
+      "en": "So, because we don't have a part of the brain designed specifically for reading,",
+      "zh": "所以，因为我们的大脑没有专门为阅读而设计的部分，"
+    },
+    {
+      "start": 195.76,
+      "end": 199,
+      "en": "when we learn to read, we co-opt other parts of the brain.",
+      "zh": "当我们学习阅读时，我们会选择大脑的其他部分。"
+    },
+    {
+      "start": 199,
+      "end": 203.68,
+      "en": "Co-opt here means to include someone or something, often against their will.",
+      "zh": "这里的“co-opt”是指将某人或某事纳入其中，通常是违背他们的意愿。"
+    },
+    {
+      "start": 203.68,
+      "end": 204.4,
+      "en": "Right.",
+      "zh": "正确的。"
+    },
+    {
+      "start": 204.4,
+      "end": 208.96,
+      "en": "Learning to read means using lots of different parts of the brain that are designed for",
+      "zh": "学习阅读意味着使用大脑的许多不同部分，这些部分是为阅读而设计的。"
+    },
+    {
+      "start": 208.96,
+      "end": 214.8,
+      "en": "other things, and this changes our brain structure compared to someone who hasn't learned to read.",
+      "zh": "与没有学会阅读的人相比，这会改变我们的大脑结构。"
+    },
+    {
+      "start": 214.8,
+      "end": 217.76,
+      "en": "And the language we read also shapes our brain.",
+      "zh": "我们阅读的语言也会塑造我们的大脑。"
+    },
+    {
+      "start": 217.76,
+      "end": 223.36,
+      "en": "Chinese characters, for example, use symbols instead of letters of the alphabet to represent",
+      "zh": "例如，汉字使用符号而不是字母来表示"
+    },
+    {
+      "start": 223.36,
+      "end": 224.8,
+      "en": "words and ideas.",
+      "zh": "言语和想法。"
+    },
+    {
+      "start": 224.8,
+      "end": 225.04,
+      "en": "Research suggests that learning to read these symbols activates different areas of the alphabet to represent words and ideas.",
+      "zh": "研究表明，学习阅读这些符号可以激活字母表的不同区域来表示单词和想法。"
+    },
+    {
+      "start": 225.04,
+      "end": 230,
+      "en": "Research suggests that learning to read these symbols activates different areas of the brain",
+      "zh": "研究表明，学习阅读这些符号会激活大脑的不同区域"
+    },
+    {
+      "start": 230,
+      "end": 235.68,
+      "en": "to reading an alphabet-based system. Scientists studied a bilingual man who could read and",
+      "zh": "阅读基于字母的系统。科学家们研究了一位能够阅读和理解双语的人"
+    },
+    {
+      "start": 235.68,
+      "end": 241.52,
+      "en": "speak Chinese and English. The man suffered a stroke which affected parts of his brain,",
+      "zh": "说中文和英文。该男子中风，部分大脑受到影响，"
+    },
+    {
+      "start": 241.52,
+      "end": 246,
+      "en": "including his ability to read Chinese, but amazingly he was",
+      "zh": "包括他阅读中文的能力，但令人惊讶的是他"
+    },
+    {
+      "start": 246,
+      "end": 248.48,
+      "en": "still able to read English.",
+      "zh": "仍然能够阅读英语。"
+    },
+    {
+      "start": 248.48,
+      "end": 252.36,
+      "en": "Marianne Wolf explains more to the BBC World Service.",
+      "zh": "玛丽安·沃尔夫 (Marianne Wolf) 向 BBC 国际频道解释了更多内容。"
+    },
+    {
+      "start": 252.36,
+      "end": 261.76,
+      "en": "It's a beautiful example of how the brain's circuit reflects the requirements of Chinese,",
+      "zh": "这是一个很好的例子，说明大脑的回路如何反映中国人的要求，"
+    },
+    {
+      "start": 261.76,
+      "end": 268.4,
+      "en": "which inevitably means more visual memory and visual processing of those",
+      "zh": "这不可避免地意味着更多的视觉记忆和视觉处理"
+    },
+    {
+      "start": 268.4,
+      "end": 272.66,
+      "en": "beautifully intricate symbols or characters.",
+      "zh": "美丽复杂的符号或字符。"
+    },
+    {
+      "start": 272.66,
+      "end": 277.28,
+      "en": "Marianne says that the brain circuit is shaped by learning to read Chinese.",
+      "zh": "玛丽安说，大脑回路是通过学习阅读中文而形成的。"
+    },
+    {
+      "start": 277.28,
+      "end": 279.7,
+      "en": "A circuit is a system of connections.",
+      "zh": "电路是一个连接系统。"
+    },
+    {
+      "start": 279.7,
+      "end": 285.36,
+      "en": "The visual qualities of Chinese symbols inevitably mean more visual areas of the brain",
+      "zh": "中国符号的视觉品质必然意味着更多的大脑视觉区域"
+    },
+    {
+      "start": 285.36,
+      "end": 286.88,
+      "en": "aren't developed.",
+      "zh": "没有开发出来。"
+    },
+    {
+      "start": 286.88,
+      "end": 291,
+      "en": "Inevitably means in a way that cannot be stopped or avoided.",
+      "zh": "不可避免地意味着无法停止或避免。"
+    },
+    {
+      "start": 291,
+      "end": 295.92,
+      "en": "Marianne describes the symbolic Chinese characters as beautifully intricate.",
+      "zh": "玛丽安将具有象征意义的汉字描述为美丽而复杂。"
+    },
+    {
+      "start": 295.92,
+      "end": 298.92,
+      "en": "If something is intricate, it has lots of detail.",
+      "zh": "如果某件事很复杂，那么它就会有很多细节。"
+    },
+    {
+      "start": 298.92,
+      "end": 307.88,
+      "en": "And something which also has lots of detail or certainly lots of words, I asked you Georgie, how many words are in Marcel Prusz",
+      "zh": "还有一些有很多细节或者肯定有很多单词的东西，我问你乔治，《马塞尔·普鲁兹》中有多少个单词"
+    },
+    {
+      "start": 307.88,
+      "end": 310.04,
+      "en": "remembrance of things past?",
+      "zh": "回忆过去的事情？"
+    },
+    {
+      "start": 310.04,
+      "end": 312.36,
+      "en": "I said 1.3 million.",
+      "zh": "我说130万。"
+    },
+    {
+      "start": 312.36,
+      "end": 314.52,
+      "en": "And you are correct!",
+      "zh": "你是对的！"
+    },
+    {
+      "start": 314.52,
+      "end": 318.16,
+      "en": "The book also contains lots of very long sentences,",
+      "zh": "书中还包含很多很长的句子，"
+    },
+    {
+      "start": 318.16,
+      "end": 321.32,
+      "en": "including one with over 900 words.",
+      "zh": "其中一篇超过900字。"
+    },
+    {
+      "start": 321.32,
+      "end": 324.72,
+      "en": "One sentence with 900 words, that is a lot.",
+      "zh": "一句话900字，已经很多了。"
+    },
+    {
+      "start": 324.72,
+      "end": 326.48,
+      "en": "Okay, it's time to recap the language",
+      "zh": "好的，是时候回顾一下语言了"
+    },
+    {
+      "start": 326.48,
+      "end": 331.12,
+      "en": "we learned during this program, starting with natural, which describes something you were born",
+      "zh": "我们在这个项目中学到了，从自然开始，它描述了你与生俱来的东西"
+    },
+    {
+      "start": 331.12,
+      "end": 336.96,
+      "en": "with, or that comes from nature. Dedicated can describe something that is designed and used",
+      "zh": "与，或来自自然。专用可以描述设计和使用的东西"
+    },
+    {
+      "start": 336.96,
+      "end": 342.64,
+      "en": "for one particular purpose. If you co-op someone or something, you involve them, sometimes against",
+      "zh": "为了一个特定的目的。如果你与某人或某事合作，你就会让他们参与其中，有时甚至反对"
+    },
+    {
+      "start": 342.64,
+      "end": 346,
+      "en": "their will. A circuit is a system of connections,",
+      "zh": "他们的意愿。电路是一个连接系统，"
+    },
+    {
+      "start": 346,
+      "end": 351.6,
+      "en": "for example, in the brain. Inevitably means in a way that cannot be stopped or avoided.",
+      "zh": "例如，在大脑中。不可避免地意味着无法停止或避免。"
+    },
+    {
+      "start": 351.6,
+      "end": 355.44,
+      "en": "And intricate describes something which has lots of detail.",
+      "zh": "复杂描述了有很多细节的事物。"
+    },
+    {
+      "start": 355.44,
+      "end": 358.16,
+      "en": "That's it for this episode of Six Minute English.",
+      "zh": "这就是这一集的六分钟英语。"
+    },
+    {
+      "start": 358.16,
+      "end": 360.72,
+      "en": "Tell us what you've learnt with the worksheet on our website,",
+      "zh": "告诉我们您通过我们网站上的工作表学到了什么，"
+    },
+    {
+      "start": 360.72,
+      "end": 365.36,
+      "en": "BBCLearningEnglish.com. Thanks for joining us, goodbye, bye.",
+      "zh": "BBCLearningEnglish.com。感谢您加入我们，再见，再见。"
+    },
+    {
+      "start": 365.36,
+      "end": 367.96,
+      "en": "Six-meek English.",
+      "zh": "六级温顺英语。"
+    },
+    {
+      "start": 367.96,
+      "end": 370.88,
+      "en": "From BBC LearningEnglish.com.",
+      "zh": "来自 BBC LearningEnglish.com。"
+    }
+  ]
+}

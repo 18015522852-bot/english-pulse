@@ -1,0 +1,15 @@
+﻿[
+  {
+    "sourceId": "erica",
+    "duration": 170.88,
+    "status": "ai_generated_pending_review",
+    "captions": [
+      {"start":0,"end":20,"en":"I didn't grow up with money, but I hit the lottery because I had my mom. She thought I could do anything. Since she's passed, I found myself still thinking: what would Mom say?","zh":"我成长时并不富裕，但我觉得自己中了大奖，因为我有妈妈。她相信我能做到任何事。她离世后，我常常想：妈妈会怎么说？"},
+      {"start":20,"end":45,"en":"What would she say if she knew I ran COVID testing at one of the hardest-hit hospitals in the country?","zh":"如果她知道我在全国受疫情冲击最严重的医院之一负责新冠检测，她会怎么说？"},
+      {"start":45,"end":70,"en":"I actually have her here with me because I know she's present. I have a photo of her behind us.","zh":"我觉得她仍陪着我，因为我知道她就在这里。我身后放着她的照片。"},
+      {"start":70,"end":100,"en":"What do you think is the most important thing that I should be doing with regard to COVID right now?","zh":"你觉得现在关于新冠，我最应该做的事情是什么？"},
+      {"start":100,"end":130,"en":"It would make me the proudest right now to see that everyone who wants a vaccine is able to get one.","zh":"现在最让我感到自豪的，是看到每一个想接种疫苗的人都能接种到。"},
+      {"start":130,"end":170.88,"en":"The proudest moment was working as a team here. We have never failed at getting anything important done in America when we have done it together.","zh":"最让我自豪的时刻是在这里团队合作。只要大家一起做，美国从未在重要的事上失败过。"}
+    ]
+  }
+]

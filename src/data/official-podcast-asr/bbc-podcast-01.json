@@ -1,0 +1,450 @@
+{
+  "sourceId": "bbc-podcast-01",
+  "duration": 373.89725,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "6 New English From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com 的 6 种新英语"
+    },
+    {
+      "start": 7,
+      "end": 12.08,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 12.08,
+      "end": 13.2,
+      "en": "And I'm Baka.",
+      "zh": "我是巴卡。"
+    },
+    {
+      "start": 13.2,
+      "end": 15.68,
+      "en": "Cycling is a popular activity in Britain.",
+      "zh": "骑自行车是英国一项流行的活动。"
+    },
+    {
+      "start": 15.68,
+      "end": 21.64,
+      "en": "Yes, this year sales of bicycles or bikes as they're usually called are up in Britain.",
+      "zh": "是的，今年英国自行车或通常所说的自行车的销量有所上升。"
+    },
+    {
+      "start": 21.64,
+      "end": 29.88,
+      "en": "Many people choose cycling because it's good for their health and the environment. And electric bikes are making cycling accessible to more people,",
+      "zh": "许多人选择骑自行车是因为它对他们的健康和环境都有好处。电动自行车让更多人可以骑自行车，"
+    },
+    {
+      "start": 29.88,
+      "end": 31.4,
+      "en": "including older people.",
+      "zh": "包括老年人。"
+    },
+    {
+      "start": 31.4,
+      "end": 36.48,
+      "en": "In this episode, we'll visit two countries, one with a long history of cycling and",
+      "zh": "在这一集中，我们将访问两个国家，其中一个拥有悠久的自行车历史，"
+    },
+    {
+      "start": 36.48,
+      "end": 41.24,
+      "en": "another where it's just getting started. And as usual, we'll be learning some useful",
+      "zh": "另一个地方才刚刚开始。和往常一样，我们将学习一些有用的"
+    },
+    {
+      "start": 41.24,
+      "end": 49.68,
+      "en": "new words and phrases, and remember you'll find all the vocabulary from this episode on our website, BBCLearningEnglish.com.",
+      "zh": "新单词和短语，请记住，您可以在我们的网站 BBCLearningEnglish.com 上找到本集中的所有词汇。"
+    },
+    {
+      "start": 49.68,
+      "end": 55.04,
+      "en": "But first, Neil, I have a question about a country that's world famous for its bikes.",
+      "zh": "但首先，尼尔，我有一个关于一个以自行车闻名于世的国家的问题。"
+    },
+    {
+      "start": 55.04,
+      "end": 58.56,
+      "en": "The Netherlands, also often referred to as Holland.",
+      "zh": "荷兰，也常被称为荷兰。"
+    },
+    {
+      "start": 58.56,
+      "end": 64.64,
+      "en": "The Netherlands Cycle Network spreads over 95,000 miles, and there are more bikes in the country",
+      "zh": "荷兰自行车网络覆盖超过 95,000 英里，该国的自行车数量也更多"
+    },
+    {
+      "start": 64.64,
+      "end": 65.16,
+      "en": "than its 18 million citizens. So, roughly miles, and there are more bikes in the country than its",
+      "zh": "比其 1800 万公民还要多。所以，大约几英里，这个国家的自行车数量比它的数量还多"
+    },
+    {
+      "start": 65.16,
+      "end": 72.58,
+      "en": "18 million citizens. So, roughly speaking, how many bikes are there in the Netherlands?",
+      "zh": "1800万公民。那么，粗略地说，荷兰有多少辆自行车？"
+    },
+    {
+      "start": 72.58,
+      "end": 78.84,
+      "en": "Is it A, 20 million? B, 24 million? Or C, 34 million?",
+      "zh": "是A，2000万吗？ B、2400万？还是C，3400万？"
+    },
+    {
+      "start": 78.84,
+      "end": 82.08,
+      "en": "Well, I'm going to say C, 34 million.",
+      "zh": "好吧，我会说 C，3400 万。"
+    },
+    {
+      "start": 82.08,
+      "end": 85.84,
+      "en": "Ah, well, we'll reveal the correct answer later in the program.",
+      "zh": "啊，好吧，我们稍后会在节目中揭晓正确答案。"
+    },
+    {
+      "start": 85.84,
+      "end": 91.6,
+      "en": "Staying in the Netherlands, let's hear from Meredith Glaser, CEO of Amsterdam's Urban",
+      "zh": "留在荷兰，让我们听听阿姆斯特丹 Urban 首席执行官梅雷迪思·格拉泽 (Meredith Glaser) 的说法"
+    },
+    {
+      "start": 91.6,
+      "end": 93.44,
+      "en": "Cycling Institution.",
+      "zh": "自行车机构。"
+    },
+    {
+      "start": 93.44,
+      "end": 99.08,
+      "en": "Here, Meredith tells BBC World Service program the inquiry more about Dutch people's",
+      "zh": "在这里，梅雷迪思向英国广播公司世界服务节目询问了更多关于荷兰人的情况"
+    },
+    {
+      "start": 99.08,
+      "end": 100.68,
+      "en": "love of cycling.",
+      "zh": "对自行车的热爱。"
+    },
+    {
+      "start": 100.68,
+      "end": 108.24,
+      "en": "The bicycle is deeply ingrained into Dutch culture, but the rise of cycling started in the",
+      "zh": "自行车在荷兰文化中根深蒂固，但自行车运动的兴起始于"
+    },
+    {
+      "start": 108.24,
+      "end": 117.52,
+      "en": "industrial era when bicycle manufacturing took off and it went from a toy for rich people",
+      "zh": "工业时代，自行车制造起飞，它从富人的玩具"
+    },
+    {
+      "start": 117.52,
+      "end": 121.24,
+      "en": "to an everyday tool for transportation.",
+      "zh": "到日常交通工具。"
+    },
+    {
+      "start": 121.24,
+      "end": 128.4,
+      "en": "And this was a really important milestone for cycling in the Netherlands. Cycling is deeply ingrained into Dutch culture.",
+      "zh": "这是荷兰自行车运动的一个非常重要的里程碑。骑自行车在荷兰文化中根深蒂固。"
+    },
+    {
+      "start": 128.4,
+      "end": 133.76,
+      "en": "Deeply ingrained are two words that go together commonly and it means something that's",
+      "zh": "根深蒂固的是两个词通常组合在一起，它的意思是"
+    },
+    {
+      "start": 133.76,
+      "end": 138.32,
+      "en": "firmly established within a person or culture and unlikely to change.",
+      "zh": "牢固地扎根于个人或文化之中，并且不太可能改变。"
+    },
+    {
+      "start": 138.88,
+      "end": 145.36,
+      "en": "During the 1890s, bike manufacturing took off in the Netherlands. Take off is a phrasal verb,",
+      "zh": "1890 年代，自行车制造在荷兰起飞。起飞是一个动词短语，"
+    },
+    {
+      "start": 145.36,
+      "end": 151.34,
+      "en": "meaning to suddenly become popular or successful. Certain brands became symbols of a new",
+      "zh": "意思是突然变得流行或成功。某些品牌成为新时代的象征"
+    },
+    {
+      "start": 151.34,
+      "end": 157.52,
+      "en": "comfortable style of bike, new factories made bikes cheaper to buy. This was a milestone",
+      "zh": "自行车风格舒适，新工厂使自行车更便宜。这是一个里程碑"
+    },
+    {
+      "start": 157.52,
+      "end": 163,
+      "en": "for cycling in the Netherlands, a milestone is an important event in someone's life or",
+      "zh": "对于荷兰的自行车运动来说，里程碑是某人生活中的重要事件或"
+    },
+    {
+      "start": 163,
+      "end": 165.04,
+      "en": "in the development of something.",
+      "zh": "在某事物的发展过程中。"
+    },
+    {
+      "start": 165.04,
+      "end": 170.44,
+      "en": "Our second destination is better known for cars than bicycles, the United Arab Emirates",
+      "zh": "我们的第二个目的地以汽车而非自行车而闻名，阿拉伯联合酋长国"
+    },
+    {
+      "start": 170.44,
+      "end": 177.44,
+      "en": "or UAE. UAE is hoping cycling could be a greener way for visitors to explore tourist",
+      "zh": "或阿联酋。阿联酋希望骑自行车能够成为游客探索旅游的更绿色方式"
+    },
+    {
+      "start": 177.44,
+      "end": 183.32,
+      "en": "attractions in cities like Dubai and Abu Dhabi. Transport consultant Martin Tilman,",
+      "zh": "迪拜和阿布扎比等城市的景点。交通顾问马丁·蒂尔曼，"
+    },
+    {
+      "start": 183.32,
+      "end": 188.4,
+      "en": "who lives in the Gulf region, explained more to BBC World Service program the inquiry.",
+      "zh": "居住在海湾地区的他向英国广播公司世界服务节目的调查做出了更多解释。"
+    },
+    {
+      "start": 188.4,
+      "end": 195.2,
+      "en": "We also have quality of life and livability. All the cities in the Gulf are very competitive,",
+      "zh": "我们还有生活质量和宜居性。海湾地区的所有城市都非常有竞争力，"
+    },
+    {
+      "start": 195.2,
+      "end": 200.4,
+      "en": "and they would love to be ranked very high in those global rankings. And cycling is seen as",
+      "zh": "他们希望在这些全球排名中名列前茅。骑自行车被视为"
+    },
+    {
+      "start": 200.4,
+      "end": 208.8,
+      "en": "part of that quality of life solution. Golf cities like Dubai want a reputation as places with a good quality of life.",
+      "zh": "生活质量解决方案的一部分。像迪拜这样的高尔夫城市希望获得高品质生活的声誉。"
+    },
+    {
+      "start": 208.8,
+      "end": 214.32,
+      "en": "The phrase, quality of life, refers to someone's level of enjoyment, comfort and health",
+      "zh": "生活质量这个词指的是某人的享受、舒适和健康水平"
+    },
+    {
+      "start": 214.32,
+      "end": 220.16,
+      "en": "when living in a particular place. It's a measure of a person's overall well-being.",
+      "zh": "当住在一个特定的地方时。它是衡量一个人整体福祉的指标。"
+    },
+    {
+      "start": 220.16,
+      "end": 225.62,
+      "en": "Golf cities are also interested in livability, the degree to which somewhere is a pleasant",
+      "zh": "高尔夫城市还对宜居性感兴趣，即某个地方宜居的程度"
+    },
+    {
+      "start": 225.62,
+      "end": 231.16,
+      "en": "place to live. Cycling is good for mental as well as physical health, and Dubai's",
+      "zh": "居住的地方。骑自行车有益于身心健康，迪拜"
+    },
+    {
+      "start": 231.16,
+      "end": 237.46,
+      "en": "town planners are hoping the 600km of cycle tracks already built will make the city more",
+      "zh": "城镇规划者希望已建成的 600 公里自行车道将使这座城市更加美好"
+    },
+    {
+      "start": 237.46,
+      "end": 239.12,
+      "en": "attractive to live in.",
+      "zh": "有吸引力的居住地。"
+    },
+    {
+      "start": 239.12,
+      "end": 243.88,
+      "en": "Of course, there are big differences between the Netherlands and UAE, the temperature",
+      "zh": "当然，荷兰和阿联酋有很大的区别，气温"
+    },
+    {
+      "start": 243.88,
+      "end": 245.04,
+      "en": "for one, which",
+      "zh": "其一，其中"
+    },
+    {
+      "start": 245.04,
+      "end": 252.96,
+      "en": "in Dubai regularly hits 45 degrees Celsius. Martin told BBC World Services the inquiry",
+      "zh": "迪拜的气温经常达到 45 摄氏度。马丁向 BBC World Services 透露了调查结果"
+    },
+    {
+      "start": 252.96,
+      "end": 258.24,
+      "en": "that Dubai is studying countries like the Netherlands, not to copy them, but to discover",
+      "zh": "迪拜正在研究像荷兰这样的国家，不是为了复制它们，而是为了发现"
+    },
+    {
+      "start": 258.24,
+      "end": 259.24,
+      "en": "what works.",
+      "zh": "什么有效。"
+    },
+    {
+      "start": 259.24,
+      "end": 264.12,
+      "en": "It's certainly not a copy and paste of what is good in Holland or Denmark, but the",
+      "zh": "这当然不是复制粘贴荷兰或丹麦的优点，而是"
+    },
+    {
+      "start": 264.12,
+      "end": 271.9,
+      "en": "The key is that we're looking for the principles. Cycling in UAE isn't a copy and paste of what is good in Holland or Denmark, but the key is that we're looking for the principles. Cycling in UAE isn't a copy and paste of cycling in Holland.",
+      "zh": "关键是我们要寻找原则。在阿联酋骑自行车并不是复制粘贴荷兰或丹麦的优点，但关键是我们正在寻找原则。在阿联酋骑自行车并不是在荷兰骑自行车的复制和粘贴。"
+    },
+    {
+      "start": 271.9,
+      "end": 277.08,
+      "en": "Martin uses the phrase a copy and paste to mean an exact copy of something which is moved",
+      "zh": "马丁使用“复制和粘贴”一词来表示所移动的内容的精确副本"
+    },
+    {
+      "start": 277.08,
+      "end": 283.2,
+      "en": "and put somewhere else. Dubai can't simply copy the Netherlands, and a range of measures,",
+      "zh": "并放在其他地方。迪拜不能简单照搬荷兰，一系列措施，"
+    },
+    {
+      "start": 283.2,
+      "end": 285.04,
+      "en": "including water stations and shaded",
+      "zh": "包括水站和遮荫处"
+    },
+    {
+      "start": 285.04,
+      "end": 288.68,
+      "en": "rest areas, have been created for cycling in the heat.",
+      "zh": "休息区是为了在炎热的天气里骑自行车而设立的。"
+    },
+    {
+      "start": 288.68,
+      "end": 294.72,
+      "en": "Cycling isn't the perfect solution for everyone, everywhere, but in some places it can",
+      "zh": "骑自行车并不是每个地方的每个人的完美解决方案，但在某些地方它可以"
+    },
+    {
+      "start": 294.72,
+      "end": 297,
+      "en": "be a popular and green alternative.",
+      "zh": "成为流行的绿色替代品。"
+    },
+    {
+      "start": 297,
+      "end": 301,
+      "en": "Yes, just look at the Netherlands, and that reminds me of your question, Becca.",
+      "zh": "是的，看看荷兰，这让我想起了你的问题，贝卡。"
+    },
+    {
+      "start": 301,
+      "end": 305.68,
+      "en": "Ah, yes, I asked you roughly how many bikes are there in the Netherlands.",
+      "zh": "啊，对了，我问你荷兰大概有多少辆自行车。"
+    },
+    {
+      "start": 305.68,
+      "end": 312,
+      "en": "I said 34 million. Was I right? There are certainly a lot of bikes in the Netherlands,",
+      "zh": "我说3400万。我说得对吗？荷兰肯定有很多自行车，"
+    },
+    {
+      "start": 312,
+      "end": 318.32,
+      "en": "however there are only roughly 24 million bikes. Only, there's still quite a lot.",
+      "zh": "然而，自行车的数量大约只有 2400 万辆。只是，数量还不少。"
+    },
+    {
+      "start": 318.96,
+      "end": 323.84,
+      "en": "Right, let's recap the vocabulary we've learned. Starting with deeply ingrained,",
+      "zh": "好了，让我们回顾一下我们学过的词汇。从根深蒂固开始，"
+    },
+    {
+      "start": 323.84,
+      "end": 325.32,
+      "en": "a combination of words",
+      "zh": "单词的组合"
+    },
+    {
+      "start": 325.32,
+      "end": 330.04,
+      "en": "meaning well established and unlikely to change. If something takes off, it suddenly",
+      "zh": "意思是已经确立且不太可能改变。如果有什么东西起飞了，它会突然"
+    },
+    {
+      "start": 330.04,
+      "end": 335.48,
+      "en": "becomes popular or successful. A milestone is an important event in the development",
+      "zh": "变得流行或成功。里程碑是发展过程中的重要事件"
+    },
+    {
+      "start": 335.48,
+      "end": 340.88,
+      "en": "of something or someone. Quality of life describes a person's well-being in terms",
+      "zh": "某事或某人的。生活质量描述了一个人的福祉"
+    },
+    {
+      "start": 340.88,
+      "end": 348.84,
+      "en": "of their level of enjoyment, comfort and health. The now-liverability means the degree to which a place is pleasant to live in.",
+      "zh": "他们的享受、舒适度和健康程度。现在的宜居性意味着一个地方宜居的程度。"
+    },
+    {
+      "start": 348.84,
+      "end": 353.76,
+      "en": "And finally, a copy and paste is an exact copy of something which is then moved and",
+      "zh": "最后，复制和粘贴是某个内容的精确副本，然后进行移动和粘贴"
+    },
+    {
+      "start": 353.76,
+      "end": 355.28,
+      "en": "put somewhere else.",
+      "zh": "放在别的地方。"
+    },
+    {
+      "start": 355.28,
+      "end": 360.44,
+      "en": "Once again, our six minutes are up, but remember you can find a transcript and a worksheet",
+      "zh": "我们的六分钟时间又到了，但请记住，您可以找到一份成绩单和一份工作表"
+    },
+    {
+      "start": 360.44,
+      "end": 364.84,
+      "en": "and a quiz all over on our website at BBCLearningEnglish.com.",
+      "zh": "以及我们网站 BBCLearningEnglish.com 上的测验。"
+    },
+    {
+      "start": 364.84,
+      "end": 367.04,
+      "en": "Bye for now! Bye!",
+      "zh": "暂时再见！再见！"
+    }
+  ]
+}

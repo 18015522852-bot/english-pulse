@@ -1,0 +1,438 @@
+{
+  "sourceId": "voa-video-22",
+  "duration": 300.0250625,
+  "captions": [
+    {
+      "start": 0,
+      "end": 12.22,
+      "en": "Washington DC has four seasons, winter,",
+      "zh": "华盛顿特区有四个季节，冬天、春天、夏天、秋天或秋天。"
+    },
+    {
+      "start": 12.22,
+      "end": 24.44,
+      "en": "spring, summer, and autumn, or fall.",
+      "zh": "续：华盛顿特区有四个季节，冬天、春天、夏天、秋天或秋天。"
+    },
+    {
+      "start": 24.44,
+      "end": 29.44,
+      "en": "My favorite season is summer because of summer vacation.",
+      "zh": "因为暑假，我最喜欢的季节是夏天。"
+    },
+    {
+      "start": 29.44,
+      "end": 37.4,
+      "en": "Hey, that will be a great subject for my new work assignment, the children show.",
+      "zh": "嘿，这将是我新工作任务——儿童节目的一个很好的主题。"
+    },
+    {
+      "start": 37.4,
+      "end": 45.04,
+      "en": "I can teach what families in the US do during summer vacation.",
+      "zh": "我可以教美国家庭在暑假期间做什么。"
+    },
+    {
+      "start": 45.04,
+      "end": 48.4,
+      "en": "Today I am planning the show with Amelia.",
+      "zh": "今天我和阿米莉亚一起计划节目。"
+    },
+    {
+      "start": 48.4,
+      "end": 51.88,
+      "en": "This is the first time we are working together.",
+      "zh": "这是我们第一次合作。"
+    },
+    {
+      "start": 51.88,
+      "end": 54.52,
+      "en": "I hope we can work well together.",
+      "zh": "我希望我们能合作愉快。"
+    },
+    {
+      "start": 54.52,
+      "end": 55.92,
+      "en": "Hi Amelia.",
+      "zh": "嗨阿米莉亚。"
+    },
+    {
+      "start": 55.92,
+      "end": 59.72,
+      "en": "Hi Anna.",
+      "zh": "嗨安娜。"
+    },
+    {
+      "start": 59.72,
+      "end": 63.16,
+      "en": "So what are we going to talk about on the first show?",
+      "zh": "那么我们在第一场节目中要谈论什么？"
+    },
+    {
+      "start": 63.16,
+      "end": 66.4,
+      "en": "I want to talk about summer vacation.",
+      "zh": "我想谈谈暑假。"
+    },
+    {
+      "start": 66.4,
+      "end": 67.8,
+      "en": "That will be fun.",
+      "zh": "那会很有趣。"
+    },
+    {
+      "start": 67.8,
+      "end": 70,
+      "en": "Are you going on vacation this summer?",
+      "zh": "今年夏天你要去度假吗？"
+    },
+    {
+      "start": 70,
+      "end": 73,
+      "en": "No, this summer I am too busy.",
+      "zh": "不，今年夏天我太忙了。"
+    },
+    {
+      "start": 73,
+      "end": 74.44,
+      "en": "That's too bad.",
+      "zh": "太糟糕了。"
+    },
+    {
+      "start": 74.44,
+      "end": 75.36,
+      "en": "It's okay.",
+      "zh": "没关系。"
+    },
+    {
+      "start": 75.36,
+      "end": 77.92,
+      "en": "I can go on vacation next summer.",
+      "zh": "明年夏天我可以去度假。"
+    },
+    {
+      "start": 77.92,
+      "end": 82.24,
+      "en": "This show will be a lot of fun, too.",
+      "zh": "这个节目会很有趣，也是。"
+    },
+    {
+      "start": 82.24,
+      "end": 84.32,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 84.32,
+      "end": 90,
+      "en": "What are we going to talk about on the first show?",
+      "zh": "我们在第一个节目中要谈什么？"
+    },
+    {
+      "start": 90,
+      "end": 94,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 94,
+      "end": 100,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 100,
+      "end": 104,
+      "en": "I want to talk about summer vacation.",
+      "zh": "我想谈谈暑假。"
+    },
+    {
+      "start": 105,
+      "end": 106,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 113,
+      "end": 116,
+      "en": "So Anna, what's the plan for this show?",
+      "zh": "安娜，这个节目有什么计划？"
+    },
+    {
+      "start": 116,
+      "end": 119,
+      "en": "First, we're going to introduce the subject.",
+      "zh": "首先，我们要介绍主题。"
+    },
+    {
+      "start": 119,
+      "end": 123,
+      "en": "Then we can show pictures and video.",
+      "zh": "然后我们可以展示图片和视频。"
+    },
+    {
+      "start": 123,
+      "end": 125.88,
+      "en": "We can show tons of video. Right.",
+      "zh": "我们可以展示大量视频。是的。"
+    },
+    {
+      "start": 125.88,
+      "end": 129.84,
+      "en": "We can interview children and have guests too.",
+      "zh": "我们可以采访孩子们，也可以邀请客人。"
+    },
+    {
+      "start": 129.84,
+      "end": 132.12,
+      "en": "Kids can ask us questions.",
+      "zh": "孩子们可以问我们问题。"
+    },
+    {
+      "start": 132.12,
+      "end": 133.84,
+      "en": "Great idea.",
+      "zh": "好主意。"
+    },
+    {
+      "start": 133.84,
+      "end": 136.72,
+      "en": "Finally, we can read the questions",
+      "zh": "最后，我们可以阅读问题"
+    },
+    {
+      "start": 136.72,
+      "end": 139.12,
+      "en": "and tell them where to learn more.",
+      "zh": "并告诉他们在哪里了解更多信息。"
+    },
+    {
+      "start": 139.12,
+      "end": 140.8,
+      "en": "OK, let's try it.",
+      "zh": "好吧，让我们尝试一下。"
+    },
+    {
+      "start": 140.8,
+      "end": 141.84,
+      "en": "Let's do it.",
+      "zh": "让我们开始吧。"
+    },
+    {
+      "start": 143.88,
+      "end": 145,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 146,
+      "end": 150,
+      "en": "First, we're going to introduce the subject.",
+      "zh": "首先，我们要介绍主题。"
+    },
+    {
+      "start": 153,
+      "end": 154,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 154,
+      "end": 171.84,
+      "en": "Then, we can show pictures and video.",
+      "zh": "然后，我们可以展示图片和视频。"
+    },
+    {
+      "start": 173.56,
+      "end": 174.36,
+      "en": "Speak.",
+      "zh": "请发言。"
+    },
+    {
+      "start": 184.6,
+      "end": 189,
+      "en": "Hi there, and welcome to Amelia.",
+      "zh": "你好，欢迎来到阿米莉亚。"
+    },
+    {
+      "start": 189,
+      "end": 191,
+      "en": "We don't have a name for the show.",
+      "zh": "我们还没有节目的名称。"
+    },
+    {
+      "start": 191,
+      "end": 194,
+      "en": "We'll think of a name later for now.",
+      "zh": "我们稍后再想一个名字。"
+    },
+    {
+      "start": 194,
+      "end": 196,
+      "en": "We'll call it the show.",
+      "zh": "我们将其称为节目。"
+    },
+    {
+      "start": 196,
+      "end": 197,
+      "en": "Great.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 197,
+      "end": 200,
+      "en": "Hi there and welcome to the show.",
+      "zh": "你好，欢迎来到节目。"
+    },
+    {
+      "start": 200,
+      "end": 204,
+      "en": "Today we are going to take you on a summer vacation.",
+      "zh": "今天我们要带你去暑假。"
+    },
+    {
+      "start": 204,
+      "end": 208.3,
+      "en": "you will see popular things to do on vacation.",
+      "zh": "你会看到假期里流行的事情。"
+    },
+    {
+      "start": 208.3,
+      "end": 210.2,
+      "en": "One is camping.",
+      "zh": "一个是露营。"
+    },
+    {
+      "start": 210.2,
+      "end": 215.3,
+      "en": "When you go camping, you cook, sleep, and play outdoors.",
+      "zh": "当你去露营，你做饭，睡觉，在户外玩耍。"
+    },
+    {
+      "start": 215.3,
+      "end": 219.8,
+      "en": "When I go camping, Anna, I like to go hiking and fishing.",
+      "zh": "当我去露营时，安娜，我喜欢去远足和钓鱼。"
+    },
+    {
+      "start": 219.8,
+      "end": 221.5,
+      "en": "Me too.",
+      "zh": "我也是。"
+    },
+    {
+      "start": 221.5,
+      "end": 224.5,
+      "en": "Those are fun things to do when you go camping.",
+      "zh": "当你去露营时，这些都是有趣的事情。"
+    },
+    {
+      "start": 224.5,
+      "end": 226.8,
+      "en": "These people are hiking.",
+      "zh": "这些人在远足。"
+    },
+    {
+      "start": 227.92,
+      "end": 231.44,
+      "en": "Okay, let's talk about the next vacation.",
+      "zh": "好吧，让我们谈谈下一个假期。"
+    },
+    {
+      "start": 231.44,
+      "end": 236.16,
+      "en": "Another popular summer vacation is going to an amusement park.",
+      "zh": "另一个受欢迎的暑假是去游乐园。"
+    },
+    {
+      "start": 236.16,
+      "end": 241.6,
+      "en": "At an amusement park, you go on rides and eat lots of fun food.",
+      "zh": "在游乐园，你可以玩游乐设施，吃很多乐趣食物。"
+    },
+    {
+      "start": 241.6,
+      "end": 246.48,
+      "en": "I love cotton candy and roller coasters! This show is going to be a lot of fun. I love cotton candy and rollercoaster.",
+      "zh": "我喜欢棉花糖和过山车！这个节目将会很有趣。我喜欢棉花糖和过山车。"
+    },
+    {
+      "start": 246.48,
+      "end": 248.96,
+      "en": "This show is going to be a lot of fun.",
+      "zh": "这个节目会很有趣。"
+    },
+    {
+      "start": 248.96,
+      "end": 253.48,
+      "en": "I know this is riding a rollercoaster.",
+      "zh": "我知道这是坐过山车。"
+    },
+    {
+      "start": 253.48,
+      "end": 254.48,
+      "en": "Woo!",
+      "zh": "哇！"
+    },
+    {
+      "start": 257.88,
+      "end": 260.08,
+      "en": "What is the last vacation?",
+      "zh": "最后一个假期是什么？"
+    },
+    {
+      "start": 261.12,
+      "end": 264.52,
+      "en": "One of the most popular summer vacations",
+      "zh": "最受欢迎的暑假之一"
+    },
+    {
+      "start": 264.52,
+      "end": 267,
+      "en": "is going to the beach.",
+      "zh": "就是去海滩。"
+    },
+    {
+      "start": 267,
+      "end": 270,
+      "en": "I love the beach!",
+      "zh": "我喜欢海滩！"
+    },
+    {
+      "start": 270,
+      "end": 281,
+      "en": "When I see that blue ocean, I want to leave Washington, D.C., immediately, and go to the beach.",
+      "zh": "当我看到那片蓝色的海洋时，我想立即离开华盛顿特区，去海滩。"
+    },
+    {
+      "start": 281,
+      "end": 284,
+      "en": "Maybe next summer.",
+      "zh": "也许下一个夏天。"
+    },
+    {
+      "start": 284,
+      "end": 287,
+      "en": "But right now it's time to work. Right. Until next summer. But right now it's time to work.",
+      "zh": "但现在是工作时间。正确的。直到明年夏天。但现在该工作了。"
+    },
+    {
+      "start": 287,
+      "end": 288,
+      "en": "Right.",
+      "zh": "好的。"
+    },
+    {
+      "start": 288,
+      "end": 291,
+      "en": "Until next time.",
+      "zh": "下次见。"
+    },
+    {
+      "start": 291,
+      "end": 293,
+      "en": "Thank you so much.",
+      "zh": "非常感谢您。"
+    }
+  ]
+}

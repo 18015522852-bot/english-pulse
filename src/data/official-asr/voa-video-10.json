@@ -1,0 +1,408 @@
+{
+  "sourceId": "voa-video-10",
+  "duration": 300.1179375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 12.24,
+      "en": "Hi, today my friend",
+      "zh": "嗨，今天我的朋友阿什利要过来。"
+    },
+    {
+      "start": 12.24,
+      "end": 24.48,
+      "en": "Ashley is coming over.",
+      "zh": "续：嗨，今天我的朋友阿什利要过来。"
+    },
+    {
+      "start": 24.48,
+      "end": 26.4,
+      "en": "I am showing her my new apartment",
+      "zh": "我正在向她展示我的新公寓"
+    },
+    {
+      "start": 29.36,
+      "end": 31.36,
+      "en": "Ashley calling",
+      "zh": "阿什利打电话"
+    },
+    {
+      "start": 32,
+      "end": 41.32,
+      "en": "Hi Ashley, hi Anna. I'm coming to your apartment. Where is your apartment? My apartment is near the Columbia Heights metro",
+      "zh": "嗨阿什利，嗨安娜。我要去你的公寓。你的公寓在哪里？我的公寓靠近哥伦比亚高地地铁"
+    },
+    {
+      "start": 44.32,
+      "end": 46.8,
+      "en": "Listen Where is your apartment? Columbia Heights Metro. Listen.",
+      "zh": "听你的公寓在哪里？哥伦比亚高地地铁。听着。"
+    },
+    {
+      "start": 46.8,
+      "end": 51.88,
+      "en": "Where is your apartment?",
+      "zh": "你的公寓在哪里？"
+    },
+    {
+      "start": 51.88,
+      "end": 55.64,
+      "en": "Speak.",
+      "zh": "请说。"
+    },
+    {
+      "start": 55.64,
+      "end": 63.52,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 63.52,
+      "end": 69.38,
+      "en": "My apartment is near the Columbia Heights metro.",
+      "zh": "我的公寓靠近哥伦比亚高地地铁。"
+    },
+    {
+      "start": 69.38,
+      "end": 79.44,
+      "en": "Speak.",
+      "zh": "请说。"
+    },
+    {
+      "start": 79.44,
+      "end": 81.84,
+      "en": "It is near the Columbia Heights metro.",
+      "zh": "它靠近哥伦比亚高地地铁。"
+    },
+    {
+      "start": 81.84,
+      "end": 87,
+      "en": "Yes, exit the metro and turn right. Then at the bus station,",
+      "zh": "是的，退出地铁并右转。然后在公交车站，"
+    },
+    {
+      "start": 87,
+      "end": 92,
+      "en": "turn left, then walk straight ahead.",
+      "zh": "左转，然后一直向前走。"
+    },
+    {
+      "start": 92,
+      "end": 94,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 94,
+      "end": 106.72,
+      "en": "Yes, exit the",
+      "zh": "是的，离开公交车站，左转。"
+    },
+    {
+      "start": 106.72,
+      "end": 119.45,
+      "en": "bus station, turn left.",
+      "zh": "续：是的，离开公交车站，左转。"
+    },
+    {
+      "start": 119.45,
+      "end": 134,
+      "en": "Then, walk straight ahead.",
+      "zh": "然后，一直向前走。"
+    },
+    {
+      "start": 134,
+      "end": 145.6,
+      "en": "Okay, exit metro, turn right, turn turn left then go straight ahead",
+      "zh": "好的，出地铁，右转，左转，然后一直向前"
+    },
+    {
+      "start": 146.68,
+      "end": 151.72,
+      "en": "Yes, my apartment is near a coffee shop. Okay, see you soon",
+      "zh": "是的，我的公寓靠近一家咖啡店。好的，一会儿见"
+    },
+    {
+      "start": 155.52,
+      "end": 157.52,
+      "en": "Hi Ashley",
+      "zh": "嗨阿什利"
+    },
+    {
+      "start": 157.52,
+      "end": 160.82,
+      "en": "Which coffee shop there are three coffee shops",
+      "zh": "哪家咖啡店有三个咖啡店"
+    },
+    {
+      "start": 161.5,
+      "end": 166.48,
+      "en": "Okay, my apartment is across from a big department store.",
+      "zh": "好吧，我的公寓对面是一家大百货公司。"
+    },
+    {
+      "start": 166.48,
+      "end": 168.56,
+      "en": "A big department store?",
+      "zh": "一家大百货公司？"
+    },
+    {
+      "start": 168.56,
+      "end": 170.44,
+      "en": "Ah, I see it.",
+      "zh": "啊，我看到了。"
+    },
+    {
+      "start": 170.44,
+      "end": 173.16,
+      "en": "Ok, bye Ashley, see you soon.",
+      "zh": "好的，再见阿什利，一会儿见。"
+    },
+    {
+      "start": 173.16,
+      "end": 175.68,
+      "en": "Ok, see you soon.",
+      "zh": "好的，一会儿见。"
+    },
+    {
+      "start": 175.68,
+      "end": 178.64,
+      "en": "Ashley!",
+      "zh": "阿什利！"
+    },
+    {
+      "start": 178.64,
+      "end": 181.64,
+      "en": "Ashley!",
+      "zh": "阿什利！"
+    },
+    {
+      "start": 181.64,
+      "end": 182.64,
+      "en": "Ashley!",
+      "zh": "阿什利！"
+    },
+    {
+      "start": 182.64,
+      "end": 183.64,
+      "en": "Over here!",
+      "zh": "结束在这里！"
+    },
+    {
+      "start": 183.64,
+      "end": 184.64,
+      "en": "Santa!",
+      "zh": "圣诞老人！"
+    },
+    {
+      "start": 184.64,
+      "end": 186,
+      "en": "Santa! Sada! Over here!",
+      "zh": "圣诞老人！萨达！在这里！"
+    },
+    {
+      "start": 186,
+      "end": 188,
+      "en": "Donna! Donna!",
+      "zh": "唐娜！唐娜！"
+    },
+    {
+      "start": 188,
+      "end": 196,
+      "en": "I love having my friends over.",
+      "zh": "我喜欢邀请我的朋友过来。"
+    },
+    {
+      "start": 196,
+      "end": 198,
+      "en": "Hi!",
+      "zh": "嗨！"
+    },
+    {
+      "start": 198,
+      "end": 211.4,
+      "en": "Hi, today my friend Ashley is coming over.",
+      "zh": "嗨，今天我的朋友阿什利要过来。"
+    },
+    {
+      "start": 211.4,
+      "end": 214.08,
+      "en": "I am showing her my new apartment.",
+      "zh": "我正在带她看我的新公寓。"
+    },
+    {
+      "start": 214.08,
+      "end": 218.64,
+      "en": "Oh, that's Ashley calling.",
+      "zh": "哦，这是阿什利打来的电话。"
+    },
+    {
+      "start": 218.64,
+      "end": 220.12,
+      "en": "Hi Ashley.",
+      "zh": "嗨阿什利。"
+    },
+    {
+      "start": 220.12,
+      "end": 221.12,
+      "en": "Hi Anna.",
+      "zh": "嗨安娜。"
+    },
+    {
+      "start": 221.12,
+      "end": 223.4,
+      "en": "I'm coming to your apartment.",
+      "zh": "我要去你的公寓。"
+    },
+    {
+      "start": 223.4,
+      "end": 224.84,
+      "en": "Where is your apartment?",
+      "zh": "你的公寓在哪里？"
+    },
+    {
+      "start": 224.84,
+      "end": 229,
+      "en": "My apartment is near the Columbia Heights metro.",
+      "zh": "我的公寓靠近哥伦比亚高地地铁。"
+    },
+    {
+      "start": 229,
+      "end": 231.48,
+      "en": "It is near the Columbia Heights metro?",
+      "zh": "靠近哥伦比亚高地地铁？"
+    },
+    {
+      "start": 231.48,
+      "end": 234.6,
+      "en": "Yes, exit the metro and turn right.",
+      "zh": "是的，出地铁右转。"
+    },
+    {
+      "start": 234.6,
+      "end": 237.56,
+      "en": "Then, at the bus station, turn left.",
+      "zh": "然后在公交车站左转。"
+    },
+    {
+      "start": 237.56,
+      "end": 239.6,
+      "en": "Then walk straight ahead.",
+      "zh": "然后一直向前走。"
+    },
+    {
+      "start": 239.6,
+      "end": 243.92,
+      "en": "Okay, exit metro, turn right, turn left,",
+      "zh": "好的，出地铁，右转，左转，"
+    },
+    {
+      "start": 243.92,
+      "end": 245,
+      "en": "then go straight ahead.",
+      "zh": "然后一直向前走。"
+    },
+    {
+      "start": 246,
+      "end": 249,
+      "en": "Yes, my apartment is near a coffee shop.",
+      "zh": "是的，我的公寓在一家咖啡店附近。"
+    },
+    {
+      "start": 249,
+      "end": 251,
+      "en": "Okay, see you soon.",
+      "zh": "好的，很快见。"
+    },
+    {
+      "start": 254,
+      "end": 255,
+      "en": "Hi, Ashley.",
+      "zh": "嗨，阿什利。"
+    },
+    {
+      "start": 255,
+      "end": 256,
+      "en": "Hello, Anna.",
+      "zh": "你好，安娜。"
+    },
+    {
+      "start": 256,
+      "end": 257,
+      "en": "Which coffee shop?",
+      "zh": "哪家咖啡店？"
+    },
+    {
+      "start": 257,
+      "end": 260,
+      "en": "There are three coffee shops.",
+      "zh": "有三个咖啡店。"
+    },
+    {
+      "start": 260,
+      "end": 265,
+      "en": "Okay, my apartment is across from a big department store.",
+      "zh": "好的，我的公寓在一家大百货商店对面。"
+    },
+    {
+      "start": 265,
+      "end": 267,
+      "en": "A big department store?",
+      "zh": "一家大百货商店？"
+    },
+    {
+      "start": 267,
+      "end": 269,
+      "en": "Ah, I see it.",
+      "zh": "啊，我看到了。"
+    },
+    {
+      "start": 269,
+      "end": 271,
+      "en": "Okay, bye Ashley, see you soon.",
+      "zh": "好吧，再见阿什利，很快见。"
+    },
+    {
+      "start": 271,
+      "end": 273,
+      "en": "Okay, see you soon.",
+      "zh": "好吧，很快见。"
+    },
+    {
+      "start": 273,
+      "end": 274,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 279,
+      "end": 283,
+      "en": "Ashley! Ashley! Ashley!",
+      "zh": "阿什利！阿什利！阿什利！"
+    },
+    {
+      "start": 283,
+      "end": 284,
+      "en": "Over here!",
+      "zh": "在这里！"
+    },
+    {
+      "start": 284,
+      "end": 287.22,
+      "en": "Santa! Santa! Ashley! Over here! Donna! Donna!",
+      "zh": "圣诞老人！圣诞老人！阿什利！在这里！唐娜！唐娜！"
+    },
+    {
+      "start": 287.22,
+      "end": 293.86,
+      "en": "I love having my friends over.",
+      "zh": "我喜欢邀请我的朋友过来。"
+    },
+    {
+      "start": 293.86,
+      "end": 295.86,
+      "en": "Hi!",
+      "zh": "嗨！"
+    }
+  ]
+}

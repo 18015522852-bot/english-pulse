@@ -1,0 +1,462 @@
+{
+  "sourceId": "voa-video-42",
+  "duration": 300.0715,
+  "captions": [
+    {
+      "start": 0,
+      "end": 13.4,
+      "en": "Hello, I'm Guy Newzmann",
+      "zh": "您好，我是新频道 XYZ 的盖伊·纽兹曼。"
+    },
+    {
+      "start": 13.4,
+      "end": 26.8,
+      "en": "with new channel XYZ.",
+      "zh": "续：您好，我是新频道 XYZ 的盖伊·纽兹曼。"
+    },
+    {
+      "start": 26.8,
+      "end": 31.4,
+      "en": "I'm here in Washington, D.C. at the scene of A crime.",
+      "zh": "我在华盛顿特区的犯罪现场。"
+    },
+    {
+      "start": 31.4,
+      "end": 35.76,
+      "en": "We are talking with this woman, please.",
+      "zh": "我们正在与这位女士交谈。"
+    },
+    {
+      "start": 35.76,
+      "end": 38.16,
+      "en": "She saw the crime during her lunch break.",
+      "zh": "她在午休期间看到了犯罪行为。"
+    },
+    {
+      "start": 38.16,
+      "end": 43.16,
+      "en": "It looks like she hurt herself while she was trying to stop the crime.",
+      "zh": "看起来她在试图阻止犯罪时受伤了。"
+    },
+    {
+      "start": 43.16,
+      "end": 45.36,
+      "en": "Tell us you need. Hi Guy. I'm Anna. on. while she was trying to stop the crime. Phyllis, you mean?",
+      "zh": "请告诉我们您的需要。嗨盖伊。我是安娜。在。当她试图阻止犯罪行为时。菲利斯，你是说吗？"
+    },
+    {
+      "start": 45.36,
+      "end": 46.68,
+      "en": "Hi, Guy.",
+      "zh": "嗨，盖伊。"
+    },
+    {
+      "start": 46.68,
+      "end": 47.92,
+      "en": "I'm Anna.",
+      "zh": "我是安娜。"
+    },
+    {
+      "start": 49.84,
+      "end": 51.76,
+      "en": "Anna, what did you see?",
+      "zh": "安娜，你看到了什么？"
+    },
+    {
+      "start": 51.76,
+      "end": 53.28,
+      "en": "And what happened to your arm?",
+      "zh": "你的手臂怎么了？"
+    },
+    {
+      "start": 54.28,
+      "end": 57.92,
+      "en": "Guy, I was minding my own business.",
+      "zh": "盖伊，我在管自己的事。"
+    },
+    {
+      "start": 57.92,
+      "end": 59.68,
+      "en": "See, I work over there.",
+      "zh": "看，我在那边工作。"
+    },
+    {
+      "start": 60.64,
+      "end": 63.4,
+      "en": "I left work to get some lunch.",
+      "zh": "我下班去吃午饭。"
+    },
+    {
+      "start": 63.4,
+      "end": 66,
+      "en": "Then suddenly, I heard a woman yelling.",
+      "zh": "突然，我听到一个女人在喊。"
+    },
+    {
+      "start": 66,
+      "end": 68,
+      "en": "She was yelling like this.",
+      "zh": "她是这样喊的。"
+    },
+    {
+      "start": 68,
+      "end": 70,
+      "en": "Help! Help!",
+      "zh": "救命！救命！"
+    },
+    {
+      "start": 70,
+      "end": 73,
+      "en": "Two robbers were grabbing her bag.",
+      "zh": "两个强盗抢走了她的包。"
+    },
+    {
+      "start": 73,
+      "end": 75,
+      "en": "She was hitting them with her umbrella.",
+      "zh": "她用雨伞打他们。"
+    },
+    {
+      "start": 75,
+      "end": 77,
+      "en": "Is that when you hurt your arm?",
+      "zh": "那是你伤到手臂的时候吗？"
+    },
+    {
+      "start": 77,
+      "end": 82,
+      "en": "No. At that time, I was not fighting the robbers.",
+      "zh": "没有。那时，我没有和强盗战斗。"
+    },
+    {
+      "start": 82,
+      "end": 88,
+      "en": "See, I was too far away, and I didn't have my own umbrella.",
+      "zh": "看，我太远了，而且我没有自己的雨伞。"
+    },
+    {
+      "start": 89,
+      "end": 91,
+      "en": "Now it's your turn.",
+      "zh": "现在轮到你了。"
+    },
+    {
+      "start": 91,
+      "end": 92,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 92,
+      "end": 95,
+      "en": "Is that when you hurt your arm?",
+      "zh": "那是你手臂受伤的时候吗？"
+    },
+    {
+      "start": 97,
+      "end": 98,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 98,
+      "end": 107,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 107,
+      "end": 116,
+      "en": "No. At that time, I was not fighting the robbers.",
+      "zh": "没有。当时我并没有和强盗战斗。"
+    },
+    {
+      "start": 116,
+      "end": 119,
+      "en": "Speak.",
+      "zh": "说吧。"
+    },
+    {
+      "start": 119,
+      "end": 127,
+      "en": "So what happened next? Fig grabbed her bag and ran away.",
+      "zh": "那么接下来发生了什么？ Fig抓起她的包就跑了。"
+    },
+    {
+      "start": 127,
+      "end": 136,
+      "en": "So I grabbed her umbrella and ran after the robbers.",
+      "zh": "于是我抓起她的雨伞追赶强盗。"
+    },
+    {
+      "start": 136,
+      "end": 139,
+      "en": "Damn, that's the time that you heard your arm?",
+      "zh": "该死，那是你听到手臂声音的时候？"
+    },
+    {
+      "start": 139,
+      "end": 140,
+      "en": "No.",
+      "zh": "不。"
+    },
+    {
+      "start": 140,
+      "end": 141,
+      "en": "I was yelling.",
+      "zh": "我在喊叫。"
+    },
+    {
+      "start": 141,
+      "end": 142,
+      "en": "Stop!",
+      "zh": "住手！"
+    },
+    {
+      "start": 142,
+      "end": 143,
+      "en": "Robbers, stop!",
+      "zh": "强盗，住手！"
+    },
+    {
+      "start": 143,
+      "end": 144,
+      "en": "She was yelling.",
+      "zh": "她在喊叫。"
+    },
+    {
+      "start": 144,
+      "end": 147,
+      "en": "Hey, come back with my umbrella!",
+      "zh": "嘿，带着我的雨伞回来！"
+    },
+    {
+      "start": 147,
+      "end": 148.6,
+      "en": "What are you afraid?",
+      "zh": "你害怕什么？"
+    },
+    {
+      "start": 148.6,
+      "end": 151.4,
+      "en": "I had no time to be afraid, Guy.",
+      "zh": "我没有时间害怕，盖伊。"
+    },
+    {
+      "start": 151.8,
+      "end": 156,
+      "en": "Well, I had time while I was resting on a bench.",
+      "zh": "好吧，我在长凳上休息的时候有时间。"
+    },
+    {
+      "start": 156,
+      "end": 157.8,
+      "en": "I had a lot of time.",
+      "zh": "我有很多时间。"
+    },
+    {
+      "start": 158,
+      "end": 159.4,
+      "en": "Then what happened?",
+      "zh": "然后发生了什么？"
+    },
+    {
+      "start": 159.4,
+      "end": 162.2,
+      "en": "The Robbers got on a bus.",
+      "zh": "强盗上了一辆公共汽车。"
+    },
+    {
+      "start": 162.2,
+      "end": 164.4,
+      "en": "So I ran after the bus.",
+      "zh": "所以我追着公共汽车。"
+    },
+    {
+      "start": 164.4,
+      "end": 168.04,
+      "en": "While I was running, I tripped and fell.",
+      "zh": "当我跑的时候，我绊倒了。"
+    },
+    {
+      "start": 168.04,
+      "end": 172.54,
+      "en": "And that is the time that you heard your arm?",
+      "zh": "那就是你听到你的手臂的时间？"
+    },
+    {
+      "start": 172.54,
+      "end": 174.04,
+      "en": "No.",
+      "zh": "不。"
+    },
+    {
+      "start": 174.04,
+      "end": 179.48,
+      "en": "Well, I was lying on the ground someone's step on my arm.",
+      "zh": "好吧，我躺在地上，有人踩在我的手臂上。"
+    },
+    {
+      "start": 179.48,
+      "end": 181.76,
+      "en": "Oh, that's too bad.",
+      "zh": "哦，太糟糕了。"
+    },
+    {
+      "start": 181.76,
+      "end": 182.76,
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "start": 182.76,
+      "end": 186,
+      "en": "And they didn't apologize.",
+      "zh": "而且他们没有道歉。"
+    },
+    {
+      "start": 186,
+      "end": 191,
+      "en": "Well, then the robbers got themselves kicked off the bus.",
+      "zh": "好吧，然后劫匪被赶下车了。"
+    },
+    {
+      "start": 191,
+      "end": 192,
+      "en": "Why?",
+      "zh": "为什么？"
+    },
+    {
+      "start": 192,
+      "end": 194,
+      "en": "They didn't pay.",
+      "zh": "他们没有付钱。"
+    },
+    {
+      "start": 194,
+      "end": 197,
+      "en": "You've got to pay when you get on a bus.",
+      "zh": "上车时你必须付钱。"
+    },
+    {
+      "start": 197,
+      "end": 201,
+      "en": "The police came and took them away.",
+      "zh": "警察来了，把他们带走了。"
+    },
+    {
+      "start": 201,
+      "end": 204,
+      "en": "Now, it's your turn.",
+      "zh": "现在，轮到你了。"
+    },
+    {
+      "start": 204,
+      "end": 205,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 205,
+      "end": 211,
+      "en": "While I was running, I tripped and fell.",
+      "zh": "当我跑步时，我绊倒了，摔倒了。"
+    },
+    {
+      "start": 211,
+      "end": 226.28,
+      "en": "Speak. And that's when you hurt your arm. Listen.",
+      "zh": "说话。就在那时，你的手臂受伤了。听着。"
+    },
+    {
+      "start": 226.28,
+      "end": 231.88,
+      "en": "And that's when you hurt your arm.",
+      "zh": "那就是你手臂受伤的时候。"
+    },
+    {
+      "start": 231.88,
+      "end": 241.56,
+      "en": "Speak.",
+      "zh": "说吧。"
+    },
+    {
+      "start": 241.56,
+      "end": 243.2,
+      "en": "And that's when you hurt your arm?",
+      "zh": "那就是你手臂受伤的时候？"
+    },
+    {
+      "start": 243.2,
+      "end": 244.2,
+      "en": "No.",
+      "zh": "没有。"
+    },
+    {
+      "start": 244.2,
+      "end": 246,
+      "en": "Then when did you heard yourself?",
+      "zh": "那你什么时候听到自己的声音？"
+    },
+    {
+      "start": 246,
+      "end": 251,
+      "en": "Well, Guy, by this time, I was feeling very hungry.",
+      "zh": "好吧，盖伊，这个时候，我感觉很饿。"
+    },
+    {
+      "start": 251,
+      "end": 255,
+      "en": "So, I went to my office to get a snack.",
+      "zh": "所以，我去办公室买点零食。"
+    },
+    {
+      "start": 256,
+      "end": 261,
+      "en": "Anna, I'm calling for help right now.",
+      "zh": "安娜，我现在正在寻求帮助。"
+    },
+    {
+      "start": 262,
+      "end": 267.74,
+      "en": "Hello, yes, please come right away.",
+      "zh": "你好，是的，请马上来。"
+    },
+    {
+      "start": 267.74,
+      "end": 273.68,
+      "en": "My coworker is stuck in a vending machine.",
+      "zh": "我的同事是卡在自动售货机里。"
+    },
+    {
+      "start": 273.68,
+      "end": 279.2,
+      "en": "You heard you are in a vending machine buying a bag of chips.",
+      "zh": "你听说你在自动售货机里买了一袋薯片。"
+    },
+    {
+      "start": 279.2,
+      "end": 288.84,
+      "en": "I was really hungry, and the bag was stuck. That's all from news channel X, Y, Z.",
+      "zh": "我真的很饿，袋子被卡住了。这些都是来自新闻频道 X、Y、Z 的内容。"
+    },
+    {
+      "start": 288.84,
+      "end": 292.08,
+      "en": "This is Guy Newsman saying goodbye.",
+      "zh": "这是盖伊新闻人在说再见。"
+    },
+    {
+      "start": 292.08,
+      "end": 295.92,
+      "en": "Okay, have we have to find ourselves another story, guys?",
+      "zh": "好吧，我们必须找到另一个故事吗，伙计们？"
+    },
+    {
+      "start": 295.92,
+      "end": 297.72,
+      "en": "Until next time, I'm on.",
+      "zh": "下次见，我继续。"
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "sourceId": "bbc-podcast-16",
+  "duration": 375.90475,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7.84,
+      "end": 11.96,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔"
+    },
+    {
+      "start": 11.96,
+      "end": 16.16,
+      "en": "And I'm Georgie. Neil, I saw you eating a healthy looking salad earlier.",
+      "zh": "我是乔吉。尼尔，我之前看到你吃看起来很健康的沙拉。"
+    },
+    {
+      "start": 16.16,
+      "end": 18.28,
+      "en": "Is there anything else you do to stay healthy?",
+      "zh": "您还做其他事情来保持健康吗？"
+    },
+    {
+      "start": 18.28,
+      "end": 24.64,
+      "en": "At the moment, I am following an exercise routine and I'm eating healthily.",
+      "zh": "目前，我正在坚持锻炼，并且饮食健康。"
+    },
+    {
+      "start": 24.64,
+      "end": 27.58,
+      "en": "But I'm not sure if it's having much effect.",
+      "zh": "但我不确定它是否有很大影响。"
+    },
+    {
+      "start": 27.58,
+      "end": 29.04,
+      "en": "How about you?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 29.04,
+      "end": 31.68,
+      "en": "Well, I'm training for a half marathon at the moment,",
+      "zh": "嗯，我现在正在训练半程马拉松，"
+    },
+    {
+      "start": 31.68,
+      "end": 33.16,
+      "en": "so I'm doing a lot of running,",
+      "zh": "所以我经常跑步"
+    },
+    {
+      "start": 33.16,
+      "end": 35.76,
+      "en": "but I still eat a lot of sugar.",
+      "zh": "但我还是吃了很多糖。"
+    },
+    {
+      "start": 35.76,
+      "end": 37.08,
+      "en": "A sweet treat.",
+      "zh": "一份甜蜜的款待。"
+    },
+    {
+      "start": 37.08,
+      "end": 40.08,
+      "en": "Diet, exercise, and eating in moderation",
+      "zh": "饮食、运动和饮食要适量"
+    },
+    {
+      "start": 40.08,
+      "end": 42.96,
+      "en": "help some people stay at a healthy weight.",
+      "zh": "帮助一些人保持健康的体重。"
+    },
+    {
+      "start": 42.96,
+      "end": 48.04,
+      "en": "But with around 65% of British adults estimated to be overweight,",
+      "zh": "但据估计，大约 65% 的英国成年人体重超标，"
+    },
+    {
+      "start": 48.04,
+      "end": 50.34,
+      "en": "that doesn't help everyone.",
+      "zh": "这并不能帮助所有人。"
+    },
+    {
+      "start": 50.34,
+      "end": 54.24,
+      "en": "But this has changed with the recent invention of weight loss drugs.",
+      "zh": "但随着最近减肥药的发明，这种情况发生了变化。"
+    },
+    {
+      "start": 54.24,
+      "end": 57.92,
+      "en": "Yes, weight loss drugs like a Zempic and Manjaro",
+      "zh": "是的，Zempic 和 Manjaro 等减肥药"
+    },
+    {
+      "start": 57.92,
+      "end": 59.78,
+      "en": "have been a hot topic this year.",
+      "zh": "一直是今年的热门话题。"
+    },
+    {
+      "start": 59.78,
+      "end": 62.8,
+      "en": "The drugs are modified versions of natural hormones",
+      "zh": "这些药物是天然激素的改良版本"
+    },
+    {
+      "start": 62.8,
+      "end": 66.04,
+      "en": "which make us feel full when released into the body.",
+      "zh": "当释放到体内时，使我们感到饱足。"
+    },
+    {
+      "start": 66.04,
+      "end": 70.64,
+      "en": "Weight loss drugs are injected into the tummy and replicate this effect, but last much",
+      "zh": "减肥药物被注射到肚子里并复制这种效果，但持续时间很长"
+    },
+    {
+      "start": 70.64,
+      "end": 71.8,
+      "en": "longer.",
+      "zh": "更长。"
+    },
+    {
+      "start": 71.8,
+      "end": 74.24,
+      "en": "The idea is that you feel full for longer.",
+      "zh": "这个想法是让你感觉饱的时间更长。"
+    },
+    {
+      "start": 74.24,
+      "end": 76.16,
+      "en": "Eat less and lose weight.",
+      "zh": "少吃并减肥。"
+    },
+    {
+      "start": 76.16,
+      "end": 80.92,
+      "en": "In this episode, we'll be hearing more about these drugs helping people lose weight, and",
+      "zh": "在这一集中，我们将听到更多有关这些药物帮助人们减肥的信息，以及"
+    },
+    {
+      "start": 80.92,
+      "end": 84.4,
+      "en": "as usual, we'll be learning some useful new words and phrases.",
+      "zh": "像往常一样，我们将学习一些有用的新单词和短语。"
+    },
+    {
+      "start": 84.4,
+      "end": 89.68,
+      "en": "Plus, there's a worksheet and quiz to practice all the vocabulary we'll learn on our website.",
+      "zh": "另外，还有一个工作表和测验来练习我们将在网站上学到的所有词汇。"
+    },
+    {
+      "start": 89.68,
+      "end": 94.6,
+      "en": "But first I have a question for you Neil. The measurement used by doctors to",
+      "zh": "但首先我有一个问题要问你，尼尔。医生使用的测量方法"
+    },
+    {
+      "start": 94.6,
+      "end": 101.12,
+      "en": "estimate if someone is at a healthy weight is called BMI but what does BMI stand for?",
+      "zh": "估计一个人是否处于健康体重称为BMI，但BMI代表什么？"
+    },
+    {
+      "start": 101.12,
+      "end": 108.32,
+      "en": "Is it A, British medical index? B, Body Mass Index, or C, Body Muscle Index?",
+      "zh": "是英国医学指数A吗？ B，身体质量指数，还是 C，身体肌肉指数？"
+    },
+    {
+      "start": 108.32,
+      "end": 114.6,
+      "en": "Well, I am 99.9% certain that I know the answer, Georgie, so I don't want to spoil it",
+      "zh": "好吧，我 99.9% 确定我知道答案，Georgie，所以我不想剧透"
+    },
+    {
+      "start": 114.6,
+      "end": 118,
+      "en": "for our listeners, so we'll just find out at the end.",
+      "zh": "对于我们的听众来说，所以我们会在最后找到答案。"
+    },
+    {
+      "start": 118,
+      "end": 119,
+      "en": "Okay, then.",
+      "zh": "好吧，那么。"
+    },
+    {
+      "start": 119,
+      "end": 123.84,
+      "en": "For Radio listener, Lynn Massey Davis, weight loss drugs have been life changing.",
+      "zh": "对于广播听众 Lynn Massey Davis 来说，减肥药物改变了生活。"
+    },
+    {
+      "start": 123.84,
+      "end": 125.36,
+      "en": "Using the drug, Man'am Jaro,",
+      "zh": "使用这种药物，Man'am Jaro，"
+    },
+    {
+      "start": 125.36,
+      "end": 128.64,
+      "en": "Lynn lost 20 kilograms in six months,",
+      "zh": "林恩六个月减掉了20公斤，"
+    },
+    {
+      "start": 128.64,
+      "end": 131.2,
+      "en": "and now feels happier than ever about her weight.",
+      "zh": "现在她对自己的体重感到比以往任何时候都高兴。"
+    },
+    {
+      "start": 131.2,
+      "end": 133.12,
+      "en": "Something she discussed with Greg Foot,",
+      "zh": "她与格雷格·福特讨论过的事情，"
+    },
+    {
+      "start": 133.12,
+      "end": 136.6,
+      "en": "presenter of BBC Radio 4 program sliced bread.",
+      "zh": "BBC 广播 4 台切片面包节目主持人。"
+    },
+    {
+      "start": 136.6,
+      "end": 138.32,
+      "en": "What's it like to be on it?",
+      "zh": "身处其中感觉如何？"
+    },
+    {
+      "start": 138.32,
+      "end": 141.6,
+      "en": "Well, I don't get hungry, so food noise stops.",
+      "zh": "好吧，我不饿，所以食物的噪音就停止了。"
+    },
+    {
+      "start": 141.6,
+      "end": 143.8,
+      "en": "In other scripts about yourself",
+      "zh": "在其他关于你自己的脚本中"
+    },
+    {
+      "start": 143.8,
+      "end": 146.04,
+      "en": "that you're a bad person for eating,",
+      "zh": "说你是个不爱吃饭的人"
+    },
+    {
+      "start": 146.04,
+      "end": 149,
+      "en": "I feel like that judgment is drifted into the ether.",
+      "zh": "我觉得这种判断已经飘到空中了。"
+    },
+    {
+      "start": 149,
+      "end": 151.28,
+      "en": "And when you say food noise, what do you mean by that?",
+      "zh": "当你说食物噪音时，你是什么意思？"
+    },
+    {
+      "start": 151.28,
+      "end": 153.72,
+      "en": "For me, it was a conflict.",
+      "zh": "对我来说，这是一场冲突。"
+    },
+    {
+      "start": 153.72,
+      "end": 156.24,
+      "en": "Like I got a devil in an angel on my shoulders.",
+      "zh": "就像我的肩膀上有一个天使中的魔鬼。"
+    },
+    {
+      "start": 156.24,
+      "end": 159.92,
+      "en": "The angel said, don't eat that because you shouldn't eat food.",
+      "zh": "天使说，不要吃那个，因为你不应该吃食物。"
+    },
+    {
+      "start": 159.92,
+      "end": 161.16,
+      "en": "The devil inside me said,",
+      "zh": "我内心的恶魔说："
+    },
+    {
+      "start": 161.16,
+      "end": 163.2,
+      "en": "oh, but you just want to taste.",
+      "zh": "哦，但你只是想尝尝。"
+    },
+    {
+      "start": 163.2,
+      "end": 169.12,
+      "en": "It damaged my self-esteem for a very, very long time, probably for the best part of maybe",
+      "zh": "它在很长一段时间内损害了我的自尊，也许是最好的部分"
+    },
+    {
+      "start": 169.12,
+      "end": 170.52,
+      "en": "50 years.",
+      "zh": "50 年。"
+    },
+    {
+      "start": 170.52,
+      "end": 176.36,
+      "en": "Weight loss drugs help Lynn reduce food noise, a term for intrusive and unwanted thoughts",
+      "zh": "减肥药帮助林恩减少食物噪音，这是侵入性和不需要的想法的术语"
+    },
+    {
+      "start": 176.36,
+      "end": 177.36,
+      "en": "about food.",
+      "zh": "关于食物。"
+    },
+    {
+      "start": 177.36,
+      "end": 183.48,
+      "en": "In fact, Lynn says her unwanted food noise has gone into the ether, meaning it has completely",
+      "zh": "事实上，林恩说她不喜欢的食物噪音已经消失了，这意味着它已经完全消失了。"
+    },
+    {
+      "start": 183.48,
+      "end": 185.04,
+      "en": "disappeared. Before using one jar, meaning it has completely disappeared.",
+      "zh": "消失了。在使用一罐之前，意味着它已经完全消失了。"
+    },
+    {
+      "start": 185.04,
+      "end": 190.64,
+      "en": "Before using one jaro, Lynn felt conflicted about food. She says there was an angel on one",
+      "zh": "在使用一种 jaro 之前，Lynn 对食物感到矛盾。她说有一个天使在其中"
+    },
+    {
+      "start": 190.64,
+      "end": 196.68,
+      "en": "shoulder and a devil on the other, an old idiom which describes having a personal dilemma.",
+      "zh": "肩上有魔鬼，肩上有魔鬼，这是一个古老的成语，形容个人陷入困境。"
+    },
+    {
+      "start": 196.68,
+      "end": 201.64,
+      "en": "An imaginary angel representing Lynn's conscience told her what she should do, while",
+      "zh": "一个代表林恩良心的想象中的天使告诉她应该做什么，而"
+    },
+    {
+      "start": 201.64,
+      "end": 205.36,
+      "en": "a devil sat on the other shoulder whispering temptations in her",
+      "zh": "恶魔坐在另一边的肩膀上低声诱惑她"
+    },
+    {
+      "start": 205.36,
+      "end": 206.36,
+      "en": "ear.",
+      "zh": "耳朵。"
+    },
+    {
+      "start": 206.36,
+      "end": 211,
+      "en": "Over many years, this inner conflict damaged Lin's self-esteem, her belief and confidence",
+      "zh": "多年来，这种内心的冲突损害了林的自尊、信念和信心。"
+    },
+    {
+      "start": 211,
+      "end": 212.92,
+      "en": "in her own abilities.",
+      "zh": "以她自己的能力。"
+    },
+    {
+      "start": 212.92,
+      "end": 217.44,
+      "en": "Interestingly, weight loss drugs weren't invented to lose weight at all. They were",
+      "zh": "有趣的是，减肥药根本不是为了减肥而发明的。他们是"
+    },
+    {
+      "start": 217.44,
+      "end": 222.32,
+      "en": "originally designed for diabetes, a disease caused when somebody's blood sugar levels",
+      "zh": "最初设计用于糖尿病，一种因血糖水平升高而引起的疾病"
+    },
+    {
+      "start": 222.32,
+      "end": 227.96,
+      "en": "get too high. It was only later that doctors noticed the drugs effect on weight.",
+      "zh": "太高了。直到后来医生才注意到药物对体重的影响。"
+    },
+    {
+      "start": 227.96,
+      "end": 232.82,
+      "en": "Professor Giles' Yo research his obesity and is also a consultant for companies developing",
+      "zh": "贾尔斯·尤教授研究他的肥胖症，同时也是开发公司的顾问"
+    },
+    {
+      "start": 232.82,
+      "end": 234.4,
+      "en": "weight loss drugs.",
+      "zh": "减肥药。"
+    },
+    {
+      "start": 234.4,
+      "end": 237.84,
+      "en": "Here he is talking to BBC Radio 4's sliced bread.",
+      "zh": "在这里，他正在对着 BBC 广播四台的切片面包说话。"
+    },
+    {
+      "start": 237.84,
+      "end": 243.56,
+      "en": "We talked about ozempic first because that was the first on the market for diabetes",
+      "zh": "我们首先讨论了ozempic，因为这是市场上第一个治疗糖尿病的药物"
+    },
+    {
+      "start": 243.56,
+      "end": 247.48,
+      "en": "and then people begin to notice as a side effect",
+      "zh": "然后人们开始注意到它的副作用"
+    },
+    {
+      "start": 247.48,
+      "end": 248.8,
+      "en": "that people were losing weight.",
+      "zh": "人们正在减肥。"
+    },
+    {
+      "start": 248.8,
+      "end": 251.72,
+      "en": "A lot of people with diabetes also have obesity",
+      "zh": "许多糖尿病患者也患有肥胖症"
+    },
+    {
+      "start": 251.72,
+      "end": 255.12,
+      "en": "and part of the effects of actually reversing the diabetes",
+      "zh": "以及实际逆转糖尿病的部分效果"
+    },
+    {
+      "start": 255.12,
+      "end": 256.28,
+      "en": "is the fact that they lose weight.",
+      "zh": "是他们减肥的事实。"
+    },
+    {
+      "start": 256.28,
+      "end": 260.44,
+      "en": "And so doctors began to sort of prescribe them off label.",
+      "zh": "因此医生开始在标签外开药。"
+    },
+    {
+      "start": 260.44,
+      "end": 262.88,
+      "en": "A Zempic was the first drug on the market.",
+      "zh": "Zempic 是市场上第一种药物。"
+    },
+    {
+      "start": 262.88,
+      "end": 266.2,
+      "en": "When something is on the market, it's available for sale. A Zempic was designed for drug on the market. When something is on the market, it's available for sale.",
+      "zh": "当某种东西出现在市场上时，它就可以出售。 Zempic 专为市场上的药物而设计。当某种东西出现在市场上时，它就可以出售。"
+    },
+    {
+      "start": 266.2,
+      "end": 271.68,
+      "en": "A Zempic was designed for diabetes, but doctors noticed that patients lost weight as a side",
+      "zh": "Zempic 是为糖尿病而设计的，但医生注意到患者减肥的一个副作用"
+    },
+    {
+      "start": 271.68,
+      "end": 272.68,
+      "en": "effect.",
+      "zh": "影响。"
+    },
+    {
+      "start": 272.68,
+      "end": 276.6,
+      "en": "A side effect is an unexpected secondary effect of a drug or medicine.",
+      "zh": "副作用是药物或药物产生的意想不到的副作用。"
+    },
+    {
+      "start": 276.6,
+      "end": 281.68,
+      "en": "It's usually an undesirable effect, although not in this case as it helped people lose",
+      "zh": "这通常是一种不良影响，但在这种情况下并非如此，因为它帮助人们失去了"
+    },
+    {
+      "start": 281.68,
+      "end": 282.68,
+      "en": "weight.",
+      "zh": "重量。"
+    },
+    {
+      "start": 282.68,
+      "end": 286.32,
+      "en": "But could weight loss drugs be too good to be true?",
+      "zh": "但减肥药会不会好得令人难以置信？"
+    },
+    {
+      "start": 286.32,
+      "end": 291.2,
+      "en": "A public health official in the UK warns that the drugs alone are not the solution, and",
+      "zh": "英国一位公共卫生官员警告称，仅靠药物并不能解决问题"
+    },
+    {
+      "start": 291.2,
+      "end": 294.96,
+      "en": "that people should be encouraged to have a healthier lifestyle.",
+      "zh": "应该鼓励人们拥有更健康的生活方式。"
+    },
+    {
+      "start": 294.96,
+      "end": 298.28,
+      "en": "Right Georgie, isn't it time you revealed the answer to your question?",
+      "zh": "对了，乔吉，你现在不该揭晓你的问题的答案了吗？"
+    },
+    {
+      "start": 298.28,
+      "end": 303.76,
+      "en": "Yes, I asked about BMI, which is the measurement used by doctors to estimate if someone",
+      "zh": "是的，我询问了 BMI，这是医生用来评估某人是否健康的测量方法"
+    },
+    {
+      "start": 303.76,
+      "end": 305.36,
+      "en": "is at a healthy weight.",
+      "zh": "处于健康体重。"
+    },
+    {
+      "start": 305.36,
+      "end": 308.04,
+      "en": "But what does BMI stand for?",
+      "zh": "但BMI代表什么？"
+    },
+    {
+      "start": 308.04,
+      "end": 310.64,
+      "en": "Now Neil, you didn't give me an answer earlier.",
+      "zh": "尼尔，你之前没有给我答案。"
+    },
+    {
+      "start": 310.64,
+      "end": 314.36,
+      "en": "Yes, that's because I was sure the answer is B.",
+      "zh": "是的，那是因为我确定答案是B。"
+    },
+    {
+      "start": 314.36,
+      "end": 315.64,
+      "en": "Body mass index.",
+      "zh": "体重指数。"
+    },
+    {
+      "start": 315.64,
+      "end": 316.96,
+      "en": "That's correct, well done.",
+      "zh": "说得对，干得好。"
+    },
+    {
+      "start": 316.96,
+      "end": 321.44,
+      "en": "OK, let's recap the vocabulary we've learnt starting with food noise.",
+      "zh": "好吧，让我们从食物噪音开始回顾一下我们学过的词汇。"
+    },
+    {
+      "start": 321.44,
+      "end": 324.04,
+      "en": "Intrusive and unwanted thoughts about food.",
+      "zh": "关于食物的侵入性和不必要的想法。"
+    },
+    {
+      "start": 324.04,
+      "end": 329.52,
+      "en": "The idiom and angel on one shoulder and a devil on the other describes a personal dilemma",
+      "zh": "一肩天使一肩魔鬼这个成语描述了个人的困境"
+    },
+    {
+      "start": 329.52,
+      "end": 333.54,
+      "en": "where someone must choose whether to follow their conscience or not.",
+      "zh": "人们必须选择是否遵循自己的良心。"
+    },
+    {
+      "start": 333.54,
+      "end": 337.32,
+      "en": "Self-esteem means a belief in your own abilities and value.",
+      "zh": "自尊意味着相信自己的能力和价值。"
+    },
+    {
+      "start": 337.32,
+      "end": 341.24,
+      "en": "If something disappears into the ether, it completely goes away.",
+      "zh": "如果某物消失在以太中，它就会完全消失。"
+    },
+    {
+      "start": 341.24,
+      "end": 343.16,
+      "en": "It vanishes into the air.",
+      "zh": "它消失在空气中。"
+    },
+    {
+      "start": 343.16,
+      "end": 347.68,
+      "en": "A product which is on the market is available for people to buy.",
+      "zh": "市场上的产品可供人们购买。"
+    },
+    {
+      "start": 347.68,
+      "end": 353.64,
+      "en": "And finally, a side effect is an unexpected and usually unwanted secondary effect of a drug",
+      "zh": "最后，副作用是药物意外且通常不需要的副作用"
+    },
+    {
+      "start": 353.64,
+      "end": 355.12,
+      "en": "or medicine.",
+      "zh": "或药物。"
+    },
+    {
+      "start": 355.12,
+      "end": 359.24,
+      "en": "Once again, our six minutes are up, but if you're interested in programs about",
+      "zh": "我们的六分钟时间又到了，但如果您对以下节目感兴趣"
+    },
+    {
+      "start": 359.24,
+      "end": 366.16,
+      "en": "health, we have a health topic page which you can find on our website, BBCLearningEnglish.com.",
+      "zh": "健康，我们有一个健康主题页面，您可以在我们的网站 BBCLearningEnglish.com 上找到该页面。"
+    },
+    {
+      "start": 366.16,
+      "end": 367.16,
+      "en": "See you there soon!",
+      "zh": "很快再见！"
+    },
+    {
+      "start": 367.16,
+      "end": 367.68,
+      "en": "Goodbye!",
+      "zh": "再见！"
+    }
+  ]
+}

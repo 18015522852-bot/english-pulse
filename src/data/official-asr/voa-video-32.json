@@ -1,0 +1,444 @@
+{
+  "sourceId": "voa-video-32",
+  "duration": 300.0715,
+  "captions": [
+    {
+      "start": 0,
+      "end": 9,
+      "en": "Hello!",
+      "zh": "你好！"
+    },
+    {
+      "start": 9,
+      "end": 11.8,
+      "en": "Today is a big day.",
+      "zh": "今天是个大日子。"
+    },
+    {
+      "start": 11.8,
+      "end": 15,
+      "en": "My first children's show is on television.",
+      "zh": "我的第一个儿童节目在电视上播出。"
+    },
+    {
+      "start": 15,
+      "end": 16,
+      "en": "Woohoo!",
+      "zh": "哇哦！"
+    },
+    {
+      "start": 16,
+      "end": 21,
+      "en": "I'm excited and nervous.",
+      "zh": "我既兴奋又紧张。"
+    },
+    {
+      "start": 21,
+      "end": 25.6,
+      "en": "Hello, Anna.",
+      "zh": "你好，安娜。"
+    },
+    {
+      "start": 25.6,
+      "end": 27.36,
+      "en": "Hello Ms. Weaver.",
+      "zh": "你好，韦弗女士。"
+    },
+    {
+      "start": 27.36,
+      "end": 32.36,
+      "en": "Some people are going to watch your children show.",
+      "zh": "有些人会看你的孩子们的节目。"
+    },
+    {
+      "start": 32.36,
+      "end": 38.28,
+      "en": "After they watch it, they'll tell me what they liked and what they didn't like.",
+      "zh": "他们看完后，会告诉我他们喜欢什么，不喜欢什么。"
+    },
+    {
+      "start": 38.28,
+      "end": 42.6,
+      "en": "Oh dear, they're in the conference room.",
+      "zh": "天哪，他们在会议室。"
+    },
+    {
+      "start": 42.6,
+      "end": 49,
+      "en": "Hello everyone. They're in the conference room.",
+      "zh": "大家好。他们在会议室。"
+    },
+    {
+      "start": 53,
+      "end": 58,
+      "en": "Hello everyone. I'm Anna. Thanks for coming. Today, you are going to watch my new show.",
+      "zh": "大家好。我是安娜。感谢您的光临。今天，你要观看我的新节目。"
+    },
+    {
+      "start": 58,
+      "end": 60,
+      "en": "I hope you like it.",
+      "zh": "我希望你喜欢它。"
+    },
+    {
+      "start": 60,
+      "end": 62,
+      "en": "What is the show about?",
+      "zh": "这个节目是关于什么的？"
+    },
+    {
+      "start": 62,
+      "end": 67.68,
+      "en": "It is a children's show. But we are not children.",
+      "zh": "这是一个儿童节目。但我们不是孩子。"
+    },
+    {
+      "start": 67.68,
+      "end": 71.48,
+      "en": "But this children's show is different.",
+      "zh": "但是这个儿童节目不同。"
+    },
+    {
+      "start": 71.48,
+      "end": 73.32,
+      "en": "I hope.",
+      "zh": "我希望。"
+    },
+    {
+      "start": 73.32,
+      "end": 78.28,
+      "en": "Mmm, I don't really like children's shows.",
+      "zh": "嗯，我不太喜欢儿童节目。"
+    },
+    {
+      "start": 78.28,
+      "end": 81.8,
+      "en": "Please, the show.",
+      "zh": "拜托，节目。"
+    },
+    {
+      "start": 81.8,
+      "end": 86,
+      "en": "It's starting.",
+      "zh": "开始了。"
+    },
+    {
+      "start": 94,
+      "end": 96,
+      "en": "Oh, hi, just give me one minute.",
+      "zh": "哦，嗨，请给我一分钟。"
+    },
+    {
+      "start": 99,
+      "end": 102,
+      "en": "Oh, well, I can fix that later.",
+      "zh": "哦，好吧，我稍后可以解决这个问题。"
+    },
+    {
+      "start": 102,
+      "end": 104,
+      "en": "Hello, I'm Anna.",
+      "zh": "你好，我是安娜。"
+    },
+    {
+      "start": 104,
+      "end": 107.24,
+      "en": "Welcome to the Time Traveling Treehouse.",
+      "zh": "欢迎来到时间旅行树屋。"
+    },
+    {
+      "start": 107.24,
+      "end": 110.4,
+      "en": "This is not a usual tree house.",
+      "zh": "这不是一棵普通的树房子。"
+    },
+    {
+      "start": 110.4,
+      "end": 113.16,
+      "en": "It can time travel.",
+      "zh": "它可以时间旅行。"
+    },
+    {
+      "start": 113.16,
+      "end": 116.84,
+      "en": "That's why it's called the Time Traveling Treehouse.",
+      "zh": "这就是为什么它被称为时间旅行树屋。"
+    },
+    {
+      "start": 116.84,
+      "end": 120,
+      "en": "Anna, do not forget me.",
+      "zh": "安娜，不要忘记我。"
+    },
+    {
+      "start": 120,
+      "end": 121.56,
+      "en": "Of course not.",
+      "zh": "当然不是。"
+    },
+    {
+      "start": 121.56,
+      "end": 125,
+      "en": "This is my partner. Mindy.",
+      "zh": "这是我的搭档。明迪。"
+    },
+    {
+      "start": 126,
+      "end": 134,
+      "en": "My name means massive information, navigation device for you.",
+      "zh": "我的名字意味着海量信息，为你提供导航设备。"
+    },
+    {
+      "start": 134,
+      "end": 140,
+      "en": "That means we can travel to many places and learn many things.",
+      "zh": "这意味着我们可以去很多地方，学到很多东西。"
+    },
+    {
+      "start": 140,
+      "end": 145,
+      "en": "Kids from all over the world ask us questions.",
+      "zh": "来自世界各地的孩子们向我们提出问题。"
+    },
+    {
+      "start": 145,
+      "end": 147,
+      "en": "We find them answers.",
+      "zh": "我们找到他们的答案。"
+    },
+    {
+      "start": 147,
+      "end": 148,
+      "en": "Woo hoo!",
+      "zh": "哇哦！"
+    },
+    {
+      "start": 148,
+      "end": 150,
+      "en": "That is right, Anna.",
+      "zh": "没错，安娜。"
+    },
+    {
+      "start": 150,
+      "end": 154,
+      "en": "Mindy, what is our first question?",
+      "zh": "明迪，我们的第一个问题是什么？"
+    },
+    {
+      "start": 154,
+      "end": 158,
+      "en": "Laila asks us this question.",
+      "zh": "莱拉问我们这个问题。"
+    },
+    {
+      "start": 158,
+      "end": 161,
+      "en": "Hello, Anna. How long, Mindy?",
+      "zh": "你好，安娜。多久了，明迪？"
+    },
+    {
+      "start": 161,
+      "end": 166,
+      "en": "I'd like to know how do you play baseball.",
+      "zh": "我想知道你怎么打棒球。"
+    },
+    {
+      "start": 166,
+      "end": 169,
+      "en": "That is a great question.",
+      "zh": "这是一个很好的问题。"
+    },
+    {
+      "start": 169,
+      "end": 173,
+      "en": "Mindy, we need to find her and answer.",
+      "zh": "明迪，我们需要找到她并回答。"
+    },
+    {
+      "start": 173,
+      "end": 177,
+      "en": "I know that we can find it.",
+      "zh": "我知道我们可以找到它。"
+    },
+    {
+      "start": 177,
+      "end": 189,
+      "en": "Oh, well, I can fix that later. I'm not sure if I'm going to be able to do that.",
+      "zh": "哦，好吧，我稍后可以解决这个问题。我不确定我是否能够做到这一点。"
+    },
+    {
+      "start": 189,
+      "end": 196,
+      "en": "I'm not sure if I'm going to be able to do that.",
+      "zh": "我不确定我是否能够做到这一点。"
+    },
+    {
+      "start": 204,
+      "end": 207.68,
+      "en": "I'm not sure if I'm going to do that.'m just going to learn how to ski. Yes, Mindy, but it cannot teach us about baseball.",
+      "zh": "我不确定我是否能够做到这一点。我只是要学习如何滑雪。是的，明迪，但它不能教我们棒球。"
+    },
+    {
+      "start": 207.68,
+      "end": 210.64,
+      "en": "And I don't know how to ski.",
+      "zh": "而且我不知道如何滑雪。"
+    },
+    {
+      "start": 210.64,
+      "end": 212.4,
+      "en": "Sorry, Anna.",
+      "zh": "对不起，安娜。"
+    },
+    {
+      "start": 212.4,
+      "end": 214,
+      "en": "Let's try again.",
+      "zh": "我们再试一次。"
+    },
+    {
+      "start": 219,
+      "end": 221,
+      "en": "Where am I now?",
+      "zh": "我现在在哪里？"
+    },
+    {
+      "start": 221,
+      "end": 224.64,
+      "en": "Mindy, I am in an ocean.",
+      "zh": "明迪，我在海洋里。"
+    },
+    {
+      "start": 224.64,
+      "end": 225,
+      "en": "An ocean cannot teach us about baseball. Please don't yell. on. I'm now. Mindy, I am in an ocean.",
+      "zh": "海洋不能教我们棒球。请不要大喊大叫。在。我现在就是了明迪，我在海洋中。"
+    },
+    {
+      "start": 225,
+      "end": 228,
+      "en": "An ocean cannot teach us about baseball.",
+      "zh": "海洋不能教我们棒球。"
+    },
+    {
+      "start": 228,
+      "end": 230.8,
+      "en": "Please don't yell, Anna.",
+      "zh": "请别大喊大叫，安娜。"
+    },
+    {
+      "start": 230.8,
+      "end": 234,
+      "en": "The ocean can teach us about surfing.",
+      "zh": "海洋可以教我们冲浪。"
+    },
+    {
+      "start": 234,
+      "end": 237,
+      "en": "Yes, Mindy, it can teach us about surfing.",
+      "zh": "是的，明迪，它可以教我们冲浪。"
+    },
+    {
+      "start": 237,
+      "end": 238,
+      "en": "And sharks!",
+      "zh": "还有鲨鱼！"
+    },
+    {
+      "start": 238,
+      "end": 239,
+      "en": "Ah!",
+      "zh": "啊！"
+    },
+    {
+      "start": 239,
+      "end": 242,
+      "en": "Anna, please wait.",
+      "zh": "安娜，请稍等。"
+    },
+    {
+      "start": 242,
+      "end": 247,
+      "en": "I need to hit my navigation device.",
+      "zh": "我需要点击我的导航设备。"
+    },
+    {
+      "start": 247,
+      "end": 252,
+      "en": "That is a good place to learn how to ski.",
+      "zh": "那是学习如何滑雪的好地方。"
+    },
+    {
+      "start": 252,
+      "end": 263,
+      "en": "But it cannot teach us about baseball.",
+      "zh": "但它不能教我们。我们关于棒球的事情。"
+    },
+    {
+      "start": 263,
+      "end": 267,
+      "en": "Fix it faster and get me out of here now!",
+      "zh": "快点解决它，让我离开这里！"
+    },
+    {
+      "start": 269,
+      "end": 272,
+      "en": "Whoa, is Anna going to be lost forever?",
+      "zh": "哇哦，安娜会永远迷失吗？"
+    },
+    {
+      "start": 272,
+      "end": 276,
+      "en": "Next week you can watch part 2 of the Time Traveling Tree House.",
+      "zh": "下周你可以观看时间旅行树屋的第二部分。"
+    },
+    {
+      "start": 276,
+      "end": 279,
+      "en": "Aw man, will this shark either?",
+      "zh": "哦，伙计，这条鲨鱼也会吗？"
+    },
+    {
+      "start": 279,
+      "end": 282,
+      "en": "Well, Anna find the answer?",
+      "zh": "那么，安娜找到答案了吗？"
+    },
+    {
+      "start": 282,
+      "end": 284,
+      "en": "Please tell us the ending.",
+      "zh": "请告诉我们结局。"
+    },
+    {
+      "start": 284,
+      "end": 286,
+      "en": "So, you liked it? Yes! Well Please, tell us the ending. So, you liked it?",
+      "zh": "所以，你喜欢它吗？是的！好吧，请告诉我们结局。那么，你喜欢它吗？"
+    },
+    {
+      "start": 286,
+      "end": 288,
+      "en": "Yes!",
+      "zh": "是的！"
+    },
+    {
+      "start": 288,
+      "end": 291,
+      "en": "Well, you can watch the ending next week.",
+      "zh": "好吧，你可以在下周观看结局。"
+    },
+    {
+      "start": 291,
+      "end": 293,
+      "en": "Noooo!",
+      "zh": "不！"
+    },
+    {
+      "start": 293,
+      "end": 295,
+      "en": "Don't forget to watch next week.",
+      "zh": "别忘了下周观看。"
+    }
+  ]
+}

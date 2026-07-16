@@ -1,0 +1,528 @@
+{
+  "sourceId": "bbc-podcast-30",
+  "duration": 372.4005,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "from BBCLearningEnglish.com",
+      "zh": "来自 BBCLearningEnglish.com"
+    },
+    {
+      "start": 7.96,
+      "end": 11.4,
+      "en": "Hello, this is 6 Minute English from BBC Learning English.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。"
+    },
+    {
+      "start": 11.4,
+      "end": 12,
+      "en": "I'm Neil.",
+      "zh": "我是尼尔。"
+    },
+    {
+      "start": 12,
+      "end": 13.24,
+      "en": "And I'm Georgie.",
+      "zh": "我是乔吉。"
+    },
+    {
+      "start": 13.24,
+      "end": 15.64,
+      "en": "Neil, have you ever ridden a horse?",
+      "zh": "尼尔，你骑过马吗？"
+    },
+    {
+      "start": 15.64,
+      "end": 17.28,
+      "en": "Yes, I have.",
+      "zh": "是的，我有。"
+    },
+    {
+      "start": 17.28,
+      "end": 19.64,
+      "en": "I can't say that I enjoyed it much.",
+      "zh": "我不能说我很喜欢它。"
+    },
+    {
+      "start": 19.64,
+      "end": 21.44,
+      "en": "I was a bit scared, to be honest.",
+      "zh": "说实话，我有点害怕。"
+    },
+    {
+      "start": 21.44,
+      "end": 22.44,
+      "en": "How about you?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 22.44,
+      "end": 24.44,
+      "en": "I used to ride horses a lot, actually.",
+      "zh": "事实上，我以前经常骑马。"
+    },
+    {
+      "start": 24.44,
+      "end": 27.88,
+      "en": "My favourite thing was to ride a horse through",
+      "zh": "我最喜欢的事情就是骑马穿过"
+    },
+    {
+      "start": 27.88,
+      "end": 32.58,
+      "en": "the countryside. I love horses, they're so majestic and lovely.",
+      "zh": "乡村。我喜欢马，它们是如此雄伟和可爱。"
+    },
+    {
+      "start": 32.58,
+      "end": 37.12,
+      "en": "The relationship between humans and horses has been close throughout history, but recently",
+      "zh": "人类和马的关系在历史上一直很密切，但最近"
+    },
+    {
+      "start": 37.12,
+      "end": 42.88,
+      "en": "this has gone beyond riding horses for fun, or using them for work. Equine assisted services,",
+      "zh": "这不仅仅是为了娱乐或利用骑马来工作。马匹辅助服务，"
+    },
+    {
+      "start": 42.88,
+      "end": 45.84,
+      "en": "sometimes called horse therapy, is a health trend,",
+      "zh": "有时称为马疗法，是一种健康趋势，"
+    },
+    {
+      "start": 45.84,
+      "end": 51.04,
+      "en": "where caring and interacting with horses is used to heal physical and mental illness.",
+      "zh": "在这里，照顾马匹并与马匹互动可以治愈身心疾病。"
+    },
+    {
+      "start": 51.04,
+      "end": 56.32,
+      "en": "Here's Dachianni Navanayaga, presenter of VBC World Service program The Conversation",
+      "zh": "这是 Dachianni Navanayaga，VBC World Service 节目 The Conversation 的主持人"
+    },
+    {
+      "start": 56.32,
+      "end": 62.16,
+      "en": "to explain. Equine assisted services is now an onvella term which encompasses a whole range",
+      "zh": "解释一下。马匹辅助服务现在是一个涵盖整个范围的 onvella 术语"
+    },
+    {
+      "start": 62.16,
+      "end": 68.44,
+      "en": "of treatments involving activities and interactions with horses to promote better human well-being.",
+      "zh": "涉及与马的活动和互动的治疗方法，以促进更好的人类福祉。"
+    },
+    {
+      "start": 68.44,
+      "end": 73.6,
+      "en": "Equine assisted services is an umbrella term, a term for a large number of",
+      "zh": "马匹辅助服务是一个总称，是一个涵盖大量马匹辅助服务的术语。"
+    },
+    {
+      "start": 73.6,
+      "end": 77.24,
+      "en": "different things which all belong to a single common category.",
+      "zh": "不同的事物都属于一个共同的类别。"
+    },
+    {
+      "start": 77.24,
+      "end": 82.04,
+      "en": "So, horse therapy includes many activities, from feeling the horse's movement,",
+      "zh": "所以，马疗法包括很多活动，从感觉马的运动，"
+    },
+    {
+      "start": 82.04,
+      "end": 85.68,
+      "en": "which can help children with muscle disorders like cerebral palsy,",
+      "zh": "这可以帮助患有脑瘫等肌肉疾病的儿童，"
+    },
+    {
+      "start": 85.68,
+      "end": 89.52,
+      "en": "to simply grooming the horse, which can help calm anxiety.",
+      "zh": "简单地梳理马匹，这可以帮助缓解焦虑。"
+    },
+    {
+      "start": 89.52,
+      "end": 93.6,
+      "en": "Grooming a horse means cleaning and brushing the horse's coat of hair.",
+      "zh": "梳理马匹意味着清洁和梳理马匹的毛发。"
+    },
+    {
+      "start": 93.6,
+      "end": 96.16,
+      "en": "Various animals can be used in therapy,",
+      "zh": "各种动物可用于治疗，"
+    },
+    {
+      "start": 96.16,
+      "end": 100.8,
+      "en": "but horses are particularly suitable as they're very sensitive to human emotions.",
+      "zh": "但马特别适合，因为它们对人类的情绪非常敏感。"
+    },
+    {
+      "start": 100.8,
+      "end": 108.04,
+      "en": "Being in contact with them affects the limbic area of the brain dealing with stress. In this episode, we'll hear more about the",
+      "zh": "与它们接触会影响大脑处理压力的边缘区域。在本集中，我们将听到更多关于"
+    },
+    {
+      "start": 108.04,
+      "end": 114.24,
+      "en": "horses helping people work through mental, emotional and physical challenges, and as usual,",
+      "zh": "马帮助人们克服精神、情感和身体上的挑战，和往常一样，"
+    },
+    {
+      "start": 114.24,
+      "end": 116.98,
+      "en": "we'll learn some useful new vocabulary.",
+      "zh": "我们将学习一些有用的新词汇。"
+    },
+    {
+      "start": 116.98,
+      "end": 121.52,
+      "en": "And remember, you'll find all the words and phrases from this episode on our website,",
+      "zh": "请记住，您可以在我们的网站上找到本集中的所有单词和短语，"
+    },
+    {
+      "start": 121.52,
+      "end": 126.16,
+      "en": "BBCLearningEnglish.com. But now I have a question for you, Neil.",
+      "zh": "BBCLearningEnglish.com。但现在我有一个问题要问你，尼尔。"
+    },
+    {
+      "start": 126.16,
+      "end": 129.12,
+      "en": "We've heard some of the special qualities horses possess,",
+      "zh": "我们听说过马拥有的一些特殊品质，"
+    },
+    {
+      "start": 129.12,
+      "end": 132.96,
+      "en": "but which of the following about horses is also true?",
+      "zh": "但以下关于马的说法哪一项也是正确的？"
+    },
+    {
+      "start": 132.96,
+      "end": 136.6,
+      "en": "Is it A, horses always sleep standing up?",
+      "zh": "是A，马总是站着睡觉吗？"
+    },
+    {
+      "start": 136.6,
+      "end": 140.96,
+      "en": "B, horses can make over 100 sounds, or C.",
+      "zh": "B、马可以发出 100 多种声音，或 C."
+    },
+    {
+      "start": 140.96,
+      "end": 144.84,
+      "en": "Horses have almost 360 degree vision.",
+      "zh": "马有几乎 360 度的视野。"
+    },
+    {
+      "start": 144.84,
+      "end": 150.72,
+      "en": "Well, I'm sure I've seen a horse lying down, so I don't know about his vision, though,",
+      "zh": "嗯，我确信我见过一匹躺着的马，所以我不知道他的视力如何，不过，"
+    },
+    {
+      "start": 150.72,
+      "end": 154.36,
+      "en": "so I'm going to say B, a horse can make over 100 sounds.",
+      "zh": "所以我要说 B，一匹马可以发出 100 多种声音。"
+    },
+    {
+      "start": 154.36,
+      "end": 158.32,
+      "en": "OK, we'll find out the answer later in the program.",
+      "zh": "好的，我们稍后在节目中寻找答案。"
+    },
+    {
+      "start": 158.32,
+      "end": 163.6,
+      "en": "Horse therapist Claudia Nicholson first felt the healing power of horses as a child.",
+      "zh": "马治疗师克劳迪娅·尼科尔森（Claudia Nicholson）小时候第一次感受到马的治愈力量。"
+    },
+    {
+      "start": 163.6,
+      "end": 168.56,
+      "en": "She now runs her own centre for equine assisted learning in the south of England where she spoke with",
+      "zh": "她现在在英格兰南部经营着自己的马术辅助学习中心，并与她交谈过"
+    },
+    {
+      "start": 168.56,
+      "end": 171.08,
+      "en": "BBC World Service programme the conversation.",
+      "zh": "BBC 世界服务台对这次谈话进行了节目编排。"
+    },
+    {
+      "start": 171.08,
+      "end": 180.72,
+      "en": "I would spend hours on end sitting in a stable with my pony. I was going through",
+      "zh": "我会和我的小马一起坐在马厩里几个小时。我正在经历"
+    },
+    {
+      "start": 180.72,
+      "end": 186,
+      "en": "puberty, my parents had separated, I had a lot of unanswered questions,",
+      "zh": "青春期，我的父母分开了，我有很多未解答的问题，"
+    },
+    {
+      "start": 186,
+      "end": 196,
+      "en": "and I would feel met and safe and held with the connection of the pony.",
+      "zh": "我会因为与小马的联系而感到满足、安全和被束缚。"
+    },
+    {
+      "start": 196,
+      "end": 200,
+      "en": "As a child, Claudia spent hours on end with her pony.",
+      "zh": "小时候，克劳迪娅和她的小马一起度过了几个小时。"
+    },
+    {
+      "start": 200,
+      "end": 206.32,
+      "en": "Phrases like days or hours on end mean days or hours doing something continuously without stopping.",
+      "zh": "“days”或“hours on end”等短语的意思是连续几天或几个小时不间断地做某事。"
+    },
+    {
+      "start": 206.32,
+      "end": 211.04,
+      "en": "Spending time with her pony helped Claudia through puberty. The stage of life when a child",
+      "zh": "与她的小马共度时光帮助克劳迪娅度过了青春期。当孩子的人生阶段"
+    },
+    {
+      "start": 211.04,
+      "end": 215.68,
+      "en": "grows into an adult because it changes in their body which allow them to have children.",
+      "zh": "长大成人是因为他们的身体发生了变化，这使得他们能够生育孩子。"
+    },
+    {
+      "start": 215.68,
+      "end": 220.64,
+      "en": "It was her teenage experiences that led Claudia to start her own horse therapy centre.",
+      "zh": "正是她青少年时期的经历促使克劳迪娅创办了自己的马术治疗中心。"
+    },
+    {
+      "start": 220.64,
+      "end": 225.68,
+      "en": "She works a lot with teenage girls and children in care. A child in care is a child",
+      "zh": "她经常与十几岁的女孩和被照顾的儿童一起工作。被照顾的孩子就是孩子"
+    },
+    {
+      "start": 225.68,
+      "end": 230.88,
+      "en": "who's been looked after by the local authorities because they cannot be cared for by their parents",
+      "zh": "由于父母无法照顾而受到地方当局照顾的人"
+    },
+    {
+      "start": 230.88,
+      "end": 237.52,
+      "en": "or family. Here Claudia talks more about her work with children and horses to BBC World Services,",
+      "zh": "或家人。在这里，克劳迪娅 (Claudia) 向 BBC World Services 详细介绍了她与儿童和马匹相关的工作，"
+    },
+    {
+      "start": 237.52,
+      "end": 249.2,
+      "en": "the conversation. It would take maybe a few sessions for a relationship of trust to be formed and it's quite extraordinary to see a",
+      "zh": "谈话。建立信任关系可能需要几次会议，看到这样的情况真是非同寻常。"
+    },
+    {
+      "start": 249.2,
+      "end": 256.32,
+      "en": "child that's experienced a lot of trauma, especially these children in care, they can be brushing",
+      "zh": "经历过很多创伤的孩子，尤其是这些接受护理的孩子，他们可以刷牙"
+    },
+    {
+      "start": 256.32,
+      "end": 262.32,
+      "en": "the pony's body. They might want to have a cry which they've been holding onto. They'll",
+      "zh": "小马的身体。他们可能想哭一场，而他们一直在坚持。他们会"
+    },
+    {
+      "start": 262.32,
+      "end": 269.04,
+      "en": "all circulate them. Many of the children Claudia works with suffer trauma. It takes time for them to build",
+      "zh": "所有人都在传播它们。克劳迪娅工作的许多孩子都遭受过创伤。他们需要时间来构建"
+    },
+    {
+      "start": 269.04,
+      "end": 274.08,
+      "en": "a bond of trust with their horse. The phrase bond of trust is a strong feeling of reliance",
+      "zh": "与他们的马建立信任关系。 “信任纽带”一词是指强烈的依赖感"
+    },
+    {
+      "start": 274.08,
+      "end": 279.52,
+      "en": "and confidence between two people. Horses really are special animals. They sense human",
+      "zh": "以及两个人之间的信任。马确实是一种特殊的动物。他们感知人类"
+    },
+    {
+      "start": 279.52,
+      "end": 284.76,
+      "en": "feelings like fear or sadness through breath, heart rate and movement and respond with",
+      "zh": "通过呼吸、心率和运动感受到恐惧或悲伤等感觉，并做出反应"
+    },
+    {
+      "start": 284.76,
+      "end": 285.46,
+      "en": "gentleness",
+      "zh": "温柔"
+    },
+    {
+      "start": 285.46,
+      "end": 291.48,
+      "en": "and calm. This makes them perfect animal therapists. And that's not all, right Georgie?",
+      "zh": "和冷静。这使他们成为完美的动物治疗师。这还不是全部，对吧乔吉？"
+    },
+    {
+      "start": 291.48,
+      "end": 294,
+      "en": "Let's find out the answer to your question.",
+      "zh": "让我们找出您问题的答案。"
+    },
+    {
+      "start": 294,
+      "end": 300.44,
+      "en": "Yes, Neil. I asked you which sentence about horses was true and you said that horses",
+      "zh": "是的，尼尔。我问你关于马的哪句话是正确的，你说马"
+    },
+    {
+      "start": 300.44,
+      "end": 305.6,
+      "en": "can make over 100 sounds. Sadly, that was the wrong answer.",
+      "zh": "可以发出100多种声音。可悲的是，这是错误的答案。"
+    },
+    {
+      "start": 305.6,
+      "end": 307.32,
+      "en": "The correct answer was C.",
+      "zh": "正确答案是 C。"
+    },
+    {
+      "start": 307.32,
+      "end": 311.88,
+      "en": "Horses have near 360 degree vision, which is surprising.",
+      "zh": "马拥有接近 360 度的视野，这令人惊讶。"
+    },
+    {
+      "start": 311.88,
+      "end": 313.2,
+      "en": "Well, that's amazing.",
+      "zh": "嗯，这太棒了。"
+    },
+    {
+      "start": 313.2,
+      "end": 315.84,
+      "en": "OK, let's recap the vocabulary we've learned.",
+      "zh": "好吧，让我们回顾一下我们学过的词汇。"
+    },
+    {
+      "start": 315.84,
+      "end": 318.4,
+      "en": "Starting with umbrella term, a term used",
+      "zh": "以总括术语开头，使用的术语"
+    },
+    {
+      "start": 318.4,
+      "end": 321,
+      "en": "to describe many different things, which all belong",
+      "zh": "描述许多不同的事物，它们都属于"
+    },
+    {
+      "start": 321,
+      "end": 323.08,
+      "en": "to a single common category.",
+      "zh": "到一个共同的类别。"
+    },
+    {
+      "start": 323.08,
+      "end": 325.6,
+      "en": "Grooming, an animal like a horse or a dog",
+      "zh": "梳理马或狗等动物"
+    },
+    {
+      "start": 325.6,
+      "end": 328.16,
+      "en": "means brushing and cleaning its coat of hair.",
+      "zh": "意思是梳理和清洁它的毛发。"
+    },
+    {
+      "start": 328.16,
+      "end": 330.24,
+      "en": "If you do something for hours on end,",
+      "zh": "如果你连续几个小时做一件事"
+    },
+    {
+      "start": 330.24,
+      "end": 332.48,
+      "en": "you do it continuously without stopping.",
+      "zh": "你不断地做，不停歇。"
+    },
+    {
+      "start": 332.48,
+      "end": 336.24,
+      "en": "Puity is the stage of life when a child grows into an adult",
+      "zh": "Puity是孩子成长为成年人的人生阶段"
+    },
+    {
+      "start": 336.24,
+      "end": 339.6,
+      "en": "because of changes in their body which allow them to have children.",
+      "zh": "因为他们的身体发生了变化，这使得他们能够生孩子。"
+    },
+    {
+      "start": 339.6,
+      "end": 343.68,
+      "en": "A child who is in care is being looked after by the local authorities",
+      "zh": "当地政府正在照顾一名被看护的儿童"
+    },
+    {
+      "start": 343.68,
+      "end": 346.6,
+      "en": "because they cannot be cared for by their parents.",
+      "zh": "因为他们无法得到父母的照顾。"
+    },
+    {
+      "start": 346.6,
+      "end": 353,
+      "en": "And finally, a bond of trust is a strong feeling of reliance and confidence between two people.",
+      "zh": "最后，信任纽带是两个人之间强烈的依赖和信心的感觉。"
+    },
+    {
+      "start": 353,
+      "end": 356.8,
+      "en": "Once again our 6 minutes are up, but remember you'll find a quiz and worksheet for",
+      "zh": "我们的 6 分钟时间又到了，但请记住，您会找到以下测验和工作表："
+    },
+    {
+      "start": 356.8,
+      "end": 361.12,
+      "en": "this episode over on our website, BBCLearningEnglish.com.",
+      "zh": "本集在我们的网站 BBCLearningEnglish.com 上播出。"
+    },
+    {
+      "start": 361.12,
+      "end": 362.44,
+      "en": "See you there soon!",
+      "zh": "很快再见！"
+    },
+    {
+      "start": 362.44,
+      "end": 363.76,
+      "en": "But for now it's goodbye.",
+      "zh": "但现在是再见了。"
+    }
+  ]
+}

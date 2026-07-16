@@ -1,0 +1,450 @@
+{
+  "sourceId": "bbc-podcast-10",
+  "duration": 373.241125,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "from BBCLearningEnglish.com",
+      "zh": "来自 BBCLearningEnglish.com"
+    },
+    {
+      "start": 7.96,
+      "end": 11.84,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 11.84,
+      "end": 17.52,
+      "en": "And I'm Becca. Neil, do you believe that life exists away from planet Earth?",
+      "zh": "我是贝卡。尼尔，你相信地球以外存在生命吗？"
+    },
+    {
+      "start": 17.52,
+      "end": 24,
+      "en": "Well, I'm not sure about the kind of little green man that you see in science fiction movies,",
+      "zh": "嗯，我不确定你在科幻电影中看到的那种小绿人，"
+    },
+    {
+      "start": 24,
+      "end": 26.16,
+      "en": "But also, I think we cannot be alone in the fiction movies, but also, I think, we",
+      "zh": "而且，我认为我们不能在虚构电影中孤单，而且，我认为，我们"
+    },
+    {
+      "start": 26.16,
+      "end": 30.44,
+      "en": "cannot be alone in the universe. What about you, Becca, what do you think?",
+      "zh": "宇宙中不可能是孤独的。那你呢，贝卡，你觉得怎么样？"
+    },
+    {
+      "start": 30.44,
+      "end": 37.76,
+      "en": "I agree. I think that maybe life does exist beyond our planet, but maybe not as we see",
+      "zh": "我同意。我认为也许生命确实存在于我们的星球之外，但也许不是我们所看到的那样"
+    },
+    {
+      "start": 37.76,
+      "end": 39.48,
+      "en": "in alien movies.",
+      "zh": "在外星人电影中。"
+    },
+    {
+      "start": 39.48,
+      "end": 44.12,
+      "en": "Well, in this episode, we'll be learning from science and space experts about whether the",
+      "zh": "好吧，在这一集中，我们将向科学和太空专家学习是否"
+    },
+    {
+      "start": 44.12,
+      "end": 49.68,
+      "en": "The conditions for life exist on a planet 40 light years away.",
+      "zh": "40光年外的一颗行星上存在生命的条件。"
+    },
+    {
+      "start": 49.68,
+      "end": 55.24,
+      "en": "Yes, and as usual, you can find a transcript for this episode, along with all the vocabulary",
+      "zh": "是的，像往常一样，您可以找到本集的文字记录以及所有词汇"
+    },
+    {
+      "start": 55.24,
+      "end": 59.48,
+      "en": "and worksheet on our website, BBClearningenglish.com.",
+      "zh": "以及我们网站 BBClearningenglish.com 上的工作表。"
+    },
+    {
+      "start": 59.48,
+      "end": 61.92,
+      "en": "OK, a quiz question for you, Becca.",
+      "zh": "好的，贝卡，有个问题要问你。"
+    },
+    {
+      "start": 61.92,
+      "end": 67,
+      "en": "How long would it take to drive a car to the Sun at 100",
+      "zh": "开车到100度的太阳需要多长时间"
+    },
+    {
+      "start": 67,
+      "end": 75.64,
+      "en": "kilometres an hour? Is it A, 70 years? B, 170 years, or C, 1,700 years?",
+      "zh": "每小时公里？是A，70年吗？ B，170 年，还是 C，1,700 年？"
+    },
+    {
+      "start": 75.64,
+      "end": 83.08,
+      "en": "Well, Neil, the Sun seems very far away, so I'll go for C, 1,700 years.",
+      "zh": "好吧，尼尔，太阳看起来很远，所以我选 C，1,700 年。"
+    },
+    {
+      "start": 83.08,
+      "end": 85.68,
+      "en": "I hope you have enough petrol for that.",
+      "zh": "我希望你有足够的汽油。"
+    },
+    {
+      "start": 85.68,
+      "end": 89.04,
+      "en": "Well, we'll find out the answer to the question later.",
+      "zh": "好吧，我们稍后会找到问题的答案。"
+    },
+    {
+      "start": 89.04,
+      "end": 94,
+      "en": "Now though, some science and space experts are excited about a planet in a different solar",
+      "zh": "但现在，一些科学和太空专家对不同太阳系的行星感到兴奋"
+    },
+    {
+      "start": 94,
+      "end": 96.16,
+      "en": "system from our own.",
+      "zh": "我们自己的系统。"
+    },
+    {
+      "start": 96.16,
+      "end": 100.76,
+      "en": "Science journalist Caroline Steele talks about this discovery on the BBC World Service",
+      "zh": "科学记者卡罗琳·斯蒂尔在 BBC 国际频道上谈论这一发现"
+    },
+    {
+      "start": 100.76,
+      "end": 102.64,
+      "en": "program, What in the World.",
+      "zh": "节目《世界上有什么》。"
+    },
+    {
+      "start": 102.64,
+      "end": 107.84,
+      "en": "So scientists have been looking at an exoplanet, so that's a planet that exists in a solar",
+      "zh": "所以科学家们一直在寻找一颗系外行星，那是一颗存在于太阳系中的行星"
+    },
+    {
+      "start": 107.84,
+      "end": 114.8,
+      "en": "system that is an R-one called Trappist One-E. And it's a rocky planet, like Earth, it's a similar",
+      "zh": "系统是一个 R-one，称为 Trappist One-E。它是一个岩石行星，就像地球一样，它是一个相似的星球"
+    },
+    {
+      "start": 114.8,
+      "end": 123.52,
+      "en": "size to Earth, and it exists in the habitable zone around its Sun. And its Sun is called Trappist One.",
+      "zh": "大小与地球相当，并且它存在于太阳周围的宜居带中。它的太阳被称为特拉普一号。"
+    },
+    {
+      "start": 123.52,
+      "end": 127.48,
+      "en": "Caroline explains that scientists have discovered that the planet,",
+      "zh": "卡罗琳解释说，科学家发现这个星球，"
+    },
+    {
+      "start": 127.48,
+      "end": 131.84,
+      "en": "Trappist-1e, exists in the habitable zone around its Sun.",
+      "zh": "Trappist-1e，存在于太阳周围的宜居带中。"
+    },
+    {
+      "start": 131.84,
+      "end": 137.84,
+      "en": "The adjective habitable describes a place or habitat that is suitable for something to live.",
+      "zh": "形容词“可居住”描述了适合某些事物居住的地方或栖息地。"
+    },
+    {
+      "start": 137.84,
+      "end": 141.56,
+      "en": "Yes, and a zone is an area with a particular feature.",
+      "zh": "是的，区域是具有特定功能的区域。"
+    },
+    {
+      "start": 141.56,
+      "end": 145.76,
+      "en": "For example, people who live in earthquake zones have to be prepared",
+      "zh": "例如，生活在地震地区的人们必须做好准备"
+    },
+    {
+      "start": 145.76,
+      "end": 152.48,
+      "en": "for danger. So, a habitable zone is an area where something could live. Caroline goes on to",
+      "zh": "为了危险。因此，宜居带是指某物可以生存的区域。卡罗琳继续"
+    },
+    {
+      "start": 152.48,
+      "end": 158.4,
+      "en": "explain why they think Trappis 1e may be habitable. Scientists have been looking at the potential",
+      "zh": "解释为什么他们认为 Trappis 1e 可能适合居住。科学家们一直在寻找潜力"
+    },
+    {
+      "start": 158.4,
+      "end": 163.04,
+      "en": "atmosphere around Trappis 1e and they've ruled out that it's really full of hydrogen or carbon",
+      "zh": "Trappis 1e 周围的大气层，他们已经排除了它真的充满了氢或碳"
+    },
+    {
+      "start": 163.04,
+      "end": 169.76,
+      "en": "dioxide, which is a great thing because their greenhouse gases, which would make the planet really hot, and there are some small",
+      "zh": "二氧化碳，这是一件伟大的事情，因为它们的温室气体，这会让地球变得非常热，而且还有一些小的"
+    },
+    {
+      "start": 169.76,
+      "end": 176.96,
+      "en": "clues that it might be a nitrogen-dominated atmosphere, which again is another sort of clue that",
+      "zh": "线索表明它可能是一种以氮为主的大气，这又是另一种线索"
+    },
+    {
+      "start": 176.96,
+      "end": 182.56,
+      "en": "there could be life there. Caroline Steele says that scientists are looking at the potential atmosphere",
+      "zh": "那里可能有生命。卡罗琳·斯蒂尔说科学家正在研究潜在的大气层"
+    },
+    {
+      "start": 182.56,
+      "end": 190.4,
+      "en": "around Trappist 1e. That is, they want to find out if the atmosphere is capable or likely to become able to host life.",
+      "zh": "Trappist 1e 附近。也就是说，他们想知道大气层是否能够或可能能够容纳生命。"
+    },
+    {
+      "start": 190.4,
+      "end": 195.64,
+      "en": "If something has potential, it already has the qualities or abilities to do something.",
+      "zh": "如果某物具有潜力，则它已经具备做某事的品质或能力。"
+    },
+    {
+      "start": 195.64,
+      "end": 200.92,
+      "en": "The adjective potential has a similar meaning, but refers to future capability.",
+      "zh": "形容词潜力有类似的含义，但指的是未来的能力。"
+    },
+    {
+      "start": 200.92,
+      "end": 206.52,
+      "en": "Exactly. We could say the data has potential in that it shows signs of helping the",
+      "zh": "确切地。我们可以说这些数据具有潜力，因为它显示出有助于"
+    },
+    {
+      "start": 206.52,
+      "end": 211,
+      "en": "research, but when we talk about potential data, we're referring to data that could help",
+      "zh": "研究，但是当我们谈论潜在数据时，我们指的是可以帮助的数据"
+    },
+    {
+      "start": 211,
+      "end": 213.36,
+      "en": "us with future research.",
+      "zh": "我们与未来的研究。"
+    },
+    {
+      "start": 213.36,
+      "end": 218.76,
+      "en": "She also mentions how scientists have ruled out that Trappist 1e is full of hydrogen or",
+      "zh": "她还提到科学家如何排除 Trappist 1e 充满氢气或"
+    },
+    {
+      "start": 218.76,
+      "end": 224.96,
+      "en": "carbon dioxide. The phrasal verb rule out means to dismiss the possibility or idea of",
+      "zh": "二氧化碳。动词短语排除意味着排除以下可能性或想法"
+    },
+    {
+      "start": 224.96,
+      "end": 226,
+      "en": "something.",
+      "zh": "某物。"
+    },
+    {
+      "start": 226,
+      "end": 232,
+      "en": "Scientists have found that Trappist 1e is not full of those greenhouse gases, they've ruled it out.",
+      "zh": "科学家们发现Trappist 1e并不充满这些温室气体，他们已经排除了这种可能性。"
+    },
+    {
+      "start": 232,
+      "end": 238,
+      "en": "Indeed, and Caroline goes on to say how the atmosphere of Trappist 1e is dominated by nitrogen.",
+      "zh": "事实上，卡罗琳继续说道特拉普派 1e 的大气层是如何由氮气主导的。"
+    },
+    {
+      "start": 238,
+      "end": 245.16,
+      "en": "If something is dominated by something else, it is controlled by it, or is the most significant element of it.",
+      "zh": "如果某事物被其他事物所支配，那么它就被它所控制，或者是它最重要的元素。"
+    },
+    {
+      "start": 245.16,
+      "end": 250.48,
+      "en": "Trappist one e is full of nitrogen, which is exciting because nitrogen is a sign of life",
+      "zh": "特拉普斯特一号e充满了氮气，这令人兴奋，因为氮气是生命的标志"
+    },
+    {
+      "start": 250.48,
+      "end": 252.72,
+      "en": "and habitability.",
+      "zh": "和宜居性。"
+    },
+    {
+      "start": 252.72,
+      "end": 256.36,
+      "en": "So what if nitrogen is actually found on this planet?",
+      "zh": "那么如果这个星球上真的发现了氮又如何呢？"
+    },
+    {
+      "start": 256.36,
+      "end": 258.12,
+      "en": "Caroline Steele has more.",
+      "zh": "卡罗琳·斯蒂尔还有更多。"
+    },
+    {
+      "start": 258.12,
+      "end": 262.2,
+      "en": "My guess is what we'll do is try and see what other gases are in the atmosphere and use",
+      "zh": "我的猜测是我们要做的是尝试看看大气中还有哪些其他气体并使用"
+    },
+    {
+      "start": 262.2,
+      "end": 265.2,
+      "en": "models to work out how warm the planet could",
+      "zh": "计算地球温度的模型"
+    },
+    {
+      "start": 265.2,
+      "end": 269.6,
+      "en": "be and whether or not it's a temperature that basically could support life or it maybe",
+      "zh": "以及它是否基本上可以维持生命的温度或者也许"
+    },
+    {
+      "start": 269.6,
+      "end": 273.36,
+      "en": "it's too hot or too cold. But fingers crossed, it has nitrogen, there's enough of it to",
+      "zh": "太热或太冷。但祈祷吧，里面有氮气，足够了"
+    },
+    {
+      "start": 273.36,
+      "end": 278.16,
+      "en": "keep the planet a decent temperature and then that's one step closer to finding life.",
+      "zh": "让地球保持适当的温度，距离寻找生命又近了一步。"
+    },
+    {
+      "start": 278.16,
+      "end": 282.6,
+      "en": "Caroline guesses that scientists will focus on the planet's temperature and whether it could",
+      "zh": "卡罗琳猜测科学家们将关注地球的温度以及它是否可以"
+    },
+    {
+      "start": 282.6,
+      "end": 285.2,
+      "en": "support life. She uses the expression",
+      "zh": "支持生命。她用这样的表达方式"
+    },
+    {
+      "start": 285.2,
+      "end": 288.84,
+      "en": "fingers crossed to express hope for a positive outcome.",
+      "zh": "双手合十表示希望取得积极成果。"
+    },
+    {
+      "start": 288.84,
+      "end": 293.72,
+      "en": "Yes, we often make the physical gesture of crossing our fingers for good luck.",
+      "zh": "是的，我们经常做出交叉手指的手势来祈求好运。"
+    },
+    {
+      "start": 293.72,
+      "end": 299.2,
+      "en": "We do! That reminds me, Neil, the answer to your question. Fingers crossed that I answered correctly.",
+      "zh": "我们做到了！尼尔，这让我想起了你问题的答案。祈祷我回答正确。"
+    },
+    {
+      "start": 299.2,
+      "end": 305.84,
+      "en": "Yeah, I'll see what you've done there, Becca. Yes, I asked you how long it would take to drive to the Sun at 100",
+      "zh": "是的，我会看看你在那里做了什么，贝卡。是的，我问你开车到太阳 100 需要多长时间"
+    },
+    {
+      "start": 305.84,
+      "end": 313,
+      "en": "kilometres an hour, and you answered C 1700 years. Well, the Sun is very far away, but",
+      "zh": "公里每小时，你的答案是C 1700年。嗯，太阳很远，但是"
+    },
+    {
+      "start": 313,
+      "end": 316.28,
+      "en": "the answer was B only 170 years.",
+      "zh": "答案是B 只有170年。"
+    },
+    {
+      "start": 316.28,
+      "end": 321.24,
+      "en": "Oh, well, that's still longer than my lifetime. Now let's have a recap of the language",
+      "zh": "哦，好吧，那仍然比我的一生还要长。现在让我们回顾一下这门语言"
+    },
+    {
+      "start": 321.24,
+      "end": 329.92,
+      "en": "we've learned in this episode, starting with Habitable, which describes a place or habitat that is suitable for something to live. A zone is an area with a",
+      "zh": "我们在这一集中学到了，从“宜居”开始，它描述了适合某些事物居住的地方或栖息地。区域是一个具有"
+    },
+    {
+      "start": 329.92,
+      "end": 335.76,
+      "en": "particular feature. Potential describes having possible qualities or abilities to do something.",
+      "zh": "特殊功能。潜力描述了具有做某事的可能品质或能力。"
+    },
+    {
+      "start": 335.76,
+      "end": 340.48,
+      "en": "The phrasal verb rule out means to dismiss the possibility or idea of something.",
+      "zh": "短语动词排除意味着排除某事的可能性或想法。"
+    },
+    {
+      "start": 340.48,
+      "end": 346.4,
+      "en": "We also had, dominated, if something is dominated by something else, it is controlled",
+      "zh": "我们也有，支配，如果某物被其他东西支配，它就被控制了"
+    },
+    {
+      "start": 346.4,
+      "end": 352.16,
+      "en": "by it, or is the most significant element of it. And finally, the expression of fingers",
+      "zh": "由它决定，或者是其中最重要的元素。最后是手指的表情"
+    },
+    {
+      "start": 352.16,
+      "end": 357.76,
+      "en": "crossed is used to wish for hope or luck. Once again, our six minutes are up, but head over",
+      "zh": "交叉用于祈求希望或好运。再次，我们的六分钟时间到了，但是请继续"
+    },
+    {
+      "start": 357.76,
+      "end": 363.52,
+      "en": "to our website, BBCLearningEnglish.com, for a quiz and worksheet for this episode. See you soon.",
+      "zh": "请访问我们的网站 BBCLearningEnglish.com，获取本集的测验和工作表。再见。"
+    }
+  ]
+}

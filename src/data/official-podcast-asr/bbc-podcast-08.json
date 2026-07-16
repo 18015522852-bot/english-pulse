@@ -1,0 +1,576 @@
+{
+  "sourceId": "bbc-podcast-08",
+  "duration": 375.568,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7.76,
+      "end": 11.96,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 11.96,
+      "end": 13.24,
+      "en": "And I'm Georgie.",
+      "zh": "我是乔吉。"
+    },
+    {
+      "start": 13.24,
+      "end": 16.04,
+      "en": "Neil, I'm going to play you two sound recordings,",
+      "zh": "尼尔，我要给你播放两段录音，"
+    },
+    {
+      "start": 16.04,
+      "end": 19.04,
+      "en": "and I want you to tell me how you feel when you hear them.",
+      "zh": "我希望你能告诉我当你听到这些声音时你的感受如何。"
+    },
+    {
+      "start": 19.04,
+      "end": 19.84,
+      "en": "OK.",
+      "zh": "好的。"
+    },
+    {
+      "start": 19.84,
+      "end": 21.12,
+      "en": "First, this.",
+      "zh": "首先，这个。"
+    },
+    {
+      "start": 26,
+      "end": 27,
+      "en": "And now this.",
+      "zh": "现在这个。"
+    },
+    {
+      "start": 32,
+      "end": 37,
+      "en": "Oh, well, that first clip made me feel really relaxed, but the second one.",
+      "zh": "哦，好吧，第一个片段让我感到非常放松，但是第二个片段。"
+    },
+    {
+      "start": 37,
+      "end": 40,
+      "en": "Oh, it's horrible. I felt quite stressed out, actually.",
+      "zh": "哦，太可怕了。事实上，我感到压力很大。"
+    },
+    {
+      "start": 40,
+      "end": 41,
+      "en": "Oh, no.",
+      "zh": "哦，不。"
+    },
+    {
+      "start": 41,
+      "end": 45.92,
+      "en": "Well, this little experiment shows how much we are affected by the noise around us.",
+      "zh": "好吧，这个小实验表明我们受到周围噪音的影响有多大。"
+    },
+    {
+      "start": 45.92,
+      "end": 49.6,
+      "en": "And that's a problem if you're one of the four billion people around the world who live",
+      "zh": "如果你是全世界 40 亿人中的一员，这就是一个问题"
+    },
+    {
+      "start": 49.6,
+      "end": 50.6,
+      "en": "in cities.",
+      "zh": "在城市。"
+    },
+    {
+      "start": 50.6,
+      "end": 56.28,
+      "en": "Yes, whether it's the rattle of train tracks, honking car horns, or the roar of airplanes",
+      "zh": "是的，无论是火车轨道的嘎嘎声、汽车喇叭声还是飞机的轰鸣声"
+    },
+    {
+      "start": 56.28,
+      "end": 61.64,
+      "en": "overhead, modern cities are full of noise, and this can have serious effects.",
+      "zh": "现代城市的头顶上充满了噪音，这可能会产生严重的影响。"
+    },
+    {
+      "start": 61.64,
+      "end": 65.6,
+      "en": "The World Health Organization reports that by 2050, around two and",
+      "zh": "世界卫生组织报告称，到 2050 年，大约有两"
+    },
+    {
+      "start": 65.6,
+      "end": 71.12,
+      "en": "a half billion people will experience hearing loss, an exposure to loud noise has been linked",
+      "zh": "5 亿人将经历听力损失，这与暴露于大声噪音有关"
+    },
+    {
+      "start": 71.12,
+      "end": 75.84,
+      "en": "to stress and anxiety. In this episode, we'll be hearing about ways to make our",
+      "zh": "压力和焦虑。在这一集中，我们将听到如何使我们的"
+    },
+    {
+      "start": 75.84,
+      "end": 81.84,
+      "en": "cities quieter, more relaxing places, using some useful new words and phrases. And remember,",
+      "zh": "使用一些有用的新单词和短语，让城市变得更安静、更放松。请记住，"
+    },
+    {
+      "start": 81.84,
+      "end": 89.68,
+      "en": "you'll find all the vocabulary along with a quiz and worksheet on our website, BBClearningenglish.com. But now, I have a",
+      "zh": "您可以在我们的网站 BBClearningenglish.com 上找到所有词汇以及测验和工作表。但现在，我有一个"
+    },
+    {
+      "start": 89.68,
+      "end": 94.64,
+      "en": "question for you, Georgie. Sound is measured in units called decibels, but how",
+      "zh": "乔治，问你一个问题。声音的测量单位是分贝，但是如何测量"
+    },
+    {
+      "start": 94.64,
+      "end": 101.32,
+      "en": "many decibels would it be if I whispered, a whisper is speaking like this. Is it A,",
+      "zh": "如果我低声说话的话会有很多分贝，低声说话就是这样。是A吗,"
+    },
+    {
+      "start": 101.32,
+      "end": 107,
+      "en": "three decibels, B, 13 decibels, or C, 30 decibels?",
+      "zh": "三个分贝，B，13分贝，还是C，30分贝？"
+    },
+    {
+      "start": 107,
+      "end": 108.4,
+      "en": "Oh, that's really hard.",
+      "zh": "哦，那真的很难。"
+    },
+    {
+      "start": 108.4,
+      "end": 111.2,
+      "en": "Er, I'll go for B, 13 decibels.",
+      "zh": "呃，我选 B，13 分贝。"
+    },
+    {
+      "start": 111.2,
+      "end": 115,
+      "en": "Well, we'll find out the answer at the end of the program.",
+      "zh": "好吧，我们将在节目结束时找到答案。"
+    },
+    {
+      "start": 115,
+      "end": 120.72,
+      "en": "Let's start in one of the noisiest cities in the world, Mumbai, in India, where daytime",
+      "zh": "让我们从世界上最喧闹的城市之一开始，印度孟买，白天"
+    },
+    {
+      "start": 120.72,
+      "end": 127.24,
+      "en": "noise levels regularly hit 80 decibels, which is over 20 decibels higher than World Health",
+      "zh": "噪音水平经常达到80分贝，比世界卫生组织的标准高出20多分贝"
+    },
+    {
+      "start": 127.24,
+      "end": 129.6,
+      "en": "Organization recommendations.",
+      "zh": "组织建议。"
+    },
+    {
+      "start": 129.6,
+      "end": 132.04,
+      "en": "Listen to Mumbai native Chavi Satchdev,",
+      "zh": "聆听孟买本地人 Chavi Satchdev 的声音，"
+    },
+    {
+      "start": 132.04,
+      "end": 135.48,
+      "en": "share her experiences of living in this noisy city",
+      "zh": "分享她在这座喧闹城市的生活经历"
+    },
+    {
+      "start": 135.48,
+      "end": 139.12,
+      "en": "with BBC World Service program people fixing the world.",
+      "zh": "与 BBC 世界服务节目的人们一起修复世界。"
+    },
+    {
+      "start": 139.12,
+      "end": 142.08,
+      "en": "I mean, India in general is just really loud.",
+      "zh": "我的意思是，印度总体来说非常吵闹。"
+    },
+    {
+      "start": 142.08,
+      "end": 143.48,
+      "en": "We are allowed people.",
+      "zh": "我们是被允许的人。"
+    },
+    {
+      "start": 143.48,
+      "end": 145.76,
+      "en": "We dress loud, we talk loud. We celebrate",
+      "zh": "我们穿着大声，说话大声。我们庆祝"
+    },
+    {
+      "start": 145.76,
+      "end": 150.8,
+      "en": "loud. We watch movies loud. When people ask me what I miss about living abroad, I tell",
+      "zh": "大声。我们看电影声音很大。当人们问我怀念国外生活的什么时，我会告诉"
+    },
+    {
+      "start": 150.8,
+      "end": 155.64,
+      "en": "them it's the quiet because after 12 years of living in the US and Europe, when I got",
+      "zh": "他们很安静，因为在美国和欧洲生活了 12 年之后，当我"
+    },
+    {
+      "start": 155.64,
+      "end": 160.24,
+      "en": "back, I realized I couldn't handle it anymore. I'd gotten used to lower levels of noise.",
+      "zh": "回来后，我发现我再也受不了了。我已经习惯了较低的噪音水平。"
+    },
+    {
+      "start": 160.24,
+      "end": 169.32,
+      "en": "Chavi says Indians talk loud, celebrate loud, and dress loud. To dress loud means to wear clothes with bright colours and large bold patterns.",
+      "zh": "查维说，印度人大声说话、大声庆祝、大声着装。穿得响亮意味着穿色彩鲜艳、图案大胆的衣服。"
+    },
+    {
+      "start": 169.32,
+      "end": 173.96,
+      "en": "When Chavi returned to India after living overseas, she says she couldn't handle the",
+      "zh": "当查维在海外生活后回到印度时，她说她无法应对这些"
+    },
+    {
+      "start": 173.96,
+      "end": 174.96,
+      "en": "noise.",
+      "zh": "噪音。"
+    },
+    {
+      "start": 174.96,
+      "end": 179.24,
+      "en": "If you can't handle something, you find it difficult to deal or cope with.",
+      "zh": "如果你无法处理某事，你会发现很难处理或应付。"
+    },
+    {
+      "start": 179.24,
+      "end": 183.12,
+      "en": "So what can be done to tackle noise in cities like Mumbai?",
+      "zh": "那么，如何解决孟买等城市的噪音问题呢？"
+    },
+    {
+      "start": 183.12,
+      "end": 185.36,
+      "en": "One interesting approach involves using sound",
+      "zh": "一种有趣的方法涉及使用声音"
+    },
+    {
+      "start": 185.36,
+      "end": 190.88,
+      "en": "itself to make things feel quieter. Soundscaping is the idea of adding certain sounds",
+      "zh": "本身就是为了让事情感觉更安静。声音景观是添加某些声音的想法"
+    },
+    {
+      "start": 190.88,
+      "end": 195.84,
+      "en": "to busy public spaces so that they sound and feel more relaxing.",
+      "zh": "到繁忙的公共场所，让它们听起来和感觉更放松。"
+    },
+    {
+      "start": 195.84,
+      "end": 201.88,
+      "en": "Sound artist Charles Montambo lives near the park to Madalyno, a busy city park in Montreal,",
+      "zh": "声音艺术家 Charles Montambo 住在马达利诺 (Madalyno) 公园附近，马达利诺是蒙特利尔繁忙的城市公园，"
+    },
+    {
+      "start": 201.88,
+      "end": 205.2,
+      "en": "Canada. Charles was inspired to recreate the ocean sounds",
+      "zh": "加拿大。查尔斯受到启发，重新创造了海洋的声音"
+    },
+    {
+      "start": 205.2,
+      "end": 210.4,
+      "en": "he heard on holiday in the Magdalene Islands in his city park back home.",
+      "zh": "他听说他在家乡的城市公园里的抹大拉群岛度假。"
+    },
+    {
+      "start": 210.4,
+      "end": 214.64,
+      "en": "On BBC World Service program People Fixing the World, he tells reports and Natasha",
+      "zh": "在英国广播公司世界服务节目“人们修复世界”中，他告诉报道和娜塔莎"
+    },
+    {
+      "start": 214.64,
+      "end": 220.68,
+      "en": "Fernandez that these sounds included ocean waves and some unusual sounding sand.",
+      "zh": "费尔南德斯认为这些声音包括海浪和一些不寻常的沙子声音。"
+    },
+    {
+      "start": 220.68,
+      "end": 228.32,
+      "en": "The sand and the Magdalene Island can sing when you walk into the sounds firmly, the sound makes some squeaky sounds.",
+      "zh": "当你坚定地走进声音时，沙子和抹大拉岛会唱歌，声音会发出一些吱吱的声音。"
+    },
+    {
+      "start": 228.32,
+      "end": 232.24,
+      "en": "So that's when sound is kind of funny, kind of special.",
+      "zh": "所以这时候声音就变得有点有趣、有点特别了。"
+    },
+    {
+      "start": 232.24,
+      "end": 235.16,
+      "en": "Inside the small park surrounded by busy roads,",
+      "zh": "在被繁忙道路包围的小公园内，"
+    },
+    {
+      "start": 235.16,
+      "end": 240.44,
+      "en": "Shell and his team set up an immersive sound insulation in the form of speakers planted",
+      "zh": "壳牌和他的团队以植入扬声器的形式设置了沉浸式隔音效果"
+    },
+    {
+      "start": 240.44,
+      "end": 241.68,
+      "en": "in flower beds.",
+      "zh": "在花坛里。"
+    },
+    {
+      "start": 241.68,
+      "end": 245.76,
+      "en": "So the de-installation was really to make this park a little quieter",
+      "zh": "所以卸载其实是为了让这个公园安静一点"
+    },
+    {
+      "start": 245.76,
+      "end": 255.6,
+      "en": "by adding some quiet noises. So it's counterintuitive, but you can make a park this noisy by",
+      "zh": "通过添加一些安静的噪音。所以这是违反直觉的，但你可以通过以下方式让公园变得这么吵"
+    },
+    {
+      "start": 255.6,
+      "end": 262.4,
+      "en": "adding some calmer sounds. The sound on the Magdalene Islands is squeaky. It makes a high-pitched",
+      "zh": "添加一些更平静的声音。抹大拉群岛上的声音吱吱作响。它会产生高音调"
+    },
+    {
+      "start": 262.4,
+      "end": 265.52,
+      "en": "sound called a squeak when stepped on. Charles played",
+      "zh": "踩踏时发出吱吱声。查尔斯演奏"
+    },
+    {
+      "start": 265.52,
+      "end": 270.72,
+      "en": "recordings of this sand, ocean waves, and other relaxing sounds through speakers hidden in",
+      "zh": "通过隐藏在其中的扬声器录制沙子、海浪和其他令人放松的声音"
+    },
+    {
+      "start": 270.72,
+      "end": 276.88,
+      "en": "the park. He created an art installation, a work of art designed to give people an interactive",
+      "zh": "公园。他创作了一个艺术装置，一个旨在给人们带来互动的艺术作品"
+    },
+    {
+      "start": 276.88,
+      "end": 282.8,
+      "en": "experience. By adding more relaxing sounds, Charles's installation actually made the park feel",
+      "zh": "经验。通过添加更多令人放松的声音，查尔斯的装置实际上让公园有了一种感觉"
+    },
+    {
+      "start": 282.8,
+      "end": 287.24,
+      "en": "quieter. It's an example of something that's counterintuitive,",
+      "zh": "更安静。这是一个违反直觉的例子"
+    },
+    {
+      "start": 287.24,
+      "end": 290.32,
+      "en": "meaning it happens differently from how you would expect.",
+      "zh": "这意味着它的发生方式与您的预期不同。"
+    },
+    {
+      "start": 290.32,
+      "end": 291.8,
+      "en": "What a great idea!",
+      "zh": "多好的主意啊！"
+    },
+    {
+      "start": 291.8,
+      "end": 294.56,
+      "en": "And similar soundscapes are now helping city dwellers",
+      "zh": "类似的音景现在正在帮助城市居民"
+    },
+    {
+      "start": 294.56,
+      "end": 298.76,
+      "en": "relax in other cities too, including Tokyo and Barcelona.",
+      "zh": "您也可以在其他城市放松身心，包括东京和巴塞罗那。"
+    },
+    {
+      "start": 298.76,
+      "end": 300.92,
+      "en": "Now, Neil, you asked me a question",
+      "zh": "现在，尼尔，你问了我一个问题"
+    },
+    {
+      "start": 300.92,
+      "end": 303.04,
+      "en": "about a very quiet sound.",
+      "zh": "关于非常安静的声音。"
+    },
+    {
+      "start": 303.04,
+      "end": 303.92,
+      "en": "Oh, whisper.",
+      "zh": "噢，低语。"
+    },
+    {
+      "start": 303.92,
+      "end": 305.48,
+      "en": "So, are you going to reveal the correct answer? I very quiet sound, a whisper. So, are you going to reveal",
+      "zh": "那么，你要揭晓正确答案吗？我的声音很安静，是耳语。那么，你要透露一下吗"
+    },
+    {
+      "start": 305.48,
+      "end": 306.72,
+      "en": "the correct answer?",
+      "zh": "正确答案是？"
+    },
+    {
+      "start": 306.72,
+      "end": 310.44,
+      "en": "I asked you, how loud a whisper is?",
+      "zh": "我问你，耳语的声音有多大？"
+    },
+    {
+      "start": 310.44,
+      "end": 313.16,
+      "en": "Yes, and I said 13 decibels.",
+      "zh": "是的，我说的是13分贝。"
+    },
+    {
+      "start": 313.16,
+      "end": 316.16,
+      "en": "Well, 13 is an unlucky number and you are wrong.",
+      "zh": "嗯，13是一个不吉利的数字，你错了。"
+    },
+    {
+      "start": 316.16,
+      "end": 322.88,
+      "en": "Ah! It was actually 30. Okay, let's recap the vocabulary we've learned, starting",
+      "zh": "啊!实际上是30。好吧，让我们回顾一下我们学过的词汇，开始"
+    },
+    {
+      "start": 322.88,
+      "end": 325.68,
+      "en": "with decibel, the unit for measuring sound.",
+      "zh": "分贝，测量声音的单位。"
+    },
+    {
+      "start": 325.68,
+      "end": 330.64,
+      "en": "Someone who dresses loud likes to wear clothes with bright colours and bold designs.",
+      "zh": "穿得花哨的人喜欢穿颜色鲜艳、设计大胆的衣服。"
+    },
+    {
+      "start": 330.64,
+      "end": 334.24,
+      "en": "If you can't handle something, you find it difficult to deal with.",
+      "zh": "如果你不能处理某件事，你就会发现它很难处理。"
+    },
+    {
+      "start": 334.24,
+      "end": 340.16,
+      "en": "An art installation is an artwork designed to create an interactive experience in a certain space.",
+      "zh": "装置艺术是一种旨在在一定空间内创造互动体验的艺术品。"
+    },
+    {
+      "start": 340.16,
+      "end": 346,
+      "en": "The adjective squeaky describes things which make a high pitched sound, like a mouse.",
+      "zh": "形容词吱吱作响描述的是发出高音调声音的事物，例如鼠标。"
+    },
+    {
+      "start": 346,
+      "end": 347,
+      "en": "Squeeek squeak!",
+      "zh": "吱吱吱！"
+    },
+    {
+      "start": 347,
+      "end": 351.88,
+      "en": "And finally, if you call something counterintuitive, you mean it happens differently from",
+      "zh": "最后，如果你称某些事情违反直觉，你的意思是它的发生方式与"
+    },
+    {
+      "start": 351.88,
+      "end": 353.44,
+      "en": "how you would expect.",
+      "zh": "你会如何期望。"
+    },
+    {
+      "start": 353.44,
+      "end": 357.56,
+      "en": "Once again, our six minutes are up, but if you'd like to hear more about this, and many",
+      "zh": "我们的六分钟时间再次结束，但如果您想了解更多有关此内容的信息，还有很多"
+    },
+    {
+      "start": 357.56,
+      "end": 362.44,
+      "en": "other trending topics, you'll find more episodes and learning activities on our website,",
+      "zh": "其他热门话题，您可以在我们的网站上找到更多剧集和学习活动，"
+    },
+    {
+      "start": 362.44,
+      "end": 364.48,
+      "en": "BBCLearningEnglish.com.",
+      "zh": "专名或缩略语：BBCLearningEnglish.com。"
+    },
+    {
+      "start": 364.48,
+      "end": 365.36,
+      "en": "See you again soon, but for now, it's goodbye. Goodbye website, BBC Learning English.com. See you again soon,",
+      "zh": "很快就会再见到你，但现在，是再见了。再见网站，BBC Learning English.com。很快再见到你，"
+    },
+    {
+      "start": 365.36,
+      "end": 367.04,
+      "en": "but for now, it's goodbye.",
+      "zh": "但现在，是再见了。"
+    },
+    {
+      "start": 367.04,
+      "end": 367.76,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 367.76,
+      "end": 370.24,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 370.24,
+      "end": 373.16,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    }
+  ]
+}

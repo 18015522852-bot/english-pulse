@@ -1,0 +1,402 @@
+{
+  "sourceId": "voa-video-07",
+  "duration": 300.0946875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 10.5,
+      "en": "Hello",
+      "zh": "大家好！"
+    },
+    {
+      "start": 10.5,
+      "end": 21,
+      "en": "everyone!",
+      "zh": "续：大家好！"
+    },
+    {
+      "start": 21,
+      "end": 23.5,
+      "en": "Today I start my new job!",
+      "zh": "今天我开始我的新工作！"
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "en": "Awesome!",
+      "zh": "太棒了！"
+    },
+    {
+      "start": 24.5,
+      "end": 28.12,
+      "en": "I meet my new boss and my co-workers.",
+      "zh": "我见到了我的新老板和同事。"
+    },
+    {
+      "start": 28.12,
+      "end": 29.72,
+      "en": "I am excited.",
+      "zh": "我很兴奋。"
+    },
+    {
+      "start": 30.88,
+      "end": 32.04,
+      "en": "But nervous.",
+      "zh": "但很紧张。"
+    },
+    {
+      "start": 33.96,
+      "end": 34.96,
+      "en": "Here I go.",
+      "zh": "我来了。"
+    },
+    {
+      "start": 34.96,
+      "end": 47,
+      "en": "Come in!",
+      "zh": "进来！"
+    },
+    {
+      "start": 47,
+      "end": 52,
+      "en": "Wow, Anna!",
+      "zh": "哇，安娜！"
+    },
+    {
+      "start": 52,
+      "end": 54,
+      "en": "Welcome.",
+      "zh": "欢迎。"
+    },
+    {
+      "start": 54,
+      "end": 55,
+      "en": "Thank you.",
+      "zh": "谢谢你。"
+    },
+    {
+      "start": 55,
+      "end": 58,
+      "en": "I am your boss, Katie Weaver.",
+      "zh": "我是你的老板，凯蒂·韦弗。"
+    },
+    {
+      "start": 58,
+      "end": 61,
+      "en": "But please, call me Katie.",
+      "zh": "但是，请叫我凯蒂。"
+    },
+    {
+      "start": 61,
+      "end": 63,
+      "en": "Thank you, Ms Weaver.",
+      "zh": "谢谢你，女士韦弗。"
+    },
+    {
+      "start": 63,
+      "end": 65.68,
+      "en": "Just Katie. Sure thing,. Thank you Ms. Weaver.",
+      "zh": "只有凯蒂。当然，。谢谢韦弗女士。"
+    },
+    {
+      "start": 65.68,
+      "end": 67,
+      "en": "Just Katie.",
+      "zh": "只是凯蒂。"
+    },
+    {
+      "start": 67,
+      "end": 70,
+      "en": "Sure thing Ms. Weaver.",
+      "zh": "当然，韦弗女士。"
+    },
+    {
+      "start": 70,
+      "end": 72.68,
+      "en": "Katie then, are you excited?",
+      "zh": "凯蒂，你兴奋吗？"
+    },
+    {
+      "start": 72.68,
+      "end": 75.64,
+      "en": "Yes, I am excited.",
+      "zh": "是的，我很兴奋。"
+    },
+    {
+      "start": 75.64,
+      "end": 79,
+      "en": "So sorry, but I am busy.",
+      "zh": "很抱歉，但我很忙。"
+    },
+    {
+      "start": 79,
+      "end": 87,
+      "en": "Please meet your coworkers, but remember they are busy working. Sure, thanks Ms. Weaver.",
+      "zh": "请与您的同事见面，但请记住他们正忙于工作。当然，谢谢韦弗女士。"
+    },
+    {
+      "start": 95,
+      "end": 102.8,
+      "en": "Hi there, I'm Anna. Hi Anna, I'm Anne. Nice to meet you. What are you doing? I'm",
+      "zh": "你好，我是安娜。嗨安娜，我是安妮。很高兴见到你。你在干什么？我正在"
+    },
+    {
+      "start": 102.8,
+      "end": 105.04,
+      "en": "writing. You are writing. You are writing a lot. Oh, oh dear. No, no, I'm meet you. What are you doing? I'm writing. You are writing.",
+      "zh": "写作。你正在写作。你写了很多。噢，噢，亲爱的。不不不，我来见见你。你在干什么？我正在写。你正在写。"
+    },
+    {
+      "start": 105.46,
+      "end": 107.46,
+      "en": "You are writing a lot.",
+      "zh": "你写了很多。"
+    },
+    {
+      "start": 108.32,
+      "end": 116.6,
+      "en": "Oh, dear. No, no, I'm sorry. That's okay. That's okay. Really, please, please, please stop. Please.",
+      "zh": "哦，亲爱的。不，不，对不起。没关系。没关系。真的，求你了，求你了，求你停下来。拜托。"
+    },
+    {
+      "start": 118.8,
+      "end": 120.8,
+      "en": "Sorry.",
+      "zh": "对不起。"
+    },
+    {
+      "start": 121,
+      "end": 123,
+      "en": "Sorry.",
+      "zh": "对不起。"
+    },
+    {
+      "start": 137.24,
+      "end": 153,
+      "en": "What are you doing? I am writing. And people all around the world are waiting to hear news about the next president.",
+      "zh": "你在做什么？我在写信。世界各地的人们都在等待有关下一任总统的消息。"
+    },
+    {
+      "start": 153,
+      "end": 157,
+      "en": "Jonathan, hi. Remember me? I live in your building.",
+      "zh": "乔纳森，嗨。记住账号？我住在你的大楼里。"
+    },
+    {
+      "start": 157,
+      "end": 159,
+      "en": "Oh, uh, Hi Anna.",
+      "zh": "哦，呃，嗨安娜。"
+    },
+    {
+      "start": 159,
+      "end": 163,
+      "en": "What are you doing? I am doing my show.",
+      "zh": "你在做什么？我正在表演。"
+    },
+    {
+      "start": 163,
+      "end": 166,
+      "en": "Oh, sorry. Are you recording?",
+      "zh": "哦，抱歉。你在录音吗？"
+    },
+    {
+      "start": 166,
+      "end": 170,
+      "en": "Yes. And now I have to record again.",
+      "zh": "是的。现在我必须再次录音。"
+    },
+    {
+      "start": 170,
+      "end": 173,
+      "en": "Sorry. Have a good show.",
+      "zh": "抱歉。祝您演出愉快。"
+    },
+    {
+      "start": 173,
+      "end": 174,
+      "en": "Thank you.",
+      "zh": "谢谢。"
+    },
+    {
+      "start": 174,
+      "end": 175,
+      "en": "Sorry.",
+      "zh": "抱歉。"
+    },
+    {
+      "start": 175,
+      "end": 185.88,
+      "en": "The word of the day is social. Social.",
+      "zh": "今天的关键词是社交。社交。"
+    },
+    {
+      "start": 185.88,
+      "end": 186.88,
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "start": 186.88,
+      "end": 187.88,
+      "en": "Good afternoon.",
+      "zh": "下午好。"
+    },
+    {
+      "start": 187.88,
+      "end": 189.38,
+      "en": "Hi, I'm Anna.",
+      "zh": "嗨，我是安娜。"
+    },
+    {
+      "start": 189.38,
+      "end": 190.9,
+      "en": "Hi, I'm Amelia.",
+      "zh": "嗨，我是阿米莉亚。"
+    },
+    {
+      "start": 190.9,
+      "end": 192.88,
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。"
+    },
+    {
+      "start": 192.88,
+      "end": 194.42,
+      "en": "What are you doing?",
+      "zh": "你在做什么？"
+    },
+    {
+      "start": 194.42,
+      "end": 196.44,
+      "en": "I'm reading.",
+      "zh": "我正在阅读。"
+    },
+    {
+      "start": 196.44,
+      "end": 198,
+      "en": "Are you reading the news?",
+      "zh": "你在看新闻吗？"
+    },
+    {
+      "start": 198,
+      "end": 199,
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "start": 199,
+      "end": 204.96,
+      "en": "No, I'm reading for my show.",
+      "zh": "不，我正在为我的节目阅读。"
+    },
+    {
+      "start": 204.96,
+      "end": 211.48,
+      "en": "Can I read again? Sorry. This day is not going well.",
+      "zh": "我可以再阅读吗？对不起。这一天过得不太顺利。"
+    },
+    {
+      "start": 217.48,
+      "end": 219.52,
+      "en": "Are you recording?",
+      "zh": "你在录音吗？"
+    },
+    {
+      "start": 219.52,
+      "end": 227,
+      "en": "Are you reading the news?",
+      "zh": "你在看新闻吗？"
+    },
+    {
+      "start": 227,
+      "end": 236,
+      "en": "Anna!",
+      "zh": "安娜！"
+    },
+    {
+      "start": 236,
+      "end": 238,
+      "en": "Anna!",
+      "zh": "安娜！"
+    },
+    {
+      "start": 238,
+      "end": 241,
+      "en": "What are you doing?",
+      "zh": "你在做什么？"
+    },
+    {
+      "start": 241,
+      "end": 245,
+      "en": "I am bothering people, Ms. Weaver.",
+      "zh": "我打扰别人了，韦弗女士。"
+    },
+    {
+      "start": 247,
+      "end": 250,
+      "en": "Let's go to my office and talk.",
+      "zh": "我们去我的办公室谈谈吧。"
+    },
+    {
+      "start": 250,
+      "end": 253,
+      "en": "I like to talk with you, Ms. Weaver.",
+      "zh": "我喜欢和你说话，韦弗女士。"
+    },
+    {
+      "start": 253,
+      "end": 254,
+      "en": "It's Katie.",
+      "zh": "是凯蒂。"
+    },
+    {
+      "start": 254,
+      "end": 255,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 255,
+      "end": 256,
+      "en": "Thanks.",
+      "zh": "谢谢。"
+    },
+    {
+      "start": 256,
+      "end": 258,
+      "en": "Ms. Weaver.",
+      "zh": "女士。 Weaver。"
+    },
+    {
+      "start": 258,
+      "end": 277.4,
+      "en": "In the present continuous tense, verbs end in ING. In careful speech, Americans pronounce",
+      "zh": "在现在进行时中，动词以 ING 结尾。在谨慎的讲话中，美国人将动词末尾的G发音为"
+    },
+    {
+      "start": 277.4,
+      "end": 289.12,
+      "en": "the G at the end of the verb. However, in fast speech, many Americans do not pronounce the G at the end of the verb.",
+      "zh": "。然而，在快速讲话中，许多美国人不发音动词末尾的G。"
+    },
+    {
+      "start": 289.12,
+      "end": 291.88,
+      "en": "The result sounds like this.",
+      "zh": "结果听起来像这样。"
+    },
+    {
+      "start": 291.88,
+      "end": 292.88,
+      "en": "Righton.",
+      "zh": "没错。"
+    },
+    {
+      "start": 292.88,
+      "end": 293.88,
+      "en": "Doin.",
+      "zh": "正在做。"
+    }
+  ]
+}

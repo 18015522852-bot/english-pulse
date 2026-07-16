@@ -1,0 +1,498 @@
+{
+  "sourceId": "bbc-podcast-13",
+  "duration": 370.2625,
+  "captions": [
+    {
+      "start": 0,
+      "end": 5.36,
+      "en": "6 New English From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com 的 6 新英语"
+    },
+    {
+      "start": 7.76,
+      "end": 12.32,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "您好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 12.32,
+      "end": 18.96,
+      "en": "And I reckon, Neil, are there any foods that you used to really hate in the past, but now don't mind?",
+      "zh": "我想，尼尔，有没有什么食物是你过去非常讨厌但现在不介意的？"
+    },
+    {
+      "start": 18.96,
+      "end": 25.84,
+      "en": "Yes, actually. There's a Japanese food called Ummiboshi, which when I first tried it, I really",
+      "zh": "是的，实际上。有一种日本食物叫 Ummiboshi，当我第一次尝试时，我真的"
+    },
+    {
+      "start": 25.84,
+      "end": 30.72,
+      "en": "didn't like, but after a while I got used to it and actually now I really love it.",
+      "zh": "不喜欢它，但过了一段时间我就习惯了它，实际上现在我真的很喜欢它。"
+    },
+    {
+      "start": 30.72,
+      "end": 31.72,
+      "en": "How about you?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 31.72,
+      "end": 37,
+      "en": "A similar story to me with olives, I used to really hate olives, but as I've grown",
+      "zh": "与我关于橄榄的故事类似，我曾经非常讨厌橄榄，但随着我"
+    },
+    {
+      "start": 37,
+      "end": 39.48,
+      "en": "older, I've also grown to love them.",
+      "zh": "年龄的增长，我也开始喜欢它们。"
+    },
+    {
+      "start": 39.48,
+      "end": 44.64,
+      "en": "Well, in this episode, we'll be learning from food experts about why there are some foods",
+      "zh": "好吧，在这一集中，我们将向食品专家学习为什么有一些橄榄食物"
+    },
+    {
+      "start": 44.64,
+      "end": 48.76,
+      "en": "we just hate, and whether it's possible to learn to love them.",
+      "zh": "我们只是讨厌，以及是否有可能学会爱它们。"
+    },
+    {
+      "start": 48.76,
+      "end": 54.36,
+      "en": "Yes, and as usual, you can find a transcript for this episode, along with all the vocabulary",
+      "zh": "是的，像往常一样，您可以在我们的网站 BBCLearningEnglish.com 上找到本集的文字记录，以及所有词汇"
+    },
+    {
+      "start": 54.36,
+      "end": 58,
+      "en": "and worksheet on our website, BBCLearningEnglish.com.",
+      "zh": "和工作表。"
+    },
+    {
+      "start": 58,
+      "end": 60.68,
+      "en": "OK, the question for you, Becca.",
+      "zh": "好的，这个问题给你，贝卡。"
+    },
+    {
+      "start": 60.68,
+      "end": 66,
+      "en": "What word means to have a fear of new things such as trying new foods?",
+      "zh": "哪个词意味着害怕尝试新食物等新事物？"
+    },
+    {
+      "start": 66,
+      "end": 72,
+      "en": "Is it A, Aerophobia B, Clostrophobia or C, Neophobia?",
+      "zh": "是 A、恐空症 B、梭菌恐惧症还是 C， Neophobia？"
+    },
+    {
+      "start": 72,
+      "end": 78,
+      "en": "Well Nill, I'll go for C, Neophobia because Neo sounds like new.",
+      "zh": "好吧，Nill，我选 C，Neophobia，因为 Neo 听起来很新。"
+    },
+    {
+      "start": 78,
+      "end": 80,
+      "en": "That's clever thinking but let's see.",
+      "zh": "这是一个聪明的想法，但让我们看看。"
+    },
+    {
+      "start": 80,
+      "end": 85.6,
+      "en": "Now though, back to food, some experts have said that we can teach ourselves to like new things.",
+      "zh": "现在，回到食物，一些专家说我们可以教自己喜欢新事物。"
+    },
+    {
+      "start": 85.6,
+      "end": 89.8,
+      "en": "Ruth Alexander asks Dr. Dana Small of McGill University,",
+      "zh": "露丝·亚历山大问麦吉尔大学的 Dana Small 博士，"
+    },
+    {
+      "start": 89.8,
+      "end": 95.8,
+      "en": "where our dislike of certain foods comes from in this BBC World Service program for food chain?",
+      "zh": "我们对某些食物的不喜欢来自于 BBC 食物链世界服务项目中的什么？"
+    },
+    {
+      "start": 95.8,
+      "end": 102.4,
+      "en": "Our food dislikes learned or genetic hardwired in some way.",
+      "zh": "我们的食物不喜欢学到的或遗传以某种方式固定下来。"
+    },
+    {
+      "start": 102.4,
+      "end": 107.52,
+      "en": "At both. So there's many reasons why you can dislike a food.",
+      "zh": "两者皆有。所以你不喜欢某种食物的原因有很多。"
+    },
+    {
+      "start": 107.52,
+      "end": 110.52,
+      "en": "For example, you could via genetics,",
+      "zh": "例如，你可以通过基因"
+    },
+    {
+      "start": 110.52,
+      "end": 113.96,
+      "en": "smell, coriander, or taste coriander differently.",
+      "zh": "闻到香菜的味道，或者以不同的方式品尝香菜。"
+    },
+    {
+      "start": 113.96,
+      "end": 116.32,
+      "en": "So that's genetic, but there's also",
+      "zh": "所以这是遗传的，但也有"
+    },
+    {
+      "start": 116.32,
+      "end": 118.52,
+      "en": "a really strong learning component.",
+      "zh": "一个非常强大的学习成分。"
+    },
+    {
+      "start": 118.52,
+      "end": 121.88,
+      "en": "Dana explains that how we taste or smell something",
+      "zh": "Dana 解释说，我们如何品尝或闻到某种东西"
+    },
+    {
+      "start": 121.88,
+      "end": 124.24,
+      "en": "can be different depending on our genetics.",
+      "zh": "可能会因我们的基因而有所不同。"
+    },
+    {
+      "start": 124.24,
+      "end": 128.6,
+      "en": "However, how we taste or smell something can also be learnt.",
+      "zh": "但是，我们也可以学习如何品尝或闻到某种东西。"
+    },
+    {
+      "start": 128.6,
+      "end": 134.28,
+      "en": "Ruth asked if a dislike for certain food is hardwired, and Dana confirmed that this is",
+      "zh": "露丝问是否对某些食物的厌恶是与生俱来的，达纳证实"
+    },
+    {
+      "start": 134.28,
+      "end": 136.04,
+      "en": "sometimes the case.",
+      "zh": "有时确实如此。"
+    },
+    {
+      "start": 136.04,
+      "end": 141.2,
+      "en": "The adjective hardwired describes automatically thinking or behaving in a particular",
+      "zh": "形容词“顽固”描述了自动以特定"
+    },
+    {
+      "start": 141.2,
+      "end": 144.76,
+      "en": "way, for instance, because it's genetic.",
+      "zh": "方式思考或行为，例如，因为它是遗传的。"
+    },
+    {
+      "start": 144.76,
+      "end": 149.84,
+      "en": "And Dana says that you could taste food differently to others via genetics. The preposition",
+      "zh": "达纳说，通过遗传，你可以品尝到与其他人不同的食物。介词"
+    },
+    {
+      "start": 149.84,
+      "end": 156.28,
+      "en": "via means by the way of or by the use of. For example, I get to work via a train.",
+      "zh": "via的意思是“通过……的方式”或“通过……的使用”。例如，我乘火车去上班。"
+    },
+    {
+      "start": 156.28,
+      "end": 161.76,
+      "en": "So there are lots of different reasons why we dislike some foods, but can we change that?",
+      "zh": "所以我们不喜欢某些食物的原因有很多，但我们可以改变它吗？"
+    },
+    {
+      "start": 161.76,
+      "end": 168.08,
+      "en": "Let's listen to dietician Claire Thornton Wood explaining on the BBC World Service program the food chain.",
+      "zh": "让我们听听营养师克莱尔·桑顿·伍德在 BBC 国际服务节目中解释食物链。"
+    },
+    {
+      "start": 168.08,
+      "end": 174.08,
+      "en": "One of the really good techniques that we might use is something called masking,",
+      "zh": "我们可能使用的真正好的技术之一是所谓的掩蔽，"
+    },
+    {
+      "start": 174.08,
+      "end": 179.44,
+      "en": "where you dip a food that you don't like into something that you do like.",
+      "zh": "将你不喜欢的食物浸入你喜欢的食物中。"
+    },
+    {
+      "start": 179.44,
+      "end": 183.12,
+      "en": "For those parents who really say they like everything,",
+      "zh": "对于那些真正说他们喜欢的父母一切，"
+    },
+    {
+      "start": 183.12,
+      "end": 185.2,
+      "en": "we actually get chocolate covered",
+      "zh": "我们实际上得到了巧克力覆盖的"
+    },
+    {
+      "start": 185.2,
+      "end": 192.08,
+      "en": "insects and we offer those and actually people do eat them and try them and I",
+      "zh": "昆虫，我们提供这些，实际上人们确实吃它们并尝试它们，我"
+    },
+    {
+      "start": 192.08,
+      "end": 197.12,
+      "en": "think it's the concept that it's an insect but usually they find that once they",
+      "zh": "认为这是一种昆虫的概念，但通常他们发现一旦他们"
+    },
+    {
+      "start": 197.12,
+      "end": 201.64,
+      "en": "eat it there isn't anything inherently unpleasant about it, it is a little bit",
+      "zh": "吃它，就没有任何本质上不愉快的东西，它有点"
+    },
+    {
+      "start": 201.64,
+      "end": 210.2,
+      "en": "like eating just a bit of crunchy chocolate. Claire uses masking. Masking is the act of stopping something from being seen.",
+      "zh": "就像吃了一点脆脆的巧克力。克莱尔使用掩蔽。掩盖是阻止某些东西被看到的行为。"
+    },
+    {
+      "start": 210.2,
+      "end": 214.8,
+      "en": "In Claire's clinic, she masks the disliked foods with something that is liked.",
+      "zh": "在克莱尔的诊所，她用喜欢的东西掩盖不喜欢的食物。"
+    },
+    {
+      "start": 214.8,
+      "end": 221,
+      "en": "Yes, and what parents usually find out is that the food they dislike isn't inherently bad.",
+      "zh": "是的，父母通常会发现他们不喜欢的食物本质上并不坏。"
+    },
+    {
+      "start": 221,
+      "end": 225.2,
+      "en": "The adverb inherently describes something that exists in a way which is",
+      "zh": "副词本质上描述了以"
+    },
+    {
+      "start": 225.2,
+      "end": 229.64,
+      "en": "natural or essential. So insects aren't inherently unpleasant to eat.",
+      "zh": "自然或本质的方式存在的东西。因此，昆虫本身并不是令人不愉快的食物。"
+    },
+    {
+      "start": 229.64,
+      "end": 233.52,
+      "en": "Some of us think they are because the concept of eating them could be",
+      "zh": "我们中的一些人认为它们是因为吃它们的概念"
+    },
+    {
+      "start": 233.52,
+      "end": 238.6,
+      "en": "strange to us culturally. We talked about how people sometimes fear trying new",
+      "zh": "在文化上对我们来说可能很奇怪。我们讨论了人们有时如何害怕尝试新"
+    },
+    {
+      "start": 238.6,
+      "end": 243.08,
+      "en": "food. Claire talks about where these fears might come from. For instance, just say",
+      "zh": "食物。克莱尔谈论这些恐惧可能来自何处。例如，只要说"
+    },
+    {
+      "start": 243.08,
+      "end": 245.68,
+      "en": "that you had eating ballsours in the past,",
+      "zh": "你过去吃过蛋类，"
+    },
+    {
+      "start": 245.68,
+      "end": 250.64,
+      "en": "and you had become unwell from eating them, you know, to have what you call it,",
+      "zh": "你因为吃它们而变得不舒服，你知道，有你所说的，"
+    },
+    {
+      "start": 250.64,
+      "end": 255.68,
+      "en": "dodgy pours. There's a good chance that you might actually associate that",
+      "zh": "狡猾的倒酒。您很有可能实际上"
+    },
+    {
+      "start": 255.68,
+      "end": 259.2,
+      "en": "with eating the pours and think, oh, I don't want to eat the pours again because it's",
+      "zh": "将其与吃倒酒联系起来，并想，哦，我不想再吃倒酒，因为它"
+    },
+    {
+      "start": 259.2,
+      "end": 263.2,
+      "en": "going to make me unwell. So that's the sort of fear-based avoidance.",
+      "zh": "会让我感到不舒服。这就是一种基于恐惧的回避。"
+    },
+    {
+      "start": 264,
+      "end": 269,
+      "en": "Claire said that you're likely to have a fear of a food if you've had a bad experience with it.",
+      "zh": "克莱尔说，如果你对某种食物有过不好的经历，你可能会对某种食物产生恐惧。"
+    },
+    {
+      "start": 269,
+      "end": 274,
+      "en": "She uses the example of eating a dodgy prawn, which would make you unwell.",
+      "zh": "她举了一个例子，吃了一只不可靠的虾，这会让你感觉不舒服。"
+    },
+    {
+      "start": 274,
+      "end": 279,
+      "en": "If something is dodgy, it's generally bad, or has a bad reputation.",
+      "zh": "如果某样东西不可靠，那么它通常很糟糕，或者名声不好。"
+    },
+    {
+      "start": 279,
+      "end": 286.8,
+      "en": "But when we talk about food, it could mean that it's undercooked, old, or has been left out, therefore making you sick.",
+      "zh": "但是当我们谈论食物时，它可能意味着它没有煮熟、陈旧或已经被剩下了。"
+    },
+    {
+      "start": 286.8,
+      "end": 289.48,
+      "en": "In fact, we may avoid dodgy things.",
+      "zh": "事实上，我们可能会避免危险的事情。"
+    },
+    {
+      "start": 289.48,
+      "end": 292.04,
+      "en": "To avoid is to keep away from something.",
+      "zh": "避免就是远离某些东西。"
+    },
+    {
+      "start": 292.04,
+      "end": 295.4,
+      "en": "So avoidance is the act of keeping away.",
+      "zh": "所以避免就是远离的行为。"
+    },
+    {
+      "start": 295.4,
+      "end": 297.64,
+      "en": "Now, Neil, that reminds me of the question",
+      "zh": "现在，尼尔，这让我想起了"
+    },
+    {
+      "start": 297.64,
+      "end": 299.04,
+      "en": "you asked earlier.",
+      "zh": "你之前问过的问题。"
+    },
+    {
+      "start": 299.04,
+      "end": 302.36,
+      "en": "Ah, yes, I asked you what word means to have a fear",
+      "zh": "啊，是的，我问你什么词意味着对新事物"
+    },
+    {
+      "start": 302.36,
+      "end": 306.72,
+      "en": "of new things, and you answered C, near phobia.",
+      "zh": "感到恐惧，你回答了 C，接近恐惧症。"
+    },
+    {
+      "start": 306.72,
+      "end": 310,
+      "en": "And Becca, I'm pleased to say, your answer was correct.",
+      "zh": "贝卡，我很高兴地说，你的答案是正确的。"
+    },
+    {
+      "start": 310,
+      "end": 313.16,
+      "en": "So why thinking was right, that's great.",
+      "zh": "那么为什么思考是正确的，那太好了。"
+    },
+    {
+      "start": 313.16,
+      "end": 317.92,
+      "en": "Now let's have a recap of the language we've learnt in this episode, starting with hard",
+      "zh": "现在让我们回顾一下我们在本集中学到的语言，从硬"
+    },
+    {
+      "start": 317.92,
+      "end": 324.24,
+      "en": "wired, which describes automatically thinking or behaving in a particular way, because of",
+      "zh": "连线开始，它描述了由于"
+    },
+    {
+      "start": 324.24,
+      "end": 325.6,
+      "en": "genetics, for example. is a preposition that means by way because of genetics for example.",
+      "zh": "遗传学而自动思考或以特定方式行为。例如，Viya 是一个介词，意思是“通过……”。"
+    },
+    {
+      "start": 325.6,
+      "end": 330,
+      "en": "Viya is a preposition that means by way of or by use of.",
+      "zh": "“Viya”是一个介词，意思是“通过……”或“通过……”。"
+    },
+    {
+      "start": 330,
+      "end": 335,
+      "en": "We had masking, that's hiding or stopping something from being seen.",
+      "zh": "我们有“masking”，即隐藏或阻止某些东西被看到。"
+    },
+    {
+      "start": 335,
+      "end": 340,
+      "en": "The adverb inherently describes something that exists in a way which is natural or essential.",
+      "zh": "这个副词本质上描述了以自然或本质的方式存在的东西。"
+    },
+    {
+      "start": 340,
+      "end": 343,
+      "en": "We also had avoidance.",
+      "zh": "我们也有“回避”。"
+    },
+    {
+      "start": 343,
+      "end": 345.6,
+      "en": "That is the act of keeping away from something.",
+      "zh": "这是远离某物的行为。"
+    },
+    {
+      "start": 345.6,
+      "end": 351,
+      "en": "And finally, when we talk about food, dodgy means something that can make you unwell.",
+      "zh": "最后，当我们谈论食物时，dodgy 意味着可以让你看到的东西。身体不适。"
+    },
+    {
+      "start": 351,
+      "end": 356.8,
+      "en": "Once again, our six minutes are up, but head over to our website, BBCLearningEnglish.com,",
+      "zh": "我们的六分钟时间又到了，请访问我们的网站 BBCLearningEnglish.com，"
+    },
+    {
+      "start": 356.8,
+      "end": 359.2,
+      "en": "for a quiz and worksheet for this episode.",
+      "zh": "获取本集的测验和工作表。"
+    },
+    {
+      "start": 359.2,
+      "end": 361.4,
+      "en": "See you there soon, but for now, it's goodbye.",
+      "zh": "很快再见，但现在我们再见了。"
+    }
+  ]
+}

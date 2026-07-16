@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-07-15T16:00:00+08:00",
+  "items": [
+    {
+      "id": "moscow-post-vlog",
+      "title": "How I sent the letter at Post Office in Moscow VLOG - EJDay 101",
+      "category": "Vlog",
+      "durationSeconds": 578.35,
+      "localVideo": "/media/library/moscow-post-vlog-480p.mp4",
+      "localAudio": "/media/audio/moscow-post-vlog.wav",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:How_I_sent_the_letter_at_Post_Office_in_Moscow_VLOG_-EJDay_101.webm",
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/3/3b/How_I_sent_the_letter_at_Post_Office_in_Moscow_VLOG_-EJDay_101.webm",
+      "author": "Easy Jokes",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Easy Jokes / Wikimedia Commons",
+      "reviewedFacts": [
+        "English audio and 9 min 38 s duration confirmed on the Wikimedia Commons file page.",
+        "The file page records CC BY 3.0 and an automated YouTube license review dated 2020-02-14."
+      ],
+      "transcriptStatus": "pending_generation_and_human_review",
+      "translationStatus": "pending_generation_and_human_review"
+    },
+    {
+      "id": "wikiindaba-vlog",
+      "title": "Vlog WikiIndaba 2024, by Habib Mhenni",
+      "category": "Vlog",
+      "durationSeconds": 705.42,
+      "localVideo": "/media/library/wikiindaba-vlog.mp4",
+      "localAudio": "/media/audio/wikiindaba-vlog.wav",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Vlog_WikiIndaba_2024,_by_Habib_Mhenni.webm",
+      "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Vlog_WikiIndaba_2024%2C_by_Habib_Mhenni.webm",
+      "author": "Habib Mhenni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Habib Mhenni / Wikimedia Commons",
+      "reviewedFacts": [
+        "English audio and 11 min 45 s duration confirmed on the Wikimedia Commons file page.",
+        "The author identifies the work as original and publishes it under CC BY-SA 4.0; derivative subtitles and edits must preserve compatible share-alike terms.",
+        "The source page includes a personality-rights warning, retained here for production review."
+      ],
+      "transcriptStatus": "pending_generation_and_human_review",
+      "translationStatus": "pending_generation_and_human_review"
+    }
+  ]
+}

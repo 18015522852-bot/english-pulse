@@ -1,0 +1,47 @@
+{
+  "name": "english-pulse",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:pages": "vite build --mode pages",
+    "lint": "oxlint",
+    "transcribe": "node scripts/transcribe.mjs",
+    "import:public-videos": "node scripts/import-public-domain-videos.mjs",
+    "translate:subtitles": "node scripts/translate-transcript.mjs",
+    "build:catalog": "node scripts/build-course-catalog.mjs",
+    "build:captions": "node scripts/build-bilingual-captions.mjs",
+    "caption:source": "node scripts/caption-one-source.mjs",
+    "sync:caption-index": "node scripts/sync-caption-index.mjs",
+    "scan:vlogs": "node scripts/scan-commons-vlogs.mjs",
+    "catalog:official": "node scripts/fetch-official-catalog.mjs",
+    "catalog:bbc-podcasts": "node scripts/fetch-bbc-podcasts.mjs",
+    "captions:official": "node scripts/build-official-captions.mjs",
+    "transcribe:official-videos": "node scripts/transcribe-official-videos.mjs",
+    "transcribe:official-podcasts": "node scripts/transcribe-official-videos.mjs --kind podcast",
+    "transcribe:official-audio": "node scripts/transcribe-official-videos.mjs --kind audio",
+    "merge:official-asr": "node scripts/merge-official-asr.mjs",
+    "repair:official-asr": "node scripts/repair-official-asr.mjs",
+    "repair:captions": "node scripts/repair-caption-data.mjs",
+    "audit:captions": "node scripts/audit-captions.mjs",
+    "audit:media": "node scripts/audit-media.mjs",
+    "preview": "vite preview",
+    "start": "node server/index.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.24.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "ffmpeg-static": "^5.3.0",
+    "oxlint": "^1.71.0",
+    "vite": "^8.1.1"
+  }
+}

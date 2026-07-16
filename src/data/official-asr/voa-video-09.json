@@ -1,0 +1,504 @@
+{
+  "sourceId": "voa-video-09",
+  "duration": 300.326875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "Oh,",
+      "zh": "哦，大家好。"
+    },
+    {
+      "start": 7,
+      "end": 21,
+      "en": "hi everyone.",
+      "zh": "续：哦，大家好。"
+    },
+    {
+      "start": 21,
+      "end": 25,
+      "en": "Here in Washington, D.C. the weather changes often.",
+      "zh": "在华盛顿特区，天气经常变化。"
+    },
+    {
+      "start": 25,
+      "end": 32,
+      "en": "One day is cold and windy, but the next day is warm and sunny.",
+      "zh": "有一天寒冷多风，但第二天温暖晴朗。"
+    },
+    {
+      "start": 32,
+      "end": 36,
+      "en": "So every day, I check the forecast.",
+      "zh": "所以每天我都会查看天气预报。"
+    },
+    {
+      "start": 36,
+      "end": 39,
+      "en": "Hello, phone.",
+      "zh": "你好，电话。"
+    },
+    {
+      "start": 39,
+      "end": 41,
+      "en": "What is today's temperature?",
+      "zh": "今天的温度是多少？"
+    },
+    {
+      "start": 41,
+      "end": 44,
+      "en": "Today, it is 18 degrees.",
+      "zh": "今天 18 度。"
+    },
+    {
+      "start": 44,
+      "end": 46.08,
+      "en": "18 degrees. That is degrees. 18 degrees.",
+      "zh": "18 度。那就是度数。 18 度。"
+    },
+    {
+      "start": 46.08,
+      "end": 47.24,
+      "en": "That is cold.",
+      "zh": "很冷。"
+    },
+    {
+      "start": 47.24,
+      "end": 49.88,
+      "en": "18 degrees Celsius.",
+      "zh": "18 摄氏度。"
+    },
+    {
+      "start": 49.88,
+      "end": 51.64,
+      "en": "Oh Celsius.",
+      "zh": "哦摄氏度。"
+    },
+    {
+      "start": 51.64,
+      "end": 54.76,
+      "en": "That is 65 degrees Fahrenheit.",
+      "zh": "那就是 65 华氏度。"
+    },
+    {
+      "start": 54.76,
+      "end": 56,
+      "en": "That's warm.",
+      "zh": "很暖和。"
+    },
+    {
+      "start": 56,
+      "end": 57.2,
+      "en": "Yes, Anna.",
+      "zh": "是的，安娜。"
+    },
+    {
+      "start": 57.2,
+      "end": 59.04,
+      "en": "It is warm.",
+      "zh": "很暖和。"
+    },
+    {
+      "start": 59.04,
+      "end": 60.56,
+      "en": "Excuse me, phone.",
+      "zh": "打扰一下，电话。"
+    },
+    {
+      "start": 60.56,
+      "end": 63.6,
+      "en": "Is it windy today?",
+      "zh": "今天有风吗？"
+    },
+    {
+      "start": 63.6,
+      "end": 66,
+      "en": "No, it is not windy today. Is it windy today? No, it is not windy today.",
+      "zh": "不，今天没有风。今天有风吗？不，今天没有风。"
+    },
+    {
+      "start": 67,
+      "end": 69,
+      "en": "Is it windy today?",
+      "zh": "今天有风吗？"
+    },
+    {
+      "start": 74,
+      "end": 78,
+      "en": "No, it is not windy today.",
+      "zh": "不，今天没有风。"
+    },
+    {
+      "start": 82,
+      "end": 85.6,
+      "en": "Is it Sunny today?",
+      "zh": "今天晴吗？"
+    },
+    {
+      "start": 85.6,
+      "end": 87,
+      "en": "Yes, Anna.",
+      "zh": "是的，安娜。"
+    },
+    {
+      "start": 87,
+      "end": 89,
+      "en": "It is Sunny.",
+      "zh": "晴。"
+    },
+    {
+      "start": 89,
+      "end": 90.4,
+      "en": "Excuse me, phone.",
+      "zh": "打扰一下，电话。"
+    },
+    {
+      "start": 90.4,
+      "end": 92.4,
+      "en": "Yes, Anna.",
+      "zh": "是的，安娜。"
+    },
+    {
+      "start": 92.4,
+      "end": 94.6,
+      "en": "Is it Snowy today?",
+      "zh": "今天下雪吗？"
+    },
+    {
+      "start": 94.6,
+      "end": 95.8,
+      "en": "No, Anna.",
+      "zh": "没有，安娜。"
+    },
+    {
+      "start": 95.8,
+      "end": 98.8,
+      "en": "It is not Snowy.",
+      "zh": "不下雪。"
+    },
+    {
+      "start": 98.8,
+      "end": 100.6,
+      "en": "Thank you, phone.",
+      "zh": "谢谢你，电话。"
+    },
+    {
+      "start": 100.6,
+      "end": 104,
+      "en": "Today, the weather is warm and sunny.",
+      "zh": "今天，天气温暖，阳光明媚。"
+    },
+    {
+      "start": 104,
+      "end": 106.68,
+      "en": "Great for seeing Washington, D.C.",
+      "zh": "很高兴看到华盛顿特区"
+    },
+    {
+      "start": 108.92,
+      "end": 110.92,
+      "en": "Is it sunny today?",
+      "zh": "今天阳光明媚吗？"
+    },
+    {
+      "start": 116.32,
+      "end": 118.52,
+      "en": "Yes, it is sunny.",
+      "zh": "是的，阳光明媚。"
+    },
+    {
+      "start": 133.68,
+      "end": 138.48,
+      "en": "Phone! It is not warm and sunny. It is cold and windy and snowy. on a it is not cold, windy or snowy.",
+      "zh": "电话！天气不温暖，阳光明媚。天气寒冷，多风，多雪。天气不冷，不刮风，也不下雪。"
+    },
+    {
+      "start": 138.48,
+      "end": 143.48,
+      "en": "It is warm and sunny in Mexico City, Mexico.",
+      "zh": "墨西哥墨西哥城温暖而阳光明媚。"
+    },
+    {
+      "start": 145,
+      "end": 145.36,
+      "en": "Oh, I, city Mexico.",
+      "zh": "哦，我，墨西哥城。"
+    },
+    {
+      "start": 149.36,
+      "end": 151,
+      "en": "Oh, I see Mexico.",
+      "zh": "哦，我看到墨西哥了。"
+    },
+    {
+      "start": 153.8,
+      "end": 154,
+      "en": "Washington weather changes often.",
+      "zh": "华盛顿天气经常变化。"
+    },
+    {
+      "start": 156.6,
+      "end": 156.8,
+      "en": "Remember to check the forecast.",
+      "zh": "记得查看天气预报。"
+    },
+    {
+      "start": 158.6,
+      "end": 158.8,
+      "en": "The right forecast.",
+      "zh": "天气预报正确。"
+    },
+    {
+      "start": 160,
+      "end": 160.2,
+      "en": "Yes, Anna.",
+      "zh": "是的，安娜。"
+    },
+    {
+      "start": 161,
+      "end": 161.2,
+      "en": "Next time.",
+      "zh": "下次。"
+    },
+    {
+      "start": 162.52,
+      "end": 162.72,
+      "en": "Remember to check.",
+      "zh": "记得查看。"
+    },
+    {
+      "start": 163.6,
+      "end": 163.8,
+      "en": "Okay, thank you.",
+      "zh": "好的，谢谢。"
+    },
+    {
+      "start": 166.52,
+      "end": 168.84,
+      "en": "You're good. Goodbye, phone. Until next time.",
+      "zh": "你很好。再见，电话。下次见。"
+    },
+    {
+      "start": 168.84,
+      "end": 171,
+      "en": "Yes, until next time.",
+      "zh": "是的，下次见。"
+    },
+    {
+      "start": 178.12,
+      "end": 180.64,
+      "en": "Oh, hi, everyone.",
+      "zh": "哦，大家好。"
+    },
+    {
+      "start": 180.64,
+      "end": 185,
+      "en": "Here in Washington, DC. the weather changes often.",
+      "zh": "这里在华盛顿特区。天气经常变化。"
+    },
+    {
+      "start": 185,
+      "end": 188,
+      "en": "One day is cold and windy,",
+      "zh": "有一天寒冷多风，"
+    },
+    {
+      "start": 188,
+      "end": 192,
+      "en": "but the next day is warm and sunny.",
+      "zh": "但第二天温暖晴朗。"
+    },
+    {
+      "start": 192,
+      "end": 197,
+      "en": "So every day, I check the forecast.",
+      "zh": "所以每天我都会查看天气预报。"
+    },
+    {
+      "start": 197,
+      "end": 201,
+      "en": "Hello, phone. What is today's temperature?",
+      "zh": "你好，电话。今天的气温是多少？"
+    },
+    {
+      "start": 201,
+      "end": 204,
+      "en": "Today, it is 18 degrees.",
+      "zh": "今天 18 度。"
+    },
+    {
+      "start": 204,
+      "end": 214.52,
+      "en": "18 degrees. That is cold. Oh Celsius. That is 65 degrees Fahrenheit.",
+      "zh": "18 度。那很冷。哦摄氏度。那是 65 华氏度。"
+    },
+    {
+      "start": 214.52,
+      "end": 226,
+      "en": "That's warm. Excuse me phone. Is it windy today? No it is not windy today. Is it windy today? No, it is not windy today.",
+      "zh": "很暖和。对不起，电话。今天有风吗？不，今天没有风。今天有风吗？不，今天没有风。"
+    },
+    {
+      "start": 226,
+      "end": 228,
+      "en": "Is it sunny today?",
+      "zh": "今天晴朗吗？"
+    },
+    {
+      "start": 228,
+      "end": 229,
+      "en": "Yes, Anna.",
+      "zh": "是的，安娜。"
+    },
+    {
+      "start": 229,
+      "end": 231,
+      "en": "It is sunny.",
+      "zh": "晴朗。"
+    },
+    {
+      "start": 231,
+      "end": 233,
+      "en": "Excuse me, phone.",
+      "zh": "打扰一下，电话。"
+    },
+    {
+      "start": 233,
+      "end": 235,
+      "en": "Yes, Anna.",
+      "zh": "是的，安娜。"
+    },
+    {
+      "start": 235,
+      "end": 237,
+      "en": "Is it snowy today?",
+      "zh": "今天下雪吗？"
+    },
+    {
+      "start": 237,
+      "end": 238,
+      "en": "No, Anna.",
+      "zh": "没有，安娜。"
+    },
+    {
+      "start": 238,
+      "end": 241,
+      "en": "It is not snowy.",
+      "zh": "没有下雪。"
+    },
+    {
+      "start": 241,
+      "end": 243,
+      "en": "Thank you, phone.",
+      "zh": "谢谢你，电话。"
+    },
+    {
+      "start": 243,
+      "end": 246,
+      "en": "Today, the weather is warm and sunny.",
+      "zh": "今天，天气温暖晴朗。"
+    },
+    {
+      "start": 246,
+      "end": 249,
+      "en": "Great for seeing Washington DC.",
+      "zh": "很高兴看到华盛顿特区。"
+    },
+    {
+      "start": 249,
+      "end": 251,
+      "en": "Phone.",
+      "zh": "电话。"
+    },
+    {
+      "start": 251,
+      "end": 254,
+      "en": "It is not warm and sunny.",
+      "zh": "天气不温暖，也不冷。阳光明媚。"
+    },
+    {
+      "start": 254,
+      "end": 259,
+      "en": "It is cold and windy and snowy.",
+      "zh": "天气寒冷，有风和下雪。"
+    },
+    {
+      "start": 259,
+      "end": 269.24,
+      "en": "on a it is not cold windy or. It is warm and sunny in Mexico City, Mexico.",
+      "zh": "天气不冷，有风或。墨西哥墨西哥城温暖而阳光明媚。"
+    },
+    {
+      "start": 271.2,
+      "end": 273.98,
+      "en": "Oh, I see.",
+      "zh": "哦，我明白了。"
+    },
+    {
+      "start": 273.98,
+      "end": 274.98,
+      "en": "Mexico.",
+      "zh": "墨西哥。"
+    },
+    {
+      "start": 276.82,
+      "end": 279.84,
+      "en": "Washington weather changes often.",
+      "zh": "华盛顿天气经常变化。"
+    },
+    {
+      "start": 279.84,
+      "end": 282.6,
+      "en": "Remember to check the forecast.",
+      "zh": "记得查看天气预报。"
+    },
+    {
+      "start": 282.6,
+      "end": 284.52,
+      "en": "The right forecast.",
+      "zh": "正确的天气预报。"
+    },
+    {
+      "start": 284.52,
+      "end": 285.92,
+      "en": "Yes, Anna. Next time, remember to check the forecast. Okay right forecast. Yes, Anna.",
+      "zh": "是的，安娜。下次记得看天气预报。好吧，正确的预测。是的，安娜。"
+    },
+    {
+      "start": 285.92,
+      "end": 288.4,
+      "en": "Next time, remember to check the forecast.",
+      "zh": "下次，记得查看天气预报。"
+    },
+    {
+      "start": 288.4,
+      "end": 289.44,
+      "en": "OK, well, thank you.",
+      "zh": "好的，好的，谢谢。"
+    },
+    {
+      "start": 289.44,
+      "end": 290.28,
+      "en": "Thank you, bye.",
+      "zh": "谢谢，再见。"
+    },
+    {
+      "start": 290.28,
+      "end": 292.4,
+      "en": "Goodbye, phone.",
+      "zh": "再见，电话。"
+    },
+    {
+      "start": 292.4,
+      "end": 294.68,
+      "en": "Until next time.",
+      "zh": "下次再见。"
+    },
+    {
+      "start": 294.68,
+      "end": 297.84,
+      "en": "Yes, until next time.",
+      "zh": "是的，下次再见。"
+    }
+  ]
+}

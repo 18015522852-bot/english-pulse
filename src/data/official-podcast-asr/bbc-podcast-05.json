@@ -1,0 +1,594 @@
+{
+  "sourceId": "bbc-podcast-05",
+  "duration": 373.70475,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 8.08,
+      "end": 11.96,
+      "en": "Hello, this is 6 Minute English from BBC Learning English.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。"
+    },
+    {
+      "start": 11.96,
+      "end": 12.76,
+      "en": "I'm Pippa.",
+      "zh": "我是皮帕。"
+    },
+    {
+      "start": 12.76,
+      "end": 14.08,
+      "en": "And I'm Phil.",
+      "zh": "我是菲尔。"
+    },
+    {
+      "start": 14.08,
+      "end": 16.04,
+      "en": "What's the last thing you bought?",
+      "zh": "你最后买的东西是什么？"
+    },
+    {
+      "start": 16.04,
+      "end": 17.88,
+      "en": "And why did you buy it?",
+      "zh": "你为什么买它？"
+    },
+    {
+      "start": 17.88,
+      "end": 21.92,
+      "en": "Er, I bought a new pair of headphones recently",
+      "zh": "呃，我最近买了一副新耳机"
+    },
+    {
+      "start": 21.92,
+      "end": 23.56,
+      "en": "because my old ones broke",
+      "zh": "因为我的旧的坏了"
+    },
+    {
+      "start": 23.56,
+      "end": 25.28,
+      "en": "and I did lots of research",
+      "zh": "我做了很多研究"
+    },
+    {
+      "start": 25.28,
+      "end": 28.32,
+      "en": "to try and find a good pair. How about you?",
+      "zh": "尝试找到一对好搭档。你呢？"
+    },
+    {
+      "start": 28.32,
+      "end": 33.6,
+      "en": "I bought a soft drink on the way to work this morning. It might be because I saw someone",
+      "zh": "今天早上我在上班的路上买了一杯软饮料。可能是因为我看到了一个人"
+    },
+    {
+      "start": 33.6,
+      "end": 39.48,
+      "en": "I like promoting it in an advert. We call this a celebrity endorsement, but why do they",
+      "zh": "我喜欢在广告中宣传它。我们称之为名人代言，但为什么他们这样做"
+    },
+    {
+      "start": 39.48,
+      "end": 40.48,
+      "en": "work?",
+      "zh": "工作？"
+    },
+    {
+      "start": 40.48,
+      "end": 45.36,
+      "en": "Let's start by hearing from Ben Jones, a behavioral research expert speaking to BBC World",
+      "zh": "让我们首先听听行为研究专家 Ben Jones 向 BBC World 发表的讲话"
+    },
+    {
+      "start": 45.36,
+      "end": 47.96,
+      "en": "Service program business daily.",
+      "zh": "每日服务节目业务。"
+    },
+    {
+      "start": 47.96,
+      "end": 51.36,
+      "en": "When we're unsure, we don't know what to do, it's kind of easy to follow the lead of",
+      "zh": "当我们不确定、不知道该做什么时，很容易跟随别人的引导"
+    },
+    {
+      "start": 51.36,
+      "end": 54.08,
+      "en": "those who we think are credible or knowledgeable.",
+      "zh": "那些我们认为可信或知识渊博的人。"
+    },
+    {
+      "start": 54.08,
+      "end": 58.44,
+      "en": "It's a mental shortcut, it's something that helps us navigate uncertain times or",
+      "zh": "这是一条心理捷径，可以帮助我们度过不确定的时期或"
+    },
+    {
+      "start": 58.44,
+      "end": 60.44,
+      "en": "or make quick choices.",
+      "zh": "或快速做出选择。"
+    },
+    {
+      "start": 60.44,
+      "end": 63.88,
+      "en": "We start doing that from an early age, but our parents, for some people, it's about",
+      "zh": "我们从很小的时候就开始这样做，但我们的父母，对某些人来说，这是关于"
+    },
+    {
+      "start": 63.88,
+      "end": 64.88,
+      "en": "our teachers.",
+      "zh": "我们的老师。"
+    },
+    {
+      "start": 64.88,
+      "end": 67.68,
+      "en": "You know, these people will help us learn and make sense of the world.",
+      "zh": "你知道，这些人将帮助我们学习和理解世界。"
+    },
+    {
+      "start": 67.68,
+      "end": 71.48,
+      "en": "And some businesses can draw on this through things like endorsements,",
+      "zh": "一些企业可以通过代言等方式利用这一点，"
+    },
+    {
+      "start": 71.48,
+      "end": 75.64,
+      "en": "dentist recommending toothpaste, athletes endorsing sports wear.",
+      "zh": "牙医推荐牙膏，运动员代言运动服。"
+    },
+    {
+      "start": 75.64,
+      "end": 79.32,
+      "en": "Ben says that endorsements work as a mental shortcut.",
+      "zh": "本说，认可是一种心理捷径。"
+    },
+    {
+      "start": 79.32,
+      "end": 82.12,
+      "en": "This is something that helps us make a decision quickly.",
+      "zh": "这可以帮助我们快速做出决定。"
+    },
+    {
+      "start": 82.12,
+      "end": 86.04,
+      "en": "If we trust the endorsement, then we don't need to think about it that much.",
+      "zh": "如果我们相信背书，那么我们就不需要考虑那么多。"
+    },
+    {
+      "start": 86.04,
+      "end": 91.16,
+      "en": "In this episode, we're going to look at the way that people can be convinced to do things.",
+      "zh": "在本集中，我们将探讨如何说服人们做事。"
+    },
+    {
+      "start": 91.16,
+      "end": 95.64,
+      "en": "And as usual, we'll learn some useful new words and phrases. And remember, you'll",
+      "zh": "和往常一样，我们将学习一些有用的新单词和短语。请记住，你会"
+    },
+    {
+      "start": 95.64,
+      "end": 100.84,
+      "en": "find all the vocabulary and a quiz on our website, BBCLanyEnglish.com.",
+      "zh": "在我们的网站 BBCLanyEnglish.com 上查找所有词汇和测验。"
+    },
+    {
+      "start": 100.84,
+      "end": 106.32,
+      "en": "OK, but first I have a question for you Pippa. Today we're talking about",
+      "zh": "好的，但首先我有一个问题要问你，皮帕。今天我们要说的是"
+    },
+    {
+      "start": 106.32,
+      "end": 111.4,
+      "en": "Behavioural Science. What's the name of the theory that says people respond to",
+      "zh": "行为科学。人们对此做出反应的理论叫什么名字"
+    },
+    {
+      "start": 111.4,
+      "end": 119.48,
+      "en": "small prompts? Is it A, Push Theory, B, Paul Theory or C, Nudge Theory?",
+      "zh": "小提示？是A，推动理论，B，保罗理论还是C，助推理论？"
+    },
+    {
+      "start": 119.48,
+      "end": 127.84,
+      "en": "Oh I'm not sure I'm gonna say B, Paul Theory., well we'll find out the answer at the end of the program.",
+      "zh": "哦，我不确定我会说 B，保罗理论。我们会在节目结束时找到答案。"
+    },
+    {
+      "start": 127.84,
+      "end": 132.6,
+      "en": "In recent years, many fast food chains have installed touchscreen machines for people",
+      "zh": "近年来，许多快餐连锁店都为人们安装了触摸屏机器"
+    },
+    {
+      "start": 132.6,
+      "end": 134.52,
+      "en": "to order their food.",
+      "zh": "点他们的食物。"
+    },
+    {
+      "start": 134.52,
+      "end": 138.2,
+      "en": "They've reported taking more money as a result.",
+      "zh": "据报道，他们因此拿走了更多的钱。"
+    },
+    {
+      "start": 138.2,
+      "end": 141.84,
+      "en": "Could behavioral science tell us why this happens?",
+      "zh": "行为科学能告诉我们为什么会发生这种情况吗？"
+    },
+    {
+      "start": 141.84,
+      "end": 145.16,
+      "en": "Here's product designer Dean Ward speaking to BBC World",
+      "zh": "产品设计师 Dean Ward 接受 BBC World 采访"
+    },
+    {
+      "start": 145.16,
+      "end": 150.44,
+      "en": "Services business daily. Firstly the psychology of speaking to someone and",
+      "zh": "日常服务业务。首先是与某人交谈的心理"
+    },
+    {
+      "start": 150.44,
+      "end": 154.52,
+      "en": "feeling judged within as a key factor so would you like extra-fried would you",
+      "zh": "感觉自己内心受到评判是一个关键因素，所以你想要额外油炸吗？"
+    },
+    {
+      "start": 154.52,
+      "end": 158.66,
+      "en": "like to go large? Not all people but I think there's definitely a large",
+      "zh": "喜欢变大吗？不是所有人，但我认为肯定有很大一部分人"
+    },
+    {
+      "start": 158.66,
+      "end": 162.32,
+      "en": "proportion of people who may feel judged in those instances and may say no.",
+      "zh": "在这些情况下可能感到受到评判并可能拒绝的人的比例。"
+    },
+    {
+      "start": 162.32,
+      "end": 165.56,
+      "en": "There's the fact that you've got more time to look.",
+      "zh": "事实上，你有更多的时间去寻找。"
+    },
+    {
+      "start": 165.56,
+      "end": 166.66,
+      "en": "You can see the product,",
+      "zh": "您可以看到产品，"
+    },
+    {
+      "start": 166.66,
+      "end": 167.58,
+      "en": "you can see what's in it,",
+      "zh": "你可以看到里面有什么"
+    },
+    {
+      "start": 167.58,
+      "end": 170,
+      "en": "you can see all the products linked to it as well.",
+      "zh": "您还可以看到与其链接的所有产品。"
+    },
+    {
+      "start": 170,
+      "end": 171.64,
+      "en": "And also around upsell as well,",
+      "zh": "还有追加销售，"
+    },
+    {
+      "start": 171.64,
+      "end": 174.04,
+      "en": "would you like to add this, would you like to do that?",
+      "zh": "您想添加这个吗？您想添加那个吗？"
+    },
+    {
+      "start": 174.04,
+      "end": 175.48,
+      "en": "Because you've got more time,",
+      "zh": "因为你还有更多的时间，"
+    },
+    {
+      "start": 175.48,
+      "end": 176.64,
+      "en": "and you're not being judged,",
+      "zh": "并且你不会被评判，"
+    },
+    {
+      "start": 176.64,
+      "end": 178.92,
+      "en": "you're very much more inclined to actually say yes",
+      "zh": "你更倾向于真正说“是”"
+    },
+    {
+      "start": 178.92,
+      "end": 179.92,
+      "en": "to these things.",
+      "zh": "对这些事情。"
+    },
+    {
+      "start": 179.92,
+      "end": 181.44,
+      "en": "And that's typically what we're seeing.",
+      "zh": "这就是我们通常看到的情况。"
+    },
+    {
+      "start": 181.44,
+      "end": 184.84,
+      "en": "In increased basket spend of typically 25, 30%,",
+      "zh": "购物篮支出通常增加 25%、30%，"
+    },
+    {
+      "start": 184.84,
+      "end": 188.68,
+      "en": "if people feel judged, then it means that they worry what other people will think of",
+      "zh": "如果人们感到受到评判，那就意味着他们担心别人会怎么想"
+    },
+    {
+      "start": 188.68,
+      "end": 189.68,
+      "en": "them.",
+      "zh": "他们。"
+    },
+    {
+      "start": 189.68,
+      "end": 193.72,
+      "en": "If we have to ask a human for extra fries, we might worry what they think of us, but",
+      "zh": "如果我们不得不向人类要额外的薯条，我们可能会担心他们对我们的看法，但是"
+    },
+    {
+      "start": 193.72,
+      "end": 196.48,
+      "en": "no one feels judged by a computer screen.",
+      "zh": "没有人会觉得自己受到电脑屏幕的评判。"
+    },
+    {
+      "start": 196.48,
+      "end": 200.92,
+      "en": "If you upsell something, then you get someone to spend more.",
+      "zh": "如果你追加销售某样东西，那么你就会促使人们花更多的钱。"
+    },
+    {
+      "start": 200.92,
+      "end": 206.04,
+      "en": "For example, waiters often try to get people to buy larger portions, more drinks,",
+      "zh": "例如，服务员经常试图让人们购买更多的份量、更多的饮料、"
+    },
+    {
+      "start": 206.04,
+      "end": 207.04,
+      "en": "or dessert.",
+      "zh": "或甜点。"
+    },
+    {
+      "start": 207.04,
+      "end": 210.72,
+      "en": "Dean says that up selling can increase people's basket spend.",
+      "zh": "迪恩说，追加销售可以增加人们的购物篮支出。"
+    },
+    {
+      "start": 210.72,
+      "end": 215.56,
+      "en": "A basket spend is a total amount that someone spends in one transaction, on everything",
+      "zh": "一篮子支出是指某人在一笔交易中在所有商品上花费的总金额"
+    },
+    {
+      "start": 215.56,
+      "end": 217.44,
+      "en": "that's in their basket.",
+      "zh": "那在他们的篮子里。"
+    },
+    {
+      "start": 217.44,
+      "end": 222.92,
+      "en": "Now, this is an example of a business using behavioral science to nudge people to do things,",
+      "zh": "现在，这是一个企业利用行为科学来推动人们做事的例子，"
+    },
+    {
+      "start": 222.92,
+      "end": 229.62,
+      "en": "but it's not just businesses that use behavioral science in this way. In Tunisia, the United Nations World Food Program",
+      "zh": "但不仅仅是企业以这种方式使用行为科学。在突尼斯，联合国世界粮食计划署"
+    },
+    {
+      "start": 229.62,
+      "end": 234.98,
+      "en": "wanted to encourage people to eat food together more often. They made a TV show set in",
+      "zh": "希望鼓励人们更多地一起吃饭。他们制作了一部电视节目"
+    },
+    {
+      "start": 234.98,
+      "end": 240.18,
+      "en": "a restaurant. Let's hear from Takua Khalifa from the World Food Program talking to BBC",
+      "zh": "一家餐馆。让我们听听世界粮食计划署 ​​Takua Khalifa 与 BBC 的对话"
+    },
+    {
+      "start": 240.18,
+      "end": 242.38,
+      "en": "World Services business daily.",
+      "zh": "世界服务商业日报。"
+    },
+    {
+      "start": 242.38,
+      "end": 248.96,
+      "en": "So we needed something really creative and really different to think outside of the box",
+      "zh": "所以我们需要一些真正有创意和真正不同的东西来跳出框框思考"
+    },
+    {
+      "start": 248.96,
+      "end": 251.44,
+      "en": "or to let people see themselves in those stories",
+      "zh": "或者让人们在那些故事中看到自己"
+    },
+    {
+      "start": 251.44,
+      "end": 256.44,
+      "en": "because people are learning and changing by imitating",
+      "zh": "因为人们通过模仿来学习和改变"
+    },
+    {
+      "start": 256.84,
+      "end": 261.84,
+      "en": "and modeling and observing others' behaviors",
+      "zh": "以及模仿和观察他人的行为"
+    },
+    {
+      "start": 262.32,
+      "end": 265.6,
+      "en": "and other actions and emotional reactions to things.",
+      "zh": "以及对事物的其他行为和情绪反应。"
+    },
+    {
+      "start": 265.6,
+      "end": 274.08,
+      "en": "So this is why we tried this project or this product or this TV series and or that you impact people.",
+      "zh": "这就是为什么我们尝试这个项目、这个产品、或者这个电视剧，或者你影响人们。"
+    },
+    {
+      "start": 274.08,
+      "end": 278.28,
+      "en": "TACWAS says that they needed to think outside the box.",
+      "zh": "TACWAS 表示，他们需要跳出框框思考。"
+    },
+    {
+      "start": 278.28,
+      "end": 282.8,
+      "en": "This means to try and think in a different way to come up with something creative.",
+      "zh": "这意味着尝试以不同的方式思考来想出一些有创意的东西。"
+    },
+    {
+      "start": 282.8,
+      "end": 287.2,
+      "en": "The TV program leads to people modelling behaviour.",
+      "zh": "电视节目引导人们塑造行为。"
+    },
+    {
+      "start": 287.2,
+      "end": 291.68,
+      "en": "If you model behaviour, then you behave in a way that other people can copy.",
+      "zh": "如果你树立行为榜样，那么你的行为方式就是其他人可以效仿的。"
+    },
+    {
+      "start": 291.68,
+      "end": 294.96,
+      "en": "Now Phil, I think it's time to hear the answer to your question.",
+      "zh": "现在菲尔，我想是时候听听你问题的答案了。"
+    },
+    {
+      "start": 294.96,
+      "end": 300.16,
+      "en": "Yes it is. I asked what theory says that people respond to small prompts",
+      "zh": "是的。我问什么理论表明人们会对小提示做出反应"
+    },
+    {
+      "start": 300.16,
+      "end": 304.72,
+      "en": "to change their behaviour? I thought it was Paul Theory.",
+      "zh": "改变他们的行为？我以为这是保罗理论。"
+    },
+    {
+      "start": 304.72,
+      "end": 307.64,
+      "en": "which I'm afraid was the wrong answer.",
+      "zh": "恐怕这是错误的答案。"
+    },
+    {
+      "start": 307.64,
+      "end": 310.56,
+      "en": "Nudge Theory says that people's behaviour",
+      "zh": "助推理论认为人们的行为"
+    },
+    {
+      "start": 310.56,
+      "end": 314.24,
+      "en": "can be changed by small prompts or nudges.",
+      "zh": "可以通过小的提示或轻推来改变。"
+    },
+    {
+      "start": 314.24,
+      "end": 317.24,
+      "en": "OK, let's recap the vocabulary we've learned,",
+      "zh": "好吧，让我们回顾一下我们学过的词汇，"
+    },
+    {
+      "start": 317.24,
+      "end": 319.48,
+      "en": "starting with mental shortcut,",
+      "zh": "从心理捷径开始，"
+    },
+    {
+      "start": 319.48,
+      "end": 322.44,
+      "en": "which is something that helps us make a decision quickly.",
+      "zh": "这可以帮助我们快速做出决定。"
+    },
+    {
+      "start": 322.44,
+      "end": 325.36,
+      "en": "Usually because we don't need to think about it.",
+      "zh": "通常是因为我们不需要考虑它。"
+    },
+    {
+      "start": 325.36,
+      "end": 330.54,
+      "en": "If someone feels judged, then they're worried about what other people think about them.",
+      "zh": "如果有人感到受到评判，那么他们就会担心别人对他们的看法。"
+    },
+    {
+      "start": 330.54,
+      "end": 336.86,
+      "en": "Absel refers to persuading someone to buy something extra, like a dessert at a restaurant.",
+      "zh": "Absel 指的是说服某人购买额外的东西，例如餐厅的甜点。"
+    },
+    {
+      "start": 336.86,
+      "end": 342.6,
+      "en": "Basket spend is what you spend in one transaction, on the things in your shopping basket.",
+      "zh": "购物篮支出是指您在一笔交易中为购物篮中的商品所花费的金额。"
+    },
+    {
+      "start": 342.6,
+      "end": 345.12,
+      "en": "If you think outside the box then you think about something",
+      "zh": "如果你跳出框框思考，那么你就会思考一些事情"
+    },
+    {
+      "start": 345.12,
+      "end": 351.6,
+      "en": "in a different way to come up with a creative solution. And finally, modelling is behaving in a way",
+      "zh": "以不同的方式提出创造性的解决方案。最后，建模的行为方式"
+    },
+    {
+      "start": 351.6,
+      "end": 357.76,
+      "en": "that others can copy. Once again, as six minutes are up, but why not head over to our website,",
+      "zh": "其他人可以复制。六分钟已到，为什么不访问我们的网站呢？"
+    },
+    {
+      "start": 357.76,
+      "end": 365.36,
+      "en": "BBC LearningEnglish.com to try the quiz and worksheet for this episode. See you again soon. Bye!",
+      "zh": "BBC LearningEnglish.com 尝试本集的测验和工作表。很快再见。再见！"
+    }
+  ]
+}

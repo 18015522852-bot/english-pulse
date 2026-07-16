@@ -1,0 +1,498 @@
+{
+  "sourceId": "voa-video-20",
+  "duration": 300.1179375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.04,
+      "en": "Hi there!",
+      "zh": "你好呀！"
+    },
+    {
+      "start": 3.04,
+      "end": 15.2,
+      "en": "Washington DC is a great place to work.",
+      "zh": "华盛顿特区是一个工作的好地方。"
+    },
+    {
+      "start": 15.2,
+      "end": 22.8,
+      "en": "Many people here work in",
+      "zh": "这里的许多人"
+    },
+    {
+      "start": 22.8,
+      "end": 27,
+      "en": "governments and politics, but there are many other jobs.",
+      "zh": "在政府和政界工作，但还有许多其他工作。"
+    },
+    {
+      "start": 27,
+      "end": 34,
+      "en": "You can work at a hospital, a university. You can work in a coffee shop.",
+      "zh": "您可以在医院、大学工作。你可以在咖啡店工作。"
+    },
+    {
+      "start": 34,
+      "end": 41,
+      "en": "Wait a minute. I think I see a friend of mine.",
+      "zh": "等一下。我想我看到了我的一个朋友。"
+    },
+    {
+      "start": 44,
+      "end": 47,
+      "en": "Pete, is that you?",
+      "zh": "皮特，是你吗？"
+    },
+    {
+      "start": 47,
+      "end": 49,
+      "en": "Hi Anna.",
+      "zh": "嗨，安娜。"
+    },
+    {
+      "start": 49,
+      "end": 55,
+      "en": "You look different. Your beard is really big.",
+      "zh": "你看起来不一样。你的胡子真大。"
+    },
+    {
+      "start": 55,
+      "end": 57,
+      "en": "You don't like it. Do you?",
+      "zh": "你不喜欢它。你是吗？"
+    },
+    {
+      "start": 57,
+      "end": 61,
+      "en": "No, no. You just look different.",
+      "zh": "不，不。你只是看起来不一样。"
+    },
+    {
+      "start": 61,
+      "end": 66.3,
+      "en": "So what's wrong you look sad.",
+      "zh": "所以你看起来很悲伤是怎么回事。"
+    },
+    {
+      "start": 67.32,
+      "end": 69.32,
+      "en": "I don't know if it's job.",
+      "zh": "我不知道这是否是工作。"
+    },
+    {
+      "start": 70.12,
+      "end": 72.12,
+      "en": "Sorry, I can't hear you.",
+      "zh": "抱歉，我听不到你的声音。"
+    },
+    {
+      "start": 72.12,
+      "end": 74.52,
+      "en": "I do not have a job.",
+      "zh": "我没有工作。"
+    },
+    {
+      "start": 75.36,
+      "end": 77.76,
+      "en": "Oh, I'm sorry to hear that Pete.",
+      "zh": "哦，我很遗憾听到皮特这样说。"
+    },
+    {
+      "start": 78.88,
+      "end": 80.88,
+      "en": "I don't have a skill.",
+      "zh": "我没有技能。"
+    },
+    {
+      "start": 81.52,
+      "end": 85.6,
+      "en": "Everyone has a skill. you need to find yours.",
+      "zh": "每个人都有技能。你需要找到你的。"
+    },
+    {
+      "start": 85.6,
+      "end": 87.6,
+      "en": "I don't know, Anna.",
+      "zh": "我不知道，安娜。"
+    },
+    {
+      "start": 87.6,
+      "end": 90.94,
+      "en": "Pete, I am good at asking questions.",
+      "zh": "皮特，我很擅长问问题。"
+    },
+    {
+      "start": 90.94,
+      "end": 93.16,
+      "en": "Let me ask you some.",
+      "zh": "让我问你一些问题。"
+    },
+    {
+      "start": 93.16,
+      "end": 94.72,
+      "en": "Really, Anna?",
+      "zh": "真的吗，安娜？"
+    },
+    {
+      "start": 94.72,
+      "end": 96.8,
+      "en": "Can you help me?",
+      "zh": "你能帮我吗？"
+    },
+    {
+      "start": 96.8,
+      "end": 100.4,
+      "en": "I can't hear you.",
+      "zh": "我听不到你的声音。"
+    },
+    {
+      "start": 100.4,
+      "end": 105.6,
+      "en": "Yes, I can.",
+      "zh": "是的，我可以。"
+    },
+    {
+      "start": 105.6,
+      "end": 107,
+      "en": "Let me help.",
+      "zh": "让我帮忙。"
+    },
+    {
+      "start": 107,
+      "end": 108.4,
+      "en": "Sure, Anna.",
+      "zh": "当然，安娜。"
+    },
+    {
+      "start": 108.4,
+      "end": 110.52,
+      "en": "Maybe you can help me.",
+      "zh": "也许你可以帮助我。"
+    },
+    {
+      "start": 110.52,
+      "end": 113.16,
+      "en": "Can you write code?",
+      "zh": "你能写信吗代码？"
+    },
+    {
+      "start": 113.16,
+      "end": 114.64,
+      "en": "Sure.",
+      "zh": "当然。"
+    },
+    {
+      "start": 114.64,
+      "end": 118.52,
+      "en": "C-O-L-D.",
+      "zh": "C-O-L-D（拼读“冷”）。"
+    },
+    {
+      "start": 118.52,
+      "end": 120.4,
+      "en": "How is this going to help?",
+      "zh": "这有什么帮助？"
+    },
+    {
+      "start": 120.4,
+      "end": 122.44,
+      "en": "No, not cold.",
+      "zh": "不，不冷。"
+    },
+    {
+      "start": 122.44,
+      "end": 123.68,
+      "en": "Cold.",
+      "zh": "冷。"
+    },
+    {
+      "start": 123.68,
+      "end": 125.1,
+      "en": "You know, for making food,",
+      "zh": "你知道，制作食物、"
+    },
+    {
+      "start": 125.1,
+      "end": 127.04,
+      "en": "apps, or websites,",
+      "zh": "应用程序或网站"
+    },
+    {
+      "start": 127.04,
+      "end": 129.28,
+      "en": "you can make tons of money,",
+      "zh": "你可以赚很多钱，"
+    },
+    {
+      "start": 129.28,
+      "end": 131.04,
+      "en": "writing code.",
+      "zh": "写代码。"
+    },
+    {
+      "start": 131.04,
+      "end": 132.72,
+      "en": "Tons of money,",
+      "zh": "很多钱，"
+    },
+    {
+      "start": 132.72,
+      "end": 134.24,
+      "en": "but I can't code.",
+      "zh": "但我不会编码。"
+    },
+    {
+      "start": 134.24,
+      "end": 135.64,
+      "en": "Next question.",
+      "zh": "下一个问题。"
+    },
+    {
+      "start": 135.64,
+      "end": 137.84,
+      "en": "Can you drive?",
+      "zh": "你会开车吗？"
+    },
+    {
+      "start": 137.84,
+      "end": 140.48,
+      "en": "Do you mean drive a race car?",
+      "zh": "你的意思是开车参加比赛吗？汽车？"
+    },
+    {
+      "start": 140.48,
+      "end": 143.28,
+      "en": "It's really hard to be a race car driver.",
+      "zh": "成为一名赛车手真的很难。"
+    },
+    {
+      "start": 143.28,
+      "end": 144.4,
+      "en": "First you need a race car.",
+      "zh": "首先你需要一辆赛车。"
+    },
+    {
+      "start": 144.4,
+      "end": 148.56,
+      "en": "No, I mean drive a taxi or drive a bus.",
+      "zh": "不，我是说开出租车或开公共汽车。"
+    },
+    {
+      "start": 148.56,
+      "end": 152.64,
+      "en": "No, I always fall asleep when I drive.",
+      "zh": "不，我开车时总是睡着。"
+    },
+    {
+      "start": 152.64,
+      "end": 154.96,
+      "en": "No, that's not good.",
+      "zh": "不，那不好。"
+    },
+    {
+      "start": 154.96,
+      "end": 157.48,
+      "en": "Do you mean drive a race car?",
+      "zh": "你是说开赛车吗？"
+    },
+    {
+      "start": 157.48,
+      "end": 168.06,
+      "en": "No, I mean drive",
+      "zh": "不，我是说开出租车或公共汽车。"
+    },
+    {
+      "start": 168.06,
+      "end": 178.64,
+      "en": "a taxi or bus.",
+      "zh": "续：不，我是说开出租车或公共汽车。"
+    },
+    {
+      "start": 178.64,
+      "end": 180.36,
+      "en": "Next question.",
+      "zh": "下一个问题。"
+    },
+    {
+      "start": 180.36,
+      "end": 182.16,
+      "en": "Can you teach?",
+      "zh": "你能教书吗？"
+    },
+    {
+      "start": 182.16,
+      "end": 185,
+      "en": "You can be a teacher in a school.",
+      "zh": "你可以当老师学校。"
+    },
+    {
+      "start": 185,
+      "end": 188,
+      "en": "No, I cannot teach.",
+      "zh": "不，我不能教书。"
+    },
+    {
+      "start": 188,
+      "end": 190,
+      "en": "Can you cook?",
+      "zh": "你会做饭吗？"
+    },
+    {
+      "start": 190,
+      "end": 193,
+      "en": "You can be a chef in a restaurant.",
+      "zh": "你可以成为餐厅的厨师。"
+    },
+    {
+      "start": 193,
+      "end": 202.38,
+      "en": "No, I can't code.",
+      "zh": "不，我不会编码。"
+    },
+    {
+      "start": 202.38,
+      "end": 203.74,
+      "en": "I can't teach.",
+      "zh": "我不能教书。"
+    },
+    {
+      "start": 203.74,
+      "end": 205.04,
+      "en": "I can't cook. I can't teach. I can't cook.",
+      "zh": "我不会做饭。我无法教书。我不会做饭。"
+    },
+    {
+      "start": 205.04,
+      "end": 207.34,
+      "en": "I can't do anything.",
+      "zh": "我什么也做不了。"
+    },
+    {
+      "start": 208.3,
+      "end": 209.5,
+      "en": "This is sad.",
+      "zh": "这很伤心。"
+    },
+    {
+      "start": 210.7,
+      "end": 213.3,
+      "en": "I'm gonna write about my feelings in my blog.",
+      "zh": "我要在博客中写下我的感受。"
+    },
+    {
+      "start": 214.7,
+      "end": 216.7,
+      "en": "You write a blog?",
+      "zh": "你写博客？"
+    },
+    {
+      "start": 216.7,
+      "end": 218.3,
+      "en": "Yeah, I write a blog.",
+      "zh": "是的，我写博客。"
+    },
+    {
+      "start": 218.7,
+      "end": 221.2,
+      "en": "How many followers do you have?",
+      "zh": "你有多少粉丝？"
+    },
+    {
+      "start": 221.5,
+      "end": 222.8,
+      "en": "I don't know.",
+      "zh": "我不知道。"
+    },
+    {
+      "start": 223.3,
+      "end": 231.76,
+      "en": "59,538. Pete, that's a lot of followers. You can make money writing.",
+      "zh": "59,538。皮特，有很多追随者。你可以通过写作赚钱。"
+    },
+    {
+      "start": 233.12,
+      "end": 240.96,
+      "en": "Writing is easy. Everyone can write. Not everyone can write well. You can be a writer.",
+      "zh": "写作很容易。每个人都可以写。不是每个人都能写得好。你可以成为一名作家。"
+    },
+    {
+      "start": 240.96,
+      "end": 244.16,
+      "en": "I can be a writer.",
+      "zh": "我可以成为一名作家。"
+    },
+    {
+      "start": 244.16,
+      "end": 245,
+      "en": "I can be a writer. I can be a writer.",
+      "zh": "我可以成为一名作家。我可以成为一名作家。"
+    },
+    {
+      "start": 245,
+      "end": 248,
+      "en": "I can be a writer.",
+      "zh": "我可以成为一名作家。"
+    },
+    {
+      "start": 250,
+      "end": 252,
+      "en": "Thanks, Anna.",
+      "zh": "谢谢，安娜。"
+    },
+    {
+      "start": 252,
+      "end": 255,
+      "en": "Hi, Pete. Hi, Anna.",
+      "zh": "嗨，皮特。嗨，安娜。"
+    },
+    {
+      "start": 255,
+      "end": 259,
+      "en": "Hi, Marsha. Excuse me. I have to go.",
+      "zh": "嗨，玛莎。打扰一下。我得走了。"
+    },
+    {
+      "start": 259,
+      "end": 261,
+      "en": "Where are you going?",
+      "zh": "你要去哪里？"
+    },
+    {
+      "start": 261,
+      "end": 270.44,
+      "en": "I'm going to be a writer. Good luck Pete.",
+      "zh": "我要成为一名作家。祝你好运，皮特。"
+    },
+    {
+      "start": 272.96,
+      "end": 280.12,
+      "en": "He does know that it's not easy to be a writer. Doesn't he?",
+      "zh": "他确实知道成为一名作家并不容易。不是吗？"
+    },
+    {
+      "start": 280.12,
+      "end": 292.3,
+      "en": "There are many different jobs you can have in Washington, D.C. Pete wants to be a writer.",
+      "zh": "在华盛顿特区，您可以从事许多不同的工作。皮特想成为一名作家。"
+    },
+    {
+      "start": 292.3,
+      "end": 294.26,
+      "en": "I wish and luck.",
+      "zh": "我祝愿你好运。"
+    },
+    {
+      "start": 294.26,
+      "end": 296.16,
+      "en": "Lots of luck.",
+      "zh": "非常好运。"
+    },
+    {
+      "start": 296.16,
+      "end": 297,
+      "en": "Until next time.",
+      "zh": "下次见。"
+    }
+  ]
+}

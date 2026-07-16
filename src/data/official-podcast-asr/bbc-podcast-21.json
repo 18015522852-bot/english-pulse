@@ -1,0 +1,540 @@
+{
+  "sourceId": "bbc-podcast-21",
+  "duration": 375.546,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "6 New English From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com 的 6 种新英语"
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 12,
+      "end": 15,
+      "en": "And I'm Baka. Do you enjoy cooking, Neil?",
+      "zh": "我是巴卡。尼尔，你喜欢做饭吗？"
+    },
+    {
+      "start": 15,
+      "end": 21,
+      "en": "Yes, I do enjoy cooking. I think it's quite relaxing, especially after a busy day.",
+      "zh": "是的，我确实喜欢做饭。我认为这是非常放松的，尤其是在忙碌了一天之后。"
+    },
+    {
+      "start": 21,
+      "end": 23,
+      "en": "How about you, Baka?",
+      "zh": "巴卡，你呢？"
+    },
+    {
+      "start": 23,
+      "end": 25.84,
+      "en": "I enjoy cooking when I'm feeding other people, but usually after a busy day at work, work, Becker? I enjoy cooking when I'm feeding other people,",
+      "zh": "当我给别人喂食时，我喜欢做饭，但通常是在忙碌的一天工作之后，工作，贝克尔？当我给别人喂食时我喜欢做饭"
+    },
+    {
+      "start": 25.84,
+      "end": 30,
+      "en": "but usually after a busy day at work, I don't enjoy cooking for myself.",
+      "zh": "但通常在忙碌了一天之后，我不喜欢自己做饭。"
+    },
+    {
+      "start": 30.72,
+      "end": 35.92,
+      "en": "Well, we're talking about cooking today, and most of us can at least boil an egg,",
+      "zh": "嗯，我们今天讨论的是烹饪，我们大多数人至少都会煮一个鸡蛋，"
+    },
+    {
+      "start": 35.92,
+      "end": 40.64,
+      "en": "but not everyone could make it as a professional chef in a world-famous restaurant.",
+      "zh": "但并不是每个人都能成为世界著名餐厅的专业厨师。"
+    },
+    {
+      "start": 40.64,
+      "end": 48.16,
+      "en": "Mmm, being a top chef requires passion, dedication and hard work. Many chefs work 15 hours",
+      "zh": "嗯，成为一名顶级厨师需要激情、奉献精神和努力工作。许多厨师工作15个小时"
+    },
+    {
+      "start": 48.16,
+      "end": 54.16,
+      "en": "a day, six days a week and busy kitchens cooking expensive food are very stressful places to work.",
+      "zh": "每周工作六天，忙碌的厨房烹饪昂贵的食物，这些都是工作压力很大的地方。"
+    },
+    {
+      "start": 54.16,
+      "end": 60.48,
+      "en": "So why do they do it? In this episode, we'll hear from one South African chef who started her own",
+      "zh": "那么他们为什么要这么做呢？在这一集中，我们将听到一位南非厨师的心声，她自己创办了"
+    },
+    {
+      "start": 60.48,
+      "end": 65.28,
+      "en": "award-winning restaurant in the country known as the Home of Fine Dining, France.",
+      "zh": "在被誉为“美食之乡”的法国屡获殊荣的餐厅。"
+    },
+    {
+      "start": 65.92,
+      "end": 70,
+      "en": "As usual, we'll be learning some useful new words and phrases, and remember,",
+      "zh": "像往常一样，我们将学习一些有用的新单词和短语，并记住，"
+    },
+    {
+      "start": 70,
+      "end": 75.12,
+      "en": "you'll find all this episode's vocabulary along with a transcript on our website,",
+      "zh": "您可以在我们的网站上找到本集的所有词汇以及文字记录，"
+    },
+    {
+      "start": 75.12,
+      "end": 77.2,
+      "en": "BBCLearningEnglish.com.",
+      "zh": "专名或缩略语：BBCLearningEnglish.com。"
+    },
+    {
+      "start": 77.2,
+      "end": 82,
+      "en": "But first, I have a question for you now. The top prize for any professional chef are",
+      "zh": "但首先，我现在有一个问题要问你。任何专业厨师的最高奖项是"
+    },
+    {
+      "start": 82,
+      "end": 88.56,
+      "en": "Michelin stars, awards given to restaurants offering outstanding cooking. But who is the winner of the most",
+      "zh": "米其林星级，授予提供出色烹饪的餐厅的奖项。但谁是最大的赢家"
+    },
+    {
+      "start": 88.56,
+      "end": 95.26,
+      "en": "Michelin stars ever? Is it A, Italian chef and Ricoh Bartolini? B, French",
+      "zh": "曾经有过米其林星级吗？是意大利厨师A、理光·巴托里尼吗？乙、法语"
+    },
+    {
+      "start": 95.26,
+      "end": 101.76,
+      "en": "chef, Joelle Verbuschon or C, British chef Gordon Ramsay. I'm gonna say A,",
+      "zh": "厨师 Joelle Verbuschon 或 C，英国厨师 Gordon Ramsay。我要说A，"
+    },
+    {
+      "start": 101.76,
+      "end": 106.3,
+      "en": "the Italian chef and Ricoh Bart, because I went to Italy recently",
+      "zh": "意大利厨师和理光巴特，因为我最近去了意大利"
+    },
+    {
+      "start": 106.3,
+      "end": 107.96,
+      "en": "and the food was amazing.",
+      "zh": "食物很棒。"
+    },
+    {
+      "start": 107.96,
+      "end": 112.58,
+      "en": "Mmm, okay, we'll find out the answer later in this episode.",
+      "zh": "嗯，好吧，我们将在本集稍后找到答案。"
+    },
+    {
+      "start": 112.58,
+      "end": 118.68,
+      "en": "Born in South Africa, chef Chantel Dautano started her culinary career at a three-mishling",
+      "zh": "出生于南非的主厨 Chantel Dautano 在一家三米林餐厅开始了她的烹饪生涯"
+    },
+    {
+      "start": 118.68,
+      "end": 122.24,
+      "en": "star restaurant in the exclusive Mafer area of London.",
+      "zh": "伦敦高级 Mafer 区的星级餐厅。"
+    },
+    {
+      "start": 122.24,
+      "end": 128.32,
+      "en": "Here, she tells Ruth Alexander, presenter of BBC World Service program The Food Chain,",
+      "zh": "在这里，她告诉 BBC 国际频道节目《食物链》的主持人露丝·亚历山大 (Ruth Alexander)，"
+    },
+    {
+      "start": 128.32,
+      "end": 130.08,
+      "en": "how it all got started.",
+      "zh": "这一切是如何开始的。"
+    },
+    {
+      "start": 130.08,
+      "end": 135.32,
+      "en": "What happened is I had graduated from the Prudith College of Food and Wine and decided",
+      "zh": "发生的事情是我从普鲁迪斯美食与美酒学院毕业并决定"
+    },
+    {
+      "start": 135.32,
+      "end": 140.68,
+      "en": "to send my CV to all the 3 Michelin Star restaurants that I could find at that moment in",
+      "zh": "将我的简历发送给我当时能找到的所有 3 家米其林星级餐厅"
+    },
+    {
+      "start": 140.68,
+      "end": 141.68,
+      "en": "the Michelin Guide.",
+      "zh": "米其林指南。"
+    },
+    {
+      "start": 141.68,
+      "end": 143.68,
+      "en": "So you aimed high from the off.",
+      "zh": "所以你从一开始就有很高的目标。"
+    },
+    {
+      "start": 143.68,
+      "end": 147.88,
+      "en": "I am type that the only thing that they could say was no and what would I lose? I",
+      "zh": "我认为他们唯一能说的就是“不”，我会失去什么？我"
+    },
+    {
+      "start": 147.88,
+      "end": 153.72,
+      "en": "received a call from shift pool roads to say when can you start? Wow and this",
+      "zh": "接到换班池道路的电话，询问什么时候可以开始？哇还有这个"
+    },
+    {
+      "start": 153.72,
+      "end": 156.16,
+      "en": "sort of just catapulted my career.",
+      "zh": "有点让我的职业生涯一飞冲天。"
+    },
+    {
+      "start": 156.16,
+      "end": 161.16,
+      "en": "Chantel sent her CV to the world's top restaurants. CV is short for",
+      "zh": "Chantel 将她的简历发送给了世界顶级餐厅。简历是缩写"
+    },
+    {
+      "start": 161.16,
+      "end": 166,
+      "en": "curriculum for Tay, a document listing someone's education, qualifications",
+      "zh": "Tay 的课程，列出某人的教育、资格的文件"
+    },
+    {
+      "start": 166,
+      "end": 169.86,
+      "en": "and work experience, which they write when looking for a job.",
+      "zh": "和工作经验，他们在找工作时写下。"
+    },
+    {
+      "start": 169.86,
+      "end": 172.5,
+      "en": "In American English, it's called a resume.",
+      "zh": "在美式英语中，它被称为简历。"
+    },
+    {
+      "start": 172.5,
+      "end": 176.5,
+      "en": "Chantal applied to only Michelin start winning restaurants.",
+      "zh": "尚塔尔仅适用于米其林开始获奖的餐厅。"
+    },
+    {
+      "start": 176.5,
+      "end": 179.7,
+      "en": "She aimed high, meaning she was ambitious.",
+      "zh": "她的目标很高，这意味着她雄心勃勃。"
+    },
+    {
+      "start": 179.7,
+      "end": 183.1,
+      "en": "Chantal says, the worst they could do is say no.",
+      "zh": "尚塔尔说，他们能做的最糟糕的事情就是拒绝。"
+    },
+    {
+      "start": 183.1,
+      "end": 187.52,
+      "en": "A phrase which means you shouldn't be afraid of trying to do something because the worst",
+      "zh": "这句话的意思是你不应该害怕尝试做某事，因为最糟糕的情况"
+    },
+    {
+      "start": 187.52,
+      "end": 189.68,
+      "en": "outcome is being rejected.",
+      "zh": "结果被拒绝。"
+    },
+    {
+      "start": 189.68,
+      "end": 192.88,
+      "en": "Luckily for Chantel, the answer was yes.",
+      "zh": "幸运的是，尚特尔的答案是肯定的。"
+    },
+    {
+      "start": 192.88,
+      "end": 198.68,
+      "en": "And learning her trade in a top London restaurant catapulted, meaning accelerated her career.",
+      "zh": "在伦敦一家顶级餐厅学习的经历让她的事业一飞冲天，这意味着她的职业生涯加速了。"
+    },
+    {
+      "start": 198.68,
+      "end": 204,
+      "en": "At the age of 26, Chantelv left London and returned home to open her own restaurant,",
+      "zh": "26岁时，Chantelv离开伦敦回国开设了自己的餐厅，"
+    },
+    {
+      "start": 204,
+      "end": 205.36,
+      "en": "Mosaic, near Pretoria",
+      "zh": "马赛克，比勒陀利亚附近"
+    },
+    {
+      "start": 205.36,
+      "end": 211.48,
+      "en": "in South Africa. She'd been inspired by botanical cuisine, the use of edible flowers",
+      "zh": "在南非。她的灵感来自植物美食和食用花卉的使用"
+    },
+    {
+      "start": 211.48,
+      "end": 217.2,
+      "en": "and herbs to decorate and flavour food. Here, Chantal tells more to BBC World Service",
+      "zh": "和香草来装饰和调味食物。在此，尚塔尔向 BBC World Service 讲述了更多信息"
+    },
+    {
+      "start": 217.2,
+      "end": 219.4,
+      "en": "program The Food Chain.",
+      "zh": "节目《食物链》。"
+    },
+    {
+      "start": 219.4,
+      "end": 224.8,
+      "en": "When I opened Mosaic in South Africa, I knew I wanted something entirely different in",
+      "zh": "当我在南非开设 Mosaic 时，我知道我想要一些完全不同的东西"
+    },
+    {
+      "start": 224.8,
+      "end": 230,
+      "en": "something which diners had not seen. I wanted to have my own signature and to",
+      "zh": "食客们从未见过的东西。我想要有自己的签名并"
+    },
+    {
+      "start": 230,
+      "end": 235.12,
+      "en": "stand out and I think especially for botanical cuisine in South Africa, it was",
+      "zh": "脱颖而出，我认为特别是对于南非的植物美食来说，它是"
+    },
+    {
+      "start": 235.12,
+      "end": 237.36,
+      "en": "very much unknown.",
+      "zh": "非常不为人知。"
+    },
+    {
+      "start": 237.36,
+      "end": 242.48,
+      "en": "Shantal developed her own signature. A signature item is something that is",
+      "zh": "尚塔尔开发了自己的签名。签名项目是这样的东西"
+    },
+    {
+      "start": 242.48,
+      "end": 245.94,
+      "en": "typical of or strongly associated with a particular",
+      "zh": "典型的或与特定的密切相关"
+    },
+    {
+      "start": 245.94,
+      "end": 247.96,
+      "en": "person or place.",
+      "zh": "人或地方。"
+    },
+    {
+      "start": 247.96,
+      "end": 251.68,
+      "en": "For example, whiskey is Scotland's signature drink.",
+      "zh": "例如，威士忌是苏格兰的标志性饮料。"
+    },
+    {
+      "start": 251.68,
+      "end": 255.36,
+      "en": "Chantal's signature is cooking botanical food.",
+      "zh": "尚塔尔的招牌是烹饪植物食品。"
+    },
+    {
+      "start": 255.36,
+      "end": 260.48,
+      "en": "Chantal's mosaic restaurant is currently at the Château, Détenier in Northern France,",
+      "zh": "Chantal的马赛克餐厅目前位于法国北部Détenier城堡，"
+    },
+    {
+      "start": 260.48,
+      "end": 264.44,
+      "en": "where it's listed among the top 200 restaurants in the world.",
+      "zh": "它被列为世界前 200 家餐厅之一。"
+    },
+    {
+      "start": 264.44,
+      "end": 269.68,
+      "en": "And in 2017, she won the title Best Female Chef in the World.",
+      "zh": "2017年，她获得了世界最佳女厨师称号。"
+    },
+    {
+      "start": 269.68,
+      "end": 272.88,
+      "en": "These achievements have helped Chantel stand out,",
+      "zh": "这些成就帮助尚特尔脱颖而出，"
+    },
+    {
+      "start": 272.88,
+      "end": 276.16,
+      "en": "to be more noticeable and better than other chefs.",
+      "zh": "比其他厨师更引人注目、更出色。"
+    },
+    {
+      "start": 276.16,
+      "end": 280.44,
+      "en": "Chantel is still waiting, but surely it's only a matter of time",
+      "zh": "尚特尔仍在等待，但这肯定只是时间问题"
+    },
+    {
+      "start": 280.44,
+      "end": 283.68,
+      "en": "until she wins those coveted Michelin stars.",
+      "zh": "直到她赢得了那些令人垂涎的米其林星星。"
+    },
+    {
+      "start": 283.68,
+      "end": 287.24,
+      "en": "Speaking of which, what was the answer to your question, Becca?",
+      "zh": "说到这里，贝卡，你的问题的答案是什么？"
+    },
+    {
+      "start": 287.24,
+      "end": 292.88,
+      "en": "Ah, yes, I asked you earlier, who is the winner of the most Michelin stars ever?",
+      "zh": "啊，对了，我刚才问过你，谁是有史以来获得最多米其林星的人？"
+    },
+    {
+      "start": 292.88,
+      "end": 297.28,
+      "en": "I said that it was the Italian chef and Rico Bartolini.",
+      "zh": "我说是意大利厨师Rico Bartolini。"
+    },
+    {
+      "start": 297.28,
+      "end": 300.28,
+      "en": "But unfortunately, it was incorrect.",
+      "zh": "但不幸的是，这是错误的。"
+    },
+    {
+      "start": 300.28,
+      "end": 301.48,
+      "en": "Ah, no.",
+      "zh": "啊，不。"
+    },
+    {
+      "start": 301.48,
+      "end": 303.2,
+      "en": "The right answer is B.",
+      "zh": "正确答案是B。"
+    },
+    {
+      "start": 303.2,
+      "end": 308.56,
+      "en": "Joelle Rubishon, our French chef with 31 stars, the most decorated",
+      "zh": "Joelle Rubishon，我们的法国厨师，拥有 31 颗星，是装饰最多的厨师"
+    },
+    {
+      "start": 308.56,
+      "end": 315.16,
+      "en": "chef in history. Okay, let's recap the vocabulary we've learned, starting with curriculum",
+      "zh": "历史上的厨师。好的，让我们回顾一下我们学过的词汇，从课程开始"
+    },
+    {
+      "start": 315.16,
+      "end": 322.16,
+      "en": "vitae, CV, or resume in American English. A document outlining someone's education,",
+      "zh": "vitae、CV 或美式英语简历。概述某人教育程度的文件，"
+    },
+    {
+      "start": 322.16,
+      "end": 325.42,
+      "en": "qualifications, and work experience, which they prepare when",
+      "zh": "他们准备的资格和工作经验"
+    },
+    {
+      "start": 325.42,
+      "end": 326.96,
+      "en": "looking for a job.",
+      "zh": "正在找工作。"
+    },
+    {
+      "start": 326.96,
+      "end": 331.08,
+      "en": "To aim high means to be ambitious and set high goals.",
+      "zh": "志存高远意味着要有雄心壮志并设定远大的目标。"
+    },
+    {
+      "start": 331.08,
+      "end": 336.02,
+      "en": "The phrase, the worst they can do is say no, means, don't be afraid of trying to do",
+      "zh": "这句话，他们能做的最糟糕的事情就是说不，意思是，不要害怕尝试去做"
+    },
+    {
+      "start": 336.02,
+      "end": 338.32,
+      "en": "something for the fear of rejection.",
+      "zh": "有些东西是因为害怕被拒绝。"
+    },
+    {
+      "start": 338.32,
+      "end": 342.8,
+      "en": "If something is catapulted, it's suddenly accelerated or launched forward.",
+      "zh": "如果某物被弹射，它会突然加速或向前发射。"
+    },
+    {
+      "start": 342.8,
+      "end": 347.12,
+      "en": "A signature item is something that a person or place is known for.",
+      "zh": "签名项目是一个人或一个地方为人所知的东西。"
+    },
+    {
+      "start": 347.12,
+      "end": 353.4,
+      "en": "And finally, to stand out means to be more noticeable or better than other similar things.",
+      "zh": "最后，脱颖而出意味着比其他类似的事物更引人注目或更好。"
+    },
+    {
+      "start": 353.4,
+      "end": 355.48,
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟时间又到了。"
+    },
+    {
+      "start": 355.48,
+      "end": 359.96,
+      "en": "If you enjoyed this episode, you'll find a quiz and worksheet to practice the vocabulary",
+      "zh": "如果您喜欢本集，您会找到一个测验和工作表来练习词汇"
+    },
+    {
+      "start": 359.96,
+      "end": 363.92,
+      "en": "we've learnt on our website, BBCLearningEnglish.com.",
+      "zh": "我们在我们的网站 BBCLearningEnglish.com 上学习。"
+    },
+    {
+      "start": 363.92,
+      "end": 366,
+      "en": "See you again soon, but for now,",
+      "zh": "很快就会再见到你，但现在，"
+    },
+    {
+      "start": 366,
+      "end": 367,
+      "en": "it's goodbye.",
+      "zh": "再见了。"
+    },
+    {
+      "start": 367,
+      "end": 368,
+      "en": "Goodbye!",
+      "zh": "再见！"
+    }
+  ]
+}

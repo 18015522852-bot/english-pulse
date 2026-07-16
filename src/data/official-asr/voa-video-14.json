@@ -1,0 +1,414 @@
+{
+  "sourceId": "voa-video-14",
+  "duration": 300.0715,
+  "captions": [
+    {
+      "start": 0,
+      "end": 18,
+      "en": "Hi there.",
+      "zh": "你好。"
+    },
+    {
+      "start": 18,
+      "end": 22.5,
+      "en": "In Washington, D.C., people do many things in the evening.",
+      "zh": "在华盛顿特区，人们在晚上做很多事情。"
+    },
+    {
+      "start": 22.5,
+      "end": 24.6,
+      "en": "They go listen to music.",
+      "zh": "他们去听音乐。"
+    },
+    {
+      "start": 24.6,
+      "end": 27.84,
+      "en": "They eat at a restaurant. They go to the theater.",
+      "zh": "他们在餐厅吃饭。他们去剧院。"
+    },
+    {
+      "start": 28.4,
+      "end": 35.04,
+      "en": "Tonight, I am going to the theater with my friends, but I don't know what clothes to wear.",
+      "zh": "今晚，我要和朋友一起去剧院，但我不知道穿什么衣服。"
+    },
+    {
+      "start": 36,
+      "end": 44.72,
+      "en": "Maybe this magazine can help. Her clothes are beautiful. I really want a friend like her to help me.",
+      "zh": "也许这本杂志可以提供帮助。她的衣服很漂亮。我真的想要一个像她这样的朋友来帮助我。"
+    },
+    {
+      "start": 44.72,
+      "end": 45.08,
+      "en": "Who are you. I really want a friend like her to help me.",
+      "zh": "你是谁。我真的很想要一个像她这样的朋友来帮助我。"
+    },
+    {
+      "start": 47.36,
+      "end": 49.2,
+      "en": "Who are you?",
+      "zh": "你是谁？"
+    },
+    {
+      "start": 49.2,
+      "end": 51.16,
+      "en": "I am Jeannie.",
+      "zh": "我是珍妮。"
+    },
+    {
+      "start": 52.24,
+      "end": 53.76,
+      "en": "You want help?",
+      "zh": "你需要帮助吗？"
+    },
+    {
+      "start": 53.76,
+      "end": 58.68,
+      "en": "I am here to help you find the right clothes.",
+      "zh": "我来这里是为了帮你找到合适的衣服。"
+    },
+    {
+      "start": 58.68,
+      "end": 60,
+      "en": "Awesome.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 60,
+      "end": 62.56,
+      "en": "How about jeans and a t-shirt?",
+      "zh": "牛仔裤和 T 恤怎么样？"
+    },
+    {
+      "start": 62.56,
+      "end": 64,
+      "en": "No.",
+      "zh": "不。"
+    },
+    {
+      "start": 64,
+      "end": 67.68,
+      "en": "Jeannie's and a t-shirt are too casual.",
+      "zh": "珍妮的和 T 恤太休闲了。"
+    },
+    {
+      "start": 67.68,
+      "end": 70.64,
+      "en": "How about something more formal?",
+      "zh": "来点正式一点的怎么样？"
+    },
+    {
+      "start": 70.64,
+      "end": 71.48,
+      "en": "Sure.",
+      "zh": "当然。"
+    },
+    {
+      "start": 75.48,
+      "end": 79.44,
+      "en": "Wow, Jeannie, this dress is beautiful,",
+      "zh": "哇，珍妮，这件衣服很漂亮漂亮，"
+    },
+    {
+      "start": 80.44,
+      "end": 82.6,
+      "en": "but it's not the right size.",
+      "zh": "但是尺寸不合适。"
+    },
+    {
+      "start": 82.6,
+      "end": 84.84,
+      "en": "It's too small.",
+      "zh": "太小了。"
+    },
+    {
+      "start": 84.84,
+      "end": 87.24,
+      "en": "Yes, it is too small",
+      "zh": "是的，太小"
+    },
+    {
+      "start": 87.84,
+      "end": 90.64,
+      "en": "But green looks great on you",
+      "zh": "但是绿色穿在你身上很好看"
+    },
+    {
+      "start": 91.32,
+      "end": 96.36,
+      "en": "Thanks take off the green dress. Let's try a",
+      "zh": "谢谢脱掉绿色裙子。我们来试试"
+    },
+    {
+      "start": 96.92,
+      "end": 99.76,
+      "en": "green shirt and a skirt",
+      "zh": "绿色衬衫和裙子"
+    },
+    {
+      "start": 100.6,
+      "end": 102.08,
+      "en": "listen",
+      "zh": "听"
+    },
+    {
+      "start": 102.08,
+      "end": 104.92,
+      "en": "How about jeans and a t-shirt?",
+      "zh": "牛仔裤和T恤怎么样？"
+    },
+    {
+      "start": 104.92,
+      "end": 107,
+      "en": "Speak. Listen. How about genes and a t-shirt?",
+      "zh": "说。听。基因和 T 恤怎么样？"
+    },
+    {
+      "start": 107,
+      "end": 115,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 115,
+      "end": 116,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 117,
+      "end": 120,
+      "en": "Let's try a green shirt and a skirt.",
+      "zh": "让我们试试绿色衬衫和裙子。"
+    },
+    {
+      "start": 122,
+      "end": 123.31,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 123.31,
+      "end": 143,
+      "en": "Oh, Genie, this green shirt is too large and this orange skirt is too orange.",
+      "zh": "哦，精灵，这件绿色衬衫太大了，这条橙色裙子太橙色了。"
+    },
+    {
+      "start": 143,
+      "end": 149.92,
+      "en": "Yes, the right size for you is medium. Let's try again.",
+      "zh": "是的，适合您的尺码是中号。我们再试一次。"
+    },
+    {
+      "start": 154.32,
+      "end": 162.48,
+      "en": "Oh, I don't like this outfit. No, that does not match nothing.",
+      "zh": "哦，我不喜欢这身衣服。不，那不匹配任何东西。"
+    },
+    {
+      "start": 162.48,
+      "end": 167.1,
+      "en": "These clothes are formal, a suit jacket. It's not match. Nothing.",
+      "zh": "这些衣服很正式，是西装外套。这不匹配。没什么。"
+    },
+    {
+      "start": 171.48,
+      "end": 172.68,
+      "en": "These clothes are formal, a suit jacket, a dress shirt, and a tie.",
+      "zh": "这些衣服很正式，一件西装外套，一件正装衬衫，还有一条领带。"
+    },
+    {
+      "start": 172.68,
+      "end": 174.36,
+      "en": "They look great.",
+      "zh": "它们看起来很棒。"
+    },
+    {
+      "start": 174.36,
+      "end": 178.32,
+      "en": "Those clothes look great for a man.",
+      "zh": "这些衣服很适合男士。"
+    },
+    {
+      "start": 178.32,
+      "end": 181.46,
+      "en": "Something is wrong.",
+      "zh": "有些不对劲。"
+    },
+    {
+      "start": 181.46,
+      "end": 182.46,
+      "en": "Let me see.",
+      "zh": "让我看看。"
+    },
+    {
+      "start": 185.04,
+      "end": 187.04,
+      "en": "There, now try.",
+      "zh": "好了，现在试试。"
+    },
+    {
+      "start": 191.52,
+      "end": 197.12,
+      "en": "Oh, thanks. Now these clothes look great on you. They do.",
+      "zh": "哦，谢谢。现在这些衣服你穿起来很好看。确实如此。"
+    },
+    {
+      "start": 198.32,
+      "end": 201.84,
+      "en": "Um, Jeannie, can you put on a gold belt?",
+      "zh": "嗯，珍妮，你能系上金腰带吗？"
+    },
+    {
+      "start": 203.12,
+      "end": 208.6,
+      "en": "Sure. That looks great. Can you put on a gold belt? Sure. That looks great.",
+      "zh": "当然。看起来很棒。可以戴金腰带吗？当然。看起来很棒。"
+    },
+    {
+      "start": 208.6,
+      "end": 211.48,
+      "en": "Can you put on a jacket?",
+      "zh": "你能穿上夹克吗？"
+    },
+    {
+      "start": 211.48,
+      "end": 214.24,
+      "en": "Why not?",
+      "zh": "为什么不呢？"
+    },
+    {
+      "start": 214.24,
+      "end": 216.76,
+      "en": "I love the jacket.",
+      "zh": "我喜欢这件夹克。"
+    },
+    {
+      "start": 216.76,
+      "end": 218.96,
+      "en": "How about a hat?",
+      "zh": "戴一顶帽子怎么样？"
+    },
+    {
+      "start": 218.96,
+      "end": 220.72,
+      "en": "Why not?",
+      "zh": "为什么不呢？"
+    },
+    {
+      "start": 220.72,
+      "end": 222.72,
+      "en": "Listen.",
+      "zh": "听着。"
+    },
+    {
+      "start": 222.72,
+      "end": 226,
+      "en": "I don't like this outfit.",
+      "zh": "我不喜欢这身衣服。"
+    },
+    {
+      "start": 227,
+      "end": 231,
+      "en": "Speak.",
+      "zh": "说。"
+    },
+    {
+      "start": 235,
+      "end": 242,
+      "en": "Listen. These clothes look great on you.",
+      "zh": "听着。这些衣服穿在你身上很好看。"
+    },
+    {
+      "start": 242,
+      "end": 257.5,
+      "en": "Speak.",
+      "zh": "说话。"
+    },
+    {
+      "start": 257.5,
+      "end": 262.64,
+      "en": "Take off the hat.",
+      "zh": "把帽子摘下来。"
+    },
+    {
+      "start": 262.64,
+      "end": 264,
+      "en": "That's better.",
+      "zh": "这样更好。"
+    },
+    {
+      "start": 264,
+      "end": 267,
+      "en": "Genie, these clothes look and feel great.",
+      "zh": "精灵，这些衣服看起来很棒，感觉也很棒。"
+    },
+    {
+      "start": 267,
+      "end": 269,
+      "en": "Let's go to the theater.",
+      "zh": "我们去剧院吧。"
+    },
+    {
+      "start": 269,
+      "end": 270,
+      "en": "Sorry, Anna.",
+      "zh": "对不起，安娜。"
+    },
+    {
+      "start": 270,
+      "end": 273,
+      "en": "I have to help other friends.",
+      "zh": "我得帮助其他朋友。"
+    },
+    {
+      "start": 273,
+      "end": 276,
+      "en": "Go to the magazine if you want me to help again.",
+      "zh": "如果你想让我再次帮忙，就去杂志社。"
+    },
+    {
+      "start": 276,
+      "end": 278,
+      "en": "Thanks, Genie.",
+      "zh": "谢谢，精灵。"
+    },
+    {
+      "start": 278,
+      "end": 279,
+      "en": "Sure thing.",
+      "zh": "当然东西。"
+    },
+    {
+      "start": 279,
+      "end": 280,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 280,
+      "end": 283,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 283,
+      "end": 289.6,
+      "en": "There are many places in DC to go for a great evening out.",
+      "zh": "华盛顿有很多地方可以度过一个美好的夜晚。"
+    },
+    {
+      "start": 289.6,
+      "end": 294.88,
+      "en": "And it's nice to have a friend to help me look my best.",
+      "zh": "很高兴有一个朋友帮助我看起来最好。"
+    },
+    {
+      "start": 294.88,
+      "end": 296.48,
+      "en": "Until next time, bye!",
+      "zh": "下次再见！"
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "sourceId": "bbc-podcast-17",
+  "duration": 375.2276875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 7.76,
+      "end": 11.56,
+      "en": "Hello, this is 6 Minute English from BBC Learning English.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。"
+    },
+    {
+      "start": 11.56,
+      "end": 12.56,
+      "en": "I'm Phil.",
+      "zh": "我是菲尔。"
+    },
+    {
+      "start": 12.56,
+      "end": 13.84,
+      "en": "And I'm Baka.",
+      "zh": "我是巴卡。"
+    },
+    {
+      "start": 13.84,
+      "end": 16.8,
+      "en": "6 Minute English listeners are truly global,",
+      "zh": "6分钟英语听众真正是全球化的，"
+    },
+    {
+      "start": 16.8,
+      "end": 18.6,
+      "en": "coming from all over the world,",
+      "zh": "来自世界各地，"
+    },
+    {
+      "start": 18.6,
+      "end": 20.96,
+      "en": "including some of the coldest countries on earth.",
+      "zh": "包括地球上一些最冷的国家。"
+    },
+    {
+      "start": 20.96,
+      "end": 22.4,
+      "en": "Places like Finland,",
+      "zh": "像芬兰这样的地方，"
+    },
+    {
+      "start": 22.4,
+      "end": 28.32,
+      "en": "where winter temperatures drop to minus 20 degrees Celsius. Are you good at dealing with the cold fill?",
+      "zh": "冬季气温降至-20 摄氏度。你擅长处理冷填充吗？"
+    },
+    {
+      "start": 28.32,
+      "end": 32.96,
+      "en": "I'm not sure, but I don't know that I don't like it. What about you, Becca?",
+      "zh": "我不确定，但我不知道我不喜欢它。你呢，贝卡？"
+    },
+    {
+      "start": 32.96,
+      "end": 38.28,
+      "en": "Well, I'd rather be too hot and cool down than too cold and try to warm up.",
+      "zh": "好吧，我宁愿太热然后冷静下来，也不愿太冷然后尝试热身。"
+    },
+    {
+      "start": 38.28,
+      "end": 44.92,
+      "en": "Yes, me too. Here in the UK, it never gets as cold as Finland, but it's not unusual",
+      "zh": "是的，我也是。在英国，天气永远不会像芬兰那么冷，但这并不罕见"
+    },
+    {
+      "start": 44.92,
+      "end": 46,
+      "en": "to see some people",
+      "zh": "去见一些人"
+    },
+    {
+      "start": 46,
+      "end": 50.44,
+      "en": "dressed in t-shirts while others are wrapped up in warm clothes.",
+      "zh": "一些人穿着T恤，而另一些人则裹着保暖的衣服。"
+    },
+    {
+      "start": 50.44,
+      "end": 53.36,
+      "en": "Why do people feel the cold so differently?",
+      "zh": "为什么人们对寒冷的感觉如此不同？"
+    },
+    {
+      "start": 53.36,
+      "end": 57.64,
+      "en": "That's what we'll be discussing in this episode, as well as learning some useful new",
+      "zh": "这就是我们将在本集中讨论的内容，以及学习一些有用的新知识"
+    },
+    {
+      "start": 57.64,
+      "end": 59.2,
+      "en": "words and phrases.",
+      "zh": "单词和短语。"
+    },
+    {
+      "start": 59.2,
+      "end": 64.16,
+      "en": "And as always, you'll find all the vocabulary from this episode plus a quiz and worksheet",
+      "zh": "与往常一样，您将找到本集中的所有词汇以及测验和工作表"
+    },
+    {
+      "start": 64.16,
+      "end": 70.8,
+      "en": "on our website, BBCLearningEnglish.com. But now I have a question for you, Becker. According to the Guinness Book",
+      "zh": "在我们的网站 BBCLearningEnglish.com 上。但现在我有一个问题要问你，贝克尔。根据吉尼斯纪录"
+    },
+    {
+      "start": 70.8,
+      "end": 78.72,
+      "en": "of World Records, the lowest temperature ever recorded was a very cold minus 89 degrees Celsius,",
+      "zh": "世界纪录中，有记录以来的最低气温是零下89摄氏度，非常寒冷，"
+    },
+    {
+      "start": 78.72,
+      "end": 86.56,
+      "en": "but where? Was it A, the Arctic? B, Antarctica? Or C, the top of Mount Everest?",
+      "zh": "但在哪里呢？是A，北极吗？ B、南极洲？或者C，珠穆朗玛峰的山顶？"
+    },
+    {
+      "start": 88.08,
+      "end": 91.84,
+      "en": "I'm going to guess B, Antarctica.",
+      "zh": "我猜B，南极洲。"
+    },
+    {
+      "start": 91.84,
+      "end": 95.04,
+      "en": "Okay, well, we'll find out the answer at the end of the program.",
+      "zh": "好吧，我们会在节目最后找到答案。"
+    },
+    {
+      "start": 95.6,
+      "end": 102.32,
+      "en": "Our experience of cold depends on many things, including our genes, culture and place of birth,",
+      "zh": "我们对寒冷的体验取决于很多因素，包括我们的基因、文化和出生地，"
+    },
+    {
+      "start": 102.88,
+      "end": 108.08,
+      "en": "but perhaps the most obvious thing is the clothes we wear.",
+      "zh": "但也许最明显的是我们穿的衣服。"
+    },
+    {
+      "start": 108.08,
+      "end": 115,
+      "en": "Professor Gannin Sartran lives on the icy islanders's fallboard 800 miles inside the Arctic",
+      "zh": "Gannin Sartran 教授住在北极内 800 英里的冰冷岛民的键盘上"
+    },
+    {
+      "start": 115,
+      "end": 121.6,
+      "en": "Circle. Here she advises presenter Caroline Steele on how to dress against the cold for",
+      "zh": "圆圈。在这里，她向主持人卡罗琳·斯蒂尔建议如何穿着以抵御寒冷"
+    },
+    {
+      "start": 121.6,
+      "end": 125.36,
+      "en": "BBC World Service program crowd science.",
+      "zh": "BBC 世界服务节目人群科学。"
+    },
+    {
+      "start": 125.36,
+      "end": 129.04,
+      "en": "So what should we consider when choosing our clothes?",
+      "zh": "那么我们在选择衣服的时候应该考虑什么呢？"
+    },
+    {
+      "start": 129.04,
+      "end": 135.64,
+      "en": "First or foremost, I would say that perhaps the gender differs.",
+      "zh": "首先，我想说的是，也许性别不同。"
+    },
+    {
+      "start": 135.64,
+      "end": 139.52,
+      "en": "So may it often are more tolerant perhaps than females.",
+      "zh": "因此，它可能比雌性更宽容。"
+    },
+    {
+      "start": 139.52,
+      "end": 141.56,
+      "en": "Then it's of course what you use to.",
+      "zh": "那么这当然是你所习惯的。"
+    },
+    {
+      "start": 141.56,
+      "end": 145.12,
+      "en": "Are you used to dealing with the cold? Are you not?\"",
+      "zh": "你习惯应对寒冷吗？你不是吗？”"
+    },
+    {
+      "start": 145.12,
+      "end": 150.16,
+      "en": "Ghenheald says that first and foremost, men and women filled the cold differently.",
+      "zh": "格恩希尔德说，首先，男性和女性应对寒冷的方式不同。"
+    },
+    {
+      "start": 150.72,
+      "end": 156,
+      "en": "She uses the phrase first and foremost to mean more than anything else. She wants to",
+      "zh": "她首先使用这个短语的意义比其他任何东西都重要。她想要"
+    },
+    {
+      "start": 156,
+      "end": 161.84,
+      "en": "emphasise that something, in this case someone's gender, is the most important thing to consider.",
+      "zh": "强调某件事，在这种情况下某人的性别，是需要考虑的最重要的事情。"
+    },
+    {
+      "start": 161.84,
+      "end": 165.36,
+      "en": "There is some debate about whether men or women are more",
+      "zh": "关于男性和女性哪个更重要存在一些争论"
+    },
+    {
+      "start": 165.36,
+      "end": 170.76,
+      "en": "tolerant of the cold. Being tolerant of something means being able to endure it",
+      "zh": "耐寒冷。容忍某事意味着能够忍受它"
+    },
+    {
+      "start": 170.76,
+      "end": 175.84,
+      "en": "without getting hurt. Another important factor is whether you are used to the",
+      "zh": "不会受伤。另一个重要因素是你是否习惯"
+    },
+    {
+      "start": 175.84,
+      "end": 181,
+      "en": "cold. If being in cold environments is something you're familiar with. It might",
+      "zh": "寒冷的。如果您熟悉寒冷的环境。可能会"
+    },
+    {
+      "start": 181,
+      "end": 186.04,
+      "en": "sound obvious that someone born in Arctic, fall bad would feel less cold than",
+      "zh": "听起来很明显，出生在北极的人，摔倒后会感觉不那么冷"
+    },
+    {
+      "start": 186.04,
+      "end": 190.28,
+      "en": "some on-boarding Brazil, but apart from environmental factors.",
+      "zh": "一些人加入了巴西，但除了环境因素。"
+    },
+    {
+      "start": 190.28,
+      "end": 195.2,
+      "en": "Are there actual physical differences that allow people to cope better with the cold?",
+      "zh": "是否存在实际的身体差异可以让人们更好地应对寒冷？"
+    },
+    {
+      "start": 195.2,
+      "end": 200.9,
+      "en": "Dr. Cara Okobok studies reindeer herders in Northern Finland, people who live in cold",
+      "zh": "卡拉·奥科博克博士研究芬兰北部的驯鹿牧民，他们生活在寒冷的环境中"
+    },
+    {
+      "start": 200.9,
+      "end": 204.08,
+      "en": "temperatures every day and have done for centuries.",
+      "zh": "每天都有温度，几个世纪以来一直如此。"
+    },
+    {
+      "start": 204.08,
+      "end": 210.44,
+      "en": "She measures their reaction to extreme cold and compares it to ordinary fins from warmer parts of the country.",
+      "zh": "她测量了它们对极端寒冷的反应，并将其与来自该国较温暖地区的普通鳍进行了比较。"
+    },
+    {
+      "start": 210.44,
+      "end": 217.08,
+      "en": "Here, Cara shares her findings with Caroline Still from BBC World Services Crowdscience.",
+      "zh": "在此，Cara 与 BBC World Services Crowdscience 的 Caroline Still 分享了她的发现。"
+    },
+    {
+      "start": 217.08,
+      "end": 222.8,
+      "en": "Ok, and my guess is, the reindeer herd is Dale Batter in the cold?",
+      "zh": "好吧，我的猜测是，驯鹿群是寒冷中的戴尔·巴特？"
+    },
+    {
+      "start": 222.8,
+      "end": 230.44,
+      "en": "Yes and no! The more data we collect within this area, the more confusing the picture gets.",
+      "zh": "是与否！我们在该领域收集的数据越多，情况就越混乱。"
+    },
+    {
+      "start": 230.44,
+      "end": 236.68,
+      "en": "I can say that subjectively at this point, the reindeer herders at least kind of mentally",
+      "zh": "我可以说，从主观上来说，驯鹿牧民至少在精神上"
+    },
+    {
+      "start": 236.68,
+      "end": 238.72,
+      "en": "handle the cold far better.",
+      "zh": "更好地应对寒冷。"
+    },
+    {
+      "start": 238.72,
+      "end": 241,
+      "en": "They are far less likely to shiver.",
+      "zh": "他们颤抖的可能性要小得多。"
+    },
+    {
+      "start": 241,
+      "end": 245.74,
+      "en": "So do the reindeer herders deal better with the cold?",
+      "zh": "那么驯鹿牧民是否能更好地应对寒冷呢？"
+    },
+    {
+      "start": 245.74,
+      "end": 248.44,
+      "en": "The answer is yes and no.",
+      "zh": "答案是肯定和否定。"
+    },
+    {
+      "start": 248.44,
+      "end": 254.52,
+      "en": "A phrase meaning partly and partly not used when there's no clear answer to a question.",
+      "zh": "当问题没有明确答案时，表示部分和部分不使用的短语。"
+    },
+    {
+      "start": 254.52,
+      "end": 261.2,
+      "en": "However, Cara does say subjectively the herders manage better.",
+      "zh": "然而，卡拉确实主观上说牧民管理得更好。"
+    },
+    {
+      "start": 261.2,
+      "end": 264.04,
+      "en": "They don't feel so cold.",
+      "zh": "他们不觉得那么冷。"
+    },
+    {
+      "start": 264.04,
+      "end": 266.66,
+      "en": "objectively means based on your personal inner",
+      "zh": "客观意味着基于你个人的内心"
+    },
+    {
+      "start": 266.66,
+      "end": 273.68,
+      "en": "experience rather than objective facts. And physically there are differences too.",
+      "zh": "经验而非客观事实。物理上也存在差异。"
+    },
+    {
+      "start": 273.68,
+      "end": 278.96,
+      "en": "Rainier herders are less likely to shiver, hoo hoo hoo, the shaky movement that cold muscles",
+      "zh": "雷尼尔牧民不太可能发抖，呼呼呼，颤抖的动作让肌肉冰冷"
+    },
+    {
+      "start": 278.96,
+      "end": 285.6,
+      "en": "make to try and warm them up. In fact, how we experience the cold is probably a combination of everything",
+      "zh": "尝试让他们热身。事实上，我们感受寒冷的方式可能是多种因素共同作用的结果"
+    },
+    {
+      "start": 285.6,
+      "end": 290.48,
+      "en": "we've discussed, including genetic adaptations passed on from parents to children.",
+      "zh": "我们已经讨论过，包括从父母传给孩子的遗传适应。"
+    },
+    {
+      "start": 291.2,
+      "end": 296.16,
+      "en": "Right, I'm off to find my gloves and willy hat, so why don't you reveal the answer to the question",
+      "zh": "好的，我要去寻找我的手套和威利帽，所以你为什么不透露问题的答案"
+    },
+    {
+      "start": 296.16,
+      "end": 304.24,
+      "en": "Phil? Yes, I asked where the lowest temperature on earth was ever recorded. You said B and",
+      "zh": "菲尔？是的，我问过地球上有记录以来最低温度在哪里。你说B和"
+    },
+    {
+      "start": 304.24,
+      "end": 308.64,
+      "en": "Antarctica and that is the right answer, the lowest temperature ever recorded. You said B, Antarctica, and that is the right answer, the lowest",
+      "zh": "南极洲，这就是正确的答案，有记录以来的最低温度。你说的是B，南极洲，这是正确答案，最低的"
+    },
+    {
+      "start": 308.64,
+      "end": 315.68,
+      "en": "temperature ever recorded on earth was at the Vostok Research Station in Antarctica in 1983.",
+      "zh": "地球上有记录的温度是 1983 年在南极洲东方研究站记录的。"
+    },
+    {
+      "start": 315.68,
+      "end": 321.12,
+      "en": "Let's recap the vocabulary we've learnt, starting with the phrase first and foremost,",
+      "zh": "让我们回顾一下我们学过的词汇，首先从短语开始，"
+    },
+    {
+      "start": 321.12,
+      "end": 329.56,
+      "en": "meaning more than anything else. A person who is tolerant of something is able to endure it without being hurt.",
+      "zh": "意义比什么都重要。一个能忍耐某事的人，能够忍受它而不会受到伤害。"
+    },
+    {
+      "start": 329.56,
+      "end": 333.12,
+      "en": "If you're used to something, you're familiar with it.",
+      "zh": "如果你习惯了某件事，你就会熟悉它。"
+    },
+    {
+      "start": 333.12,
+      "end": 339.16,
+      "en": "The idiom, yes and no, means partly and partly not, and is used when you can't give a clear",
+      "zh": "习语“是”和“否”的意思是部分和部分不是，当你不能给出明确的答案时使用"
+    },
+    {
+      "start": 339.16,
+      "end": 341.12,
+      "en": "answer to a question.",
+      "zh": "回答一个问题。"
+    },
+    {
+      "start": 341.12,
+      "end": 348,
+      "en": "The adverb subjectively means in a way that's based on your personal experience rather than objective facts.",
+      "zh": "该副词主观地表示基于您的个人经验而不是客观事实。"
+    },
+    {
+      "start": 348,
+      "end": 355,
+      "en": "And finally, a shiver is the shaking movement made by your muscles when you feel cold or afraid.",
+      "zh": "最后，颤抖是当您感到寒冷或害怕时肌肉发出的颤抖运动。"
+    },
+    {
+      "start": 355,
+      "end": 357,
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟时间又到了。"
+    },
+    {
+      "start": 357,
+      "end": 364,
+      "en": "But remember, you'll find a quiz and a worksheet for this episode on our website, BBCLearningEnglish.com.",
+      "zh": "但请记住，您可以在我们的网站 BBCLearningEnglish.com 上找到本集的测验和工作表。"
+    },
+    {
+      "start": 364,
+      "end": 366.56,
+      "en": "See you there soon, but for now it's goodbye.",
+      "zh": "很快再见，但现在是再见了。"
+    },
+    {
+      "start": 366.56,
+      "end": 367.04,
+      "en": "Bye!",
+      "zh": "再见！"
+    }
+  ]
+}

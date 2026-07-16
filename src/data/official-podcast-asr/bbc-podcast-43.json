@@ -1,0 +1,564 @@
+{
+  "sourceId": "bbc-podcast-43",
+  "duration": 373.444375,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.36,
+      "en": "From BBC Learning English.com",
+      "zh": "来自 BBC Learning English.com"
+    },
+    {
+      "start": 8.08,
+      "end": 12.12,
+      "en": "Hello, this is 6 Minute English from BBC Learning English, I'm Neil.",
+      "zh": "您好，这是来自 BBC Learning English.com 的 6 分钟英语，我是尼尔。"
+    },
+    {
+      "start": 12.12,
+      "end": 13.32,
+      "en": "And I'm Georgie.",
+      "zh": "我是乔吉。"
+    },
+    {
+      "start": 13.32,
+      "end": 17.48,
+      "en": "As we get older, many of us notice our sense of hearing getting worse.",
+      "zh": "随着年龄的增长，我们中的许多人注意到我们的听力越来越差。"
+    },
+    {
+      "start": 17.48,
+      "end": 21.6,
+      "en": "Maybe we need to concentrate harder or ask people to speak more loudly.",
+      "zh": "也许我们需要更加集中注意力或要求人们更大声地说话。"
+    },
+    {
+      "start": 21.6,
+      "end": 23.2,
+      "en": "Has that happened to you, Neil?",
+      "zh": "尼尔，你遇到过这种情况吗？"
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "en": "Not really. A while ago,",
+      "zh": "没有。不久前，"
+    },
+    {
+      "start": 25.2,
+      "end": 30.48,
+      "en": "I thought maybe my ears were getting worse, but I had a check-up and everything was fine,",
+      "zh": "我以为我的耳朵可能变得更糟了，但我做了检查，一切都很好，"
+    },
+    {
+      "start": 30.48,
+      "end": 36.56,
+      "en": "thankfully. Oh, that's great. In the UK alone, hearing loss affects 18 million people,",
+      "zh": "谢天谢地。哦，那太好了。仅在英国，听力损失就影响了 1800 万人，"
+    },
+    {
+      "start": 36.56,
+      "end": 41.92,
+      "en": "and that number is increasing. In this program, we'll discover why we lose hearing with age,",
+      "zh": "而且这个数字还在增加。在这个节目中，我们将发现为什么我们会随着年龄的增长而失去听力，"
+    },
+    {
+      "start": 41.92,
+      "end": 45.12,
+      "en": "and as usual, learn some useful new vocabulary.",
+      "zh": "并且像往常一样，学习一些有用的新词汇。"
+    },
+    {
+      "start": 45.12,
+      "end": 49.68,
+      "en": "And you can also find a transcript of this episode on our website, BBCLearningEnglish.com.",
+      "zh": "您还可以在我们的网站 BBCLearningEnglish.com 上找到本集的文字记录。"
+    },
+    {
+      "start": 49.68,
+      "end": 54.36,
+      "en": "But now, listen up, Georgie, because I have a question for you.",
+      "zh": "但是现在，听着，乔吉，因为我有一个问题要问你。"
+    },
+    {
+      "start": 54.36,
+      "end": 59.72,
+      "en": "Did you know that the three smallest bones in the human body, the hammer, the anvil,",
+      "zh": "您知道人体中最小的三块骨头，锤子、铁砧"
+    },
+    {
+      "start": 59.72,
+      "end": 70.32,
+      "en": "and the stirrup, are all located in the ear, but which one of those is the smallest? Is it A, the hammer, B, the anvil, or C, the stirrup bone?",
+      "zh": "和马镫，都位于耳朵中，但是哪一个其中最小的是？是 A，锤子，B，砧座，还是 C，镫骨？"
+    },
+    {
+      "start": 70.32,
+      "end": 74.96,
+      "en": "That one's a difficult one, I'm going to say, the anvil bone.",
+      "zh": "这是一个困难的骨头，我想说，砧骨。"
+    },
+    {
+      "start": 74.96,
+      "end": 78.16,
+      "en": "OK, well, we'll find out the answer later on.",
+      "zh": "好吧，好吧，我们稍后会找到答案。"
+    },
+    {
+      "start": 78.16,
+      "end": 83.04,
+      "en": "To understand why our hearing gets worse with age, it's useful to know a little about",
+      "zh": "要了解为什么我们的听力随着年龄的增长而变差，首先了解一下"
+    },
+    {
+      "start": 83.04,
+      "end": 85.68,
+      "en": "how the ear works in the first place.",
+      "zh": "耳朵的工作原理是很有用的。"
+    },
+    {
+      "start": 85.68,
+      "end": 90.94,
+      "en": "Here's Mr. Nish Metta, an ear nose and throat surgeon at the Royal National EMT Hospital",
+      "zh": "这里是 Nish Metta 先生，他是该医院的一名耳鼻喉外科医生。伦敦皇家国家急救医院"
+    },
+    {
+      "start": 90.94,
+      "end": 96.74,
+      "en": "in London, giving a beginners class to BBC Radio 4 program inside health.",
+      "zh": "，为 BBC 广播 4 节目的健康内部课程开设初学者课程。"
+    },
+    {
+      "start": 96.74,
+      "end": 102.4,
+      "en": "Hearing is an amazing sense, a special sense, and the ear is really the hearing organ,",
+      "zh": "听力是一种令人惊奇的感觉，一种特殊的感觉，而耳朵实际上是听觉器官，"
+    },
+    {
+      "start": 102.4,
+      "end": 105.12,
+      "en": "so the ear is split up into three main parts.",
+      "zh": "所以耳朵分为三个主要部分。"
+    },
+    {
+      "start": 105.12,
+      "end": 108.16,
+      "en": "It's the outer air, the middle air, and the inner air.",
+      "zh": "它是外部空气、中间空气和内部空气。"
+    },
+    {
+      "start": 108.16,
+      "end": 109.64,
+      "en": "The outer air is the bit that you see.",
+      "zh": "外部空气是您看到的那部分。"
+    },
+    {
+      "start": 109.64,
+      "end": 112.52,
+      "en": "So the side of your head, we call that the pinna.",
+      "zh": "所以您头部的一侧，我们称之为耳廓。"
+    },
+    {
+      "start": 112.52,
+      "end": 114.44,
+      "en": "Think of that as the satellite dish.",
+      "zh": "想想"
+    },
+    {
+      "start": 114.44,
+      "end": 116.92,
+      "en": "It collects the sounds and it funnels them in",
+      "zh": "它收集声音并将它们传送到"
+    },
+    {
+      "start": 116.92,
+      "end": 118.6,
+      "en": "towards the sense organ.",
+      "zh": "感觉器官。"
+    },
+    {
+      "start": 118.6,
+      "end": 120.68,
+      "en": "That then gets transmitted to the middle air.",
+      "zh": "然后传输到中层空气。"
+    },
+    {
+      "start": 120.68,
+      "end": 124.12,
+      "en": "The middle air's main job is to amplify those sounds.",
+      "zh": "中层空气的主要工作是放大这些声音。"
+    },
+    {
+      "start": 124.12,
+      "end": 127,
+      "en": "That's done by having an aardrum for which catches it,",
+      "zh": "这是通过有一个鼓膜来捕捉声音来完成的，"
+    },
+    {
+      "start": 127,
+      "end": 131,
+      "en": "and then vibrates sympatically to the vibration of the noise that you heard.",
+      "zh": "然后与你听到的噪音的振动产生共鸣。"
+    },
+    {
+      "start": 131,
+      "end": 134,
+      "en": "And then that's passed on to the three smallest bones in the body,",
+      "zh": "然后传递到三个最小的骨头"
+    },
+    {
+      "start": 134,
+      "end": 136,
+      "en": "the hammer, the anvil and the stirrer.",
+      "zh": "身体里有"
+    },
+    {
+      "start": 136,
+      "end": 140,
+      "en": "The ear is made up of outer, middle and inner parts.",
+      "zh": "锤子、铁砧和搅拌器。"
+    },
+    {
+      "start": 140,
+      "end": 142,
+      "en": "It's one of our sense organs.",
+      "zh": "耳朵由外、中、内三部分组成。"
+    },
+    {
+      "start": 142,
+      "end": 146,
+      "en": "Specific parts of the body, your ears, eyes, tongue, nose, and skin,",
+      "zh": "它是我们的感觉器官之一。"
+    },
+    {
+      "start": 146,
+      "end": 151.12,
+      "en": "which allow you to experience the outside world. The visible part, the outer ear or",
+      "zh": "身体的特定部位，你的耳朵、眼睛、舌头、鼻子和皮肤，"
+    },
+    {
+      "start": 151.12,
+      "end": 156.96,
+      "en": "pinner, acts like a satellite dish, collecting sounds which it funnels into the middle ear.",
+      "zh": "它们可以让你体验外面的世界。可见的部分，即外耳或"
+    },
+    {
+      "start": 156.96,
+      "end": 161.28,
+      "en": "The verb funnel means to move or direct something through a narrow space.",
+      "zh": "pinner，就像一个卫星天线，收集声音并流入中耳。"
+    },
+    {
+      "start": 161.28,
+      "end": 165.76,
+      "en": "Once in the middle ear, the eardrum amplifies the sounds before transmitting them to",
+      "zh": "动词漏斗的意思是通过狭窄的空间移动或引导某物。"
+    },
+    {
+      "start": 165.76,
+      "end": 170.44,
+      "en": "tiny hairs in the inner ear, which then sends electrical signals to the brain.",
+      "zh": "一旦进入中耳，鼓膜就会放大声音，然后将声音传输到"
+    },
+    {
+      "start": 170.44,
+      "end": 175.64,
+      "en": "It's an incredible system, but unfortunately one that can go wrong at any stage.",
+      "zh": "内耳的微小毛发，然后内耳的微小毛发向大脑发送电信号。"
+    },
+    {
+      "start": 175.64,
+      "end": 181.56,
+      "en": "Here, James Gallagher, presenter of BBC Radio 4's Inside Health, asks Nishmetta when",
+      "zh": "这是一个令人难以置信的系统，但不幸的是，它随时都可能出错。"
+    },
+    {
+      "start": 181.56,
+      "end": 182.56,
+      "en": "problems tend to start.",
+      "zh": "在这里，BBC 广播 4 台《健康内部》的主持人詹姆斯·加拉格尔 (James Gallagher) 向 Nishmetta 询问"
+    },
+    {
+      "start": 182.56,
+      "end": 187.04,
+      "en": "We're going to spend a lot of today, niche, thinking about age-related hearing loss.",
+      "zh": "问题往往会在什么时候开始。"
+    },
+    {
+      "start": 187.04,
+      "end": 188.56,
+      "en": "When does that start?",
+      "zh": "今天我们将花很多时间思考与年龄相关的听力损失。"
+    },
+    {
+      "start": 188.56,
+      "end": 192.24,
+      "en": "Where in terror are you hearing starts from around the age of eight?",
+      "zh": "什么时候开始？"
+    },
+    {
+      "start": 192.24,
+      "end": 194.4,
+      "en": "Okay, so we're doomed already.",
+      "zh": "你从八岁左右开始听到的恐惧在哪里？"
+    },
+    {
+      "start": 194.4,
+      "end": 198.4,
+      "en": "We're already on a downward spiral, but we've got a lot of redundancy on the system.",
+      "zh": "好吧，所以我们已经注定了。"
+    },
+    {
+      "start": 198.4,
+      "end": 204.8,
+      "en": "And the speed at which our hearing declines is partly based on the genetics that you're born with,",
+      "zh": "我们已经在下降了。螺旋式，但我们的系统有很多冗余。"
+    },
+    {
+      "start": 204.8,
+      "end": 206.16,
+      "en": "and then partly based on the environment that you're born with and then partly based on",
+      "zh": "我们听力下降的速度部分取决于您与生俱来的遗传学，"
+    },
+    {
+      "start": 206.16,
+      "end": 210.72,
+      "en": "the environment that you're exposed to. So someone who has really strong genetics to protect them",
+      "zh": "部分取决于您出生的环境，然后部分取决于"
+    },
+    {
+      "start": 210.72,
+      "end": 215.36,
+      "en": "from hearing but spends their life on a pneumatic drill may have a much faster decline than someone",
+      "zh": "您所接触的环境。因此，那些拥有强大基因来保护自己"
+    },
+    {
+      "start": 215.36,
+      "end": 219.68,
+      "en": "the other side. You can imagine that your brain is doing so much computation behind the scenes",
+      "zh": "听力但一生都在风钻上度过的人可能会比另一边的人"
+    },
+    {
+      "start": 219.68,
+      "end": 230.64,
+      "en": "just to listen to someone speaking and understand the words that are saying. So once hearing is going, the brain tends to increase its listening effort. And so often it's a very slow",
+      "zh": "衰退得更快。您可以想象您的大脑在幕后进行大量计算"
+    },
+    {
+      "start": 230.64,
+      "end": 234.4,
+      "en": "process for you to realise that you're struggling with hearing.",
+      "zh": "只是为了听某人说话并理解所说的话。因此，一旦听力丧失，大脑就会倾向于增加倾听的努力。通常，"
+    },
+    {
+      "start": 234.4,
+      "end": 239.4,
+      "en": "Where in terror of our hearing starts as young as eight? Where in terror means the damage",
+      "zh": "您要意识到自己正在与听力作斗争，这是一个非常缓慢的过程。"
+    },
+    {
+      "start": 239.4,
+      "end": 247,
+      "en": "that comes from ordinary everyday use. When Nish says this, James exclaims, we're doomed, an informal way of saying",
+      "zh": "我们从八岁起就开始对听力感到恐惧了？恐怖意味着日常使用造成的损害"
+    },
+    {
+      "start": 247,
+      "end": 248.68,
+      "en": "we're destined to fail.",
+      "zh": "。当尼什说这句话时，詹姆斯惊呼道，我们注定要失败，这是一种非正式的说法"
+    },
+    {
+      "start": 248.68,
+      "end": 252,
+      "en": "From the age of eight, our hearing is on a downward spiral,",
+      "zh": "我们注定会失败。"
+    },
+    {
+      "start": 252,
+      "end": 254.4,
+      "en": "a situation which gets worse and worse.",
+      "zh": "从八岁开始，我们的听力就呈螺旋式下降，"
+    },
+    {
+      "start": 254.4,
+      "end": 257.6,
+      "en": "But don't worry just yet, human hearing has evolved",
+      "zh": "情况变得越来越糟。"
+    },
+    {
+      "start": 257.6,
+      "end": 260.2,
+      "en": "with redundancy in the system.",
+      "zh": "但先别担心，人类听力已经进化"
+    },
+    {
+      "start": 260.2,
+      "end": 262.88,
+      "en": "A technical phrase meaning that there are many ways",
+      "zh": "系统中存在冗余。"
+    },
+    {
+      "start": 262.88,
+      "end": 270.8,
+      "en": "to achieve the same outcome so that a backup system can take over if other systems fail. Here, for example, the brain works harder",
+      "zh": "一个技术短语，意思是有很多方法"
+    },
+    {
+      "start": 270.8,
+      "end": 275.92,
+      "en": "to compensate for a weaker sound signal reaching the inner ear. And there are other ways hearing",
+      "zh": "可以实现相同的结果，以便备份系统可以在其他情况下接管。系统失败。例如，在这里，大脑会更加努力地工作"
+    },
+    {
+      "start": 275.92,
+      "end": 282,
+      "en": "loss can be helped as well, including hearing aids, surgery, or even just removing extra earwax,",
+      "zh": "以补偿到达内耳的较弱的声音信号。还有其他方法"
+    },
+    {
+      "start": 282,
+      "end": 288.28,
+      "en": "not a job I would like very much. After that fascinating journey into the world of hearing, I think it's time to reveal",
+      "zh": "可以帮助听力损失，包括助听器、手术，甚至只是去除多余的耳垢，"
+    },
+    {
+      "start": 288.28,
+      "end": 290.64,
+      "en": "the answer to your question, Neil.",
+      "zh": "这不是我非常喜欢的工作。在经历了那段进入听觉世界的迷人旅程之后，我想是时候揭晓"
+    },
+    {
+      "start": 290.64,
+      "end": 296.04,
+      "en": "I asked you which is the smallest bone in the body and they are all in the ear.",
+      "zh": "你的问题的答案了，尼尔。"
+    },
+    {
+      "start": 296.04,
+      "end": 301.64,
+      "en": "Is it A, the hammer, B, the anvil, or C, the stirrup bone?",
+      "zh": "我问你哪块骨头是体内最小的，它们都在耳朵里。"
+    },
+    {
+      "start": 301.64,
+      "end": 304.36,
+      "en": "I said the anvil, didn't I?",
+      "zh": "是 A，锤子，B，砧座，还是 C，马镫骨？"
+    },
+    {
+      "start": 304.36,
+      "end": 309.08,
+      "en": "You did, but I'm afraid you obviously weren't listening in biology class because you",
+      "zh": "我说的是砧座，不是吗？"
+    },
+    {
+      "start": 309.08,
+      "end": 315,
+      "en": "are wrong. It is in fact the stirrup bone. Okay, let's recap the vocabulary we've",
+      "zh": "你做到了，但恐怕你显然没有在生物课上听讲，因为你"
+    },
+    {
+      "start": 315,
+      "end": 320.24,
+      "en": "learned, starting with sense organs. Specific parts of the body like your ears and eyes",
+      "zh": "错了。它实际上是马镫骨。好吧，让我们回顾一下我们学过的词汇，从感觉器官开始。身体的特定部位，如你的耳朵和眼睛"
+    },
+    {
+      "start": 320.24,
+      "end": 323.08,
+      "en": "which allow you to experience the world.",
+      "zh": "可以让你体验世界。"
+    },
+    {
+      "start": 323.08,
+      "end": 326.8,
+      "en": "To funnel means to move or direct something through a narrow space,",
+      "zh": "漏斗意味着通过狭窄的空间移动或引导某物，"
+    },
+    {
+      "start": 326.8,
+      "end": 330.8,
+      "en": "and a funnel, the noun is a cone-shaped tool which does this.",
+      "zh": "漏斗这个名词是一种圆锥形的工具，可以做到这一点。"
+    },
+    {
+      "start": 330.8,
+      "end": 335.4,
+      "en": "Where and tear refers to the damage that comes from using something every day.",
+      "zh": "哪里和撕裂指的是每天使用某物所带来的伤害。"
+    },
+    {
+      "start": 335.4,
+      "end": 340,
+      "en": "If you say, we're doomed, you mean we're going to be defeated or fail.",
+      "zh": "如果你说，我们注定了，你的意思是我们将被击败或失败。"
+    },
+    {
+      "start": 340,
+      "end": 345.12,
+      "en": "And a downward spiral is a situation which continuously gets worse and worse.",
+      "zh": "螺旋式下降是一种不断恶化的情况更糟糕的是。"
+    },
+    {
+      "start": 345.12,
+      "end": 351.04,
+      "en": "And finally, redundancy in the system refers to having more than one way to achieve an objective,",
+      "zh": "最后，系统中的冗余是指有不止一种方法来实现目标，"
+    },
+    {
+      "start": 351.04,
+      "end": 354.36,
+      "en": "so that a backup can take over if other methods fail.",
+      "zh": "以便在其他方法失败时备份可以接管。"
+    },
+    {
+      "start": 354.36,
+      "end": 357.56,
+      "en": "You'll be sad to hear that once again our six minutes are up,",
+      "zh": "听到我们的六分钟时间再次结束，您会很难过，"
+    },
+    {
+      "start": 357.56,
+      "end": 361.56,
+      "en": "but why not head over to our website, BBCLearningEnglish.com,",
+      "zh": "但为什么不前往我们的网站 BBCLearningEnglish.com"
+    },
+    {
+      "start": 361.56,
+      "end": 364.84,
+      "en": "to try the quiz and work sheet for this episode. Goodbye for now.",
+      "zh": "尝试本集的测验和工作表。现在再见了。"
+    },
+    {
+      "start": 364.84,
+      "end": 365.04,
+      "en": "Goodbye. learningenglish.com. To try the quiz and worksheet for this episode. Goodbye for now.",
+      "zh": "再见。 Learningenglish.com。尝试本集的测验和工作表。现在再见了。"
+    },
+    {
+      "start": 365.04,
+      "end": 366.04,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 366.04,
+      "end": 368.08,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 368.08,
+      "end": 371.08,
+      "en": "From BBC LearningEnglish.com",
+      "zh": "来自 BBC LearningEnglish.com"
+    }
+  ]
+}

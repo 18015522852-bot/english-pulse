@@ -1,0 +1,40 @@
+{
+  "target": {
+    "completeVideos": 100,
+    "completePodcasts": 100,
+    "definition": "Each catalog item must reference one distinct complete original recording. A clip or chapter may be offered as an additional exercise but never counted as a separate complete video or podcast."
+  },
+  "acceptanceCriteria": [
+    "Original source URL and immutable source identifier recorded",
+    "Written license or public-domain evidence recorded",
+    "Original English audio verified",
+    "Domestic H.264/AAC or HLS playback copy generated",
+    "English transcript timecodes reviewed",
+    "Chinese translation timecodes reviewed",
+    "English, Chinese, and bilingual subtitle modes tested",
+    "Domestic CDN object URL and cache policy recorded"
+  ],
+  "requiredMinimumByCategory": {
+    "Daily Life": 30,
+    "Vlog": 25,
+    "Conversation": 15,
+    "Work": 8,
+    "Travel": 7,
+    "Food": 5,
+    "Campus": 3,
+    "Business": 3,
+    "Fitness": 2,
+    "Technology": 2
+  },
+  "status": {
+    "verifiedPlayableCompleteVideos": 9,
+    "verifiedPlayableCompletePodcasts": 9,
+    "verifiedBilingualSubtitleVideos": 9,
+    "notYetClaimedAsComplete": 91,
+    "notYetClaimedAsPodcast": 91
+  },
+  "notes": [
+    "Existing playable items are public-domain English conversations from Wikimedia Commons, transcoded locally to H.264/AAC MP4 with AI-generated bilingual timestamped subtitles pending human review.",
+    "Daily-life and Vlog targets require separately licensed creator-originated recordings; they must not be substituted with unrelated interviews or duplicate clips."
+  ]
+}

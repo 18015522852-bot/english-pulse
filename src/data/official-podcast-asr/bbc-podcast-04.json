@@ -1,0 +1,552 @@
+{
+  "sourceId": "bbc-podcast-04",
+  "duration": 384.6991875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "6 Minute English From BBC Learning English.com",
+      "zh": "BBC 的 6 分钟英语 Learning English.com"
+    },
+    {
+      "start": 7,
+      "end": 13.16,
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。我是尼尔。"
+    },
+    {
+      "start": 13.16,
+      "end": 17.64,
+      "en": "And I'm Becker. Neil, I noticed that you were checking your phone before you came",
+      "zh": "我是贝克尔。尼尔，我注意到你来之前正在检查手机"
+    },
+    {
+      "start": 17.64,
+      "end": 23.88,
+      "en": "into the studio to record this program. Yes, I probably was. You know, Becker, I spent",
+      "zh": "进入演播室录制这个节目。是的，我可能是。你知道，贝克尔，我花了"
+    },
+    {
+      "start": 23.88,
+      "end": 27,
+      "en": "far too much time looking at my phone,",
+      "zh": "看手机的时间太多了"
+    },
+    {
+      "start": 27,
+      "end": 29.4,
+      "en": "and I really don't like it. How about you?",
+      "zh": "我真的不喜欢它。你呢？"
+    },
+    {
+      "start": 29.4,
+      "end": 34.8,
+      "en": "I don't think you're alone. I also spend way too much time looking at my phone.",
+      "zh": "我认为你并不孤单。我也花了太多时间看手机。"
+    },
+    {
+      "start": 34.8,
+      "end": 41.8,
+      "en": "Well Becca, we are both adults, but today we're talking about screen time and children.",
+      "zh": "好吧，贝卡，我们都是成年人，但今天我们谈论的是屏幕时间和孩子。"
+    },
+    {
+      "start": 41.8,
+      "end": 46.8,
+      "en": "Screen time, that's how much time you spend using devices like smartphones,",
+      "zh": "屏幕时间，即您使用智能手机等设备花费的时间，"
+    },
+    {
+      "start": 46.8,
+      "end": 52.56,
+      "en": "tablets and laptops. Yes, and it's a particular worry of many parents that their children",
+      "zh": "平板电脑和笔记本电脑。是的，许多父母特别担心他们的孩子"
+    },
+    {
+      "start": 52.56,
+      "end": 58.64,
+      "en": "spend too much time on these devices. At the end of last year, Australia banned access to",
+      "zh": "在这些设备上花费太多时间。去年年底，澳大利亚禁止访问"
+    },
+    {
+      "start": 58.64,
+      "end": 64.32,
+      "en": "social media apps for under 16s and countries like the UK are considering similar measures.",
+      "zh": "针对 16 岁以下青少年的社交媒体应用以及英国等国家正在考虑类似的措施。"
+    },
+    {
+      "start": 64.32,
+      "end": 67.28,
+      "en": "So, why is this?",
+      "zh": "那么，这是为什么呢？"
+    },
+    {
+      "start": 67.28,
+      "end": 71.68,
+      "en": "In this episode, we'll hear from a clinical psychologist and research associate at the",
+      "zh": "在本集中，我们将听到一位临床心理学家和研究员的发言"
+    },
+    {
+      "start": 71.68,
+      "end": 76.2,
+      "en": "University of Cambridge talking about screen time and children.",
+      "zh": "剑桥大学谈论屏幕时间和儿童。"
+    },
+    {
+      "start": 76.2,
+      "end": 80.2,
+      "en": "As usual, we'll be learning some useful new words and phrases, and remember you'll",
+      "zh": "像往常一样，我们将学习一些有用的新单词和短语，记住你会"
+    },
+    {
+      "start": 80.2,
+      "end": 86.48,
+      "en": "find all this episode's vocabulary along with the transcript on our website, BBCLearningEnglish.com.",
+      "zh": "在我们的网站 BBCLearningEnglish.com 上查找本集的所有词汇以及文字记录。"
+    },
+    {
+      "start": 86.48,
+      "end": 89.68,
+      "en": "But first, Neil, I have a question for you.",
+      "zh": "但首先，尼尔，我有一个问题要问你。"
+    },
+    {
+      "start": 89.68,
+      "end": 92.32,
+      "en": "According to the UK media regulator,",
+      "zh": "据英国媒体监管机构称，"
+    },
+    {
+      "start": 92.32,
+      "end": 96.8,
+      "en": "how many children aged 3 to 4 have a smartphone?",
+      "zh": "有多少 3 至 4 岁的儿童拥有智能手机？"
+    },
+    {
+      "start": 96.8,
+      "end": 98.96,
+      "en": "Is it A, 1 in 20?",
+      "zh": "是A，二十分之一吗？"
+    },
+    {
+      "start": 98.96,
+      "end": 102.4,
+      "en": "B, 1 in 10, or C, 1 in 5?",
+      "zh": "B，十分之一，还是 C，五分之一？"
+    },
+    {
+      "start": 102.4,
+      "end": 108.54,
+      "en": "Wow. Well, I'm going to guess 1 in 20, but I think it's probably more than that.",
+      "zh": "哇。嗯，我猜是二十分之一，但我认为可能不止这个数字。"
+    },
+    {
+      "start": 108.54,
+      "end": 110.8,
+      "en": "Well, we'll find out the answer later.",
+      "zh": "好吧，我们稍后会找到答案。"
+    },
+    {
+      "start": 110.8,
+      "end": 116.26,
+      "en": "Dr. Emily Gudaker is a research associate at the University of Cambridge.",
+      "zh": "Emily Gudaker 博士是剑桥大学的研究员。"
+    },
+    {
+      "start": 116.26,
+      "end": 122,
+      "en": "Here she tells Showner McCollum, presenter of BBC World Service program TechLife, her",
+      "zh": "在这里，她告诉 BBC World Service 节目 TechLife 的主持人 Showner McCollum，她的"
+    },
+    {
+      "start": 122,
+      "end": 126.16,
+      "en": "thoughts on whether we should take away children's screen devices completely.",
+      "zh": "关于我们是否应该完全拿走儿童屏幕设备的想法。"
+    },
+    {
+      "start": 126.16,
+      "end": 131.96,
+      "en": "Yeah, I think it's not as much as getting them away from technology, but being really",
+      "zh": "是的，我认为这并不意味着让他们远离科技，而是真正"
+    },
+    {
+      "start": 131.96,
+      "end": 136.4,
+      "en": "intentional about how we use technology with children.",
+      "zh": "关注我们如何与孩子一起使用科技。"
+    },
+    {
+      "start": 136.4,
+      "end": 140,
+      "en": "For me, the bar absolutely needs to be higher.",
+      "zh": "对我来说，门槛绝对需要更高。"
+    },
+    {
+      "start": 140,
+      "end": 147,
+      "en": "And therefore, I think about how to design products that think about childhood first",
+      "zh": "因此，我思考如何设计首先考虑童年的产品"
+    },
+    {
+      "start": 147,
+      "end": 152.48,
+      "en": "and really think about how children at different stages learn and develop, and then see",
+      "zh": "真正思考不同阶段的孩子如何学习和发展，然后看看"
+    },
+    {
+      "start": 152.48,
+      "end": 155.86,
+      "en": "if there's a way that technology can enable that.",
+      "zh": "如果有一种技术可以实现这一点的话。"
+    },
+    {
+      "start": 155.86,
+      "end": 160.64,
+      "en": "Emily highlights how rather than stopping children from using technology, parents need",
+      "zh": "艾米丽强调，父母需要做的不是阻止孩子使用科技产品"
+    },
+    {
+      "start": 160.64,
+      "end": 164.32,
+      "en": "to be more intentional about how their children use it.",
+      "zh": "更加有意识地了解孩子如何使用它。"
+    },
+    {
+      "start": 164.32,
+      "end": 167.76,
+      "en": "intention is a plan or reason to do something.",
+      "zh": "意图是做某事的计划或理由。"
+    },
+    {
+      "start": 167.76,
+      "end": 172.24,
+      "en": "So to be intentional is to act with that plan or reason in mind.",
+      "zh": "因此，有意识就是按照计划或理由行事。"
+    },
+    {
+      "start": 172.24,
+      "end": 175.32,
+      "en": "It may make you act more carefully as a result.",
+      "zh": "结果可能会让你行事更加谨慎。"
+    },
+    {
+      "start": 175.32,
+      "end": 178.64,
+      "en": "Emily also says, the bar needs to be higher.",
+      "zh": "艾米丽还说，标准需要更高。"
+    },
+    {
+      "start": 178.64,
+      "end": 184,
+      "en": "The idiom, the bar is low, means that the standard's expectations or requirements are",
+      "zh": "成语“门槛低”意味着该标准的期望或要求是"
+    },
+    {
+      "start": 184,
+      "end": 186.52,
+      "en": "minimal and very easy to meet.",
+      "zh": "最小且很容易见面。"
+    },
+    {
+      "start": 186.52,
+      "end": 190.1,
+      "en": "Therefore, she believes the bar needs to be higher.",
+      "zh": "因此，她认为标准需要更高。"
+    },
+    {
+      "start": 190.1,
+      "end": 192.88,
+      "en": "Parents need to make their expectations higher.",
+      "zh": "父母需要提高他们的期望。"
+    },
+    {
+      "start": 192.88,
+      "end": 197.66,
+      "en": "They need to think or act more carefully when considering how much time children spend",
+      "zh": "在考虑孩子花费多少时间时，他们需要更仔细地思考或行动"
+    },
+    {
+      "start": 197.66,
+      "end": 199.06,
+      "en": "with technology.",
+      "zh": "与技术。"
+    },
+    {
+      "start": 199.06,
+      "end": 203,
+      "en": "You might also hear people say, set the bar higher or lower.",
+      "zh": "您可能还会听到人们说，将标准设置得更高或更低。"
+    },
+    {
+      "start": 203,
+      "end": 207,
+      "en": "Emily believes that being more intentional and setting the bar higher",
+      "zh": "Emily 认为，更加用心并设定更高的标准"
+    },
+    {
+      "start": 207,
+      "end": 211.4,
+      "en": "will enable children to learn and develop alongside technology.",
+      "zh": "将使儿童能够与技术一起学习和发展。"
+    },
+    {
+      "start": 211.4,
+      "end": 215.64,
+      "en": "If you enable something, you encourage somebody's ability to do something",
+      "zh": "如果你启用某件事，你就会鼓励某人做某事的能力"
+    },
+    {
+      "start": 215.64,
+      "end": 217.6,
+      "en": "or to make something possible.",
+      "zh": "或使某事成为可能。"
+    },
+    {
+      "start": 217.6,
+      "end": 222.2,
+      "en": "Now let's hear Dr Becky Kennedy, a clinical psychologist and founder",
+      "zh": "现在让我们听听临床心理学家兼创始人贝基·肯尼迪博士的看法"
+    },
+    {
+      "start": 222.2,
+      "end": 227.96,
+      "en": "of an online parenting platform talking about how parents feel about tech and children.",
+      "zh": "一个在线育儿平台的照片，谈论父母对科技和孩子的看法。"
+    },
+    {
+      "start": 227.96,
+      "end": 231,
+      "en": "The BBC at World Service program tech life.",
+      "zh": "BBC 世界服务节目科技生活。"
+    },
+    {
+      "start": 231,
+      "end": 234.64,
+      "en": "I find parents are very, very eager to understand",
+      "zh": "我发现父母非常非常渴望理解"
+    },
+    {
+      "start": 234.64,
+      "end": 237.52,
+      "en": "what's really happening around technology and kids",
+      "zh": "科技和儿童之间到底发生了什么"
+    },
+    {
+      "start": 237.52,
+      "end": 241.24,
+      "en": "and then have practical, realistic things",
+      "zh": "然后有实际的、现实的东西"
+    },
+    {
+      "start": 241.24,
+      "end": 244.6,
+      "en": "they can do in their home to make little shifts that feel better.",
+      "zh": "他们可以在家里做一些小改变，让自己感觉更好。"
+    },
+    {
+      "start": 244.6,
+      "end": 250.28,
+      "en": "Becky has found that many parents are eager to understand their children's use of technology.",
+      "zh": "贝基发现许多家长都渴望了解孩子对科技的使用情况。"
+    },
+    {
+      "start": 250.28,
+      "end": 255.52,
+      "en": "Eager is an adjective that describes wanting to do or have something very much.",
+      "zh": "渴望是一个形容词，描述非常想要做或拥有某件事。"
+    },
+    {
+      "start": 255.52,
+      "end": 258.76,
+      "en": "Becky also talks about making little shifts.",
+      "zh": "贝基还谈到了做一些小改变。"
+    },
+    {
+      "start": 258.76,
+      "end": 260.84,
+      "en": "A shift is a small change.",
+      "zh": "转变是一个小的改变。"
+    },
+    {
+      "start": 260.84,
+      "end": 263.44,
+      "en": "It can be used as a verb or a noun.",
+      "zh": "它可以用作动词或名词。"
+    },
+    {
+      "start": 263.44,
+      "end": 265.76,
+      "en": "Becky shares an example of a shift that",
+      "zh": "贝基分享了一个转变的例子"
+    },
+    {
+      "start": 265.76,
+      "end": 270.88,
+      "en": "can help parents reduce children's screen time, moving the device somewhere it can't",
+      "zh": "可以帮助父母减少孩子的屏幕时间，将设备移动到无法移动的地方"
+    },
+    {
+      "start": 270.88,
+      "end": 271.72,
+      "en": "be seen.",
+      "zh": "被看到。"
+    },
+    {
+      "start": 271.72,
+      "end": 276.84,
+      "en": "You can even say to a kid, you know why I moved it? It's actually because it's a really",
+      "zh": "你甚至可以对一个孩子说，你知道我为什么搬它吗？其实是因为它真的是一个"
+    },
+    {
+      "start": 276.84,
+      "end": 281.32,
+      "en": "hard thing for me to expect from you. Just see a screen in a room and not want to use",
+      "zh": "我很难对你抱有期望。只看到房间里的屏幕而不想使用"
+    },
+    {
+      "start": 281.32,
+      "end": 284.08,
+      "en": "it. I wasn't setting you up for success.",
+      "zh": "它。我并没有为你的成功做好准备。"
+    },
+    {
+      "start": 284.08,
+      "end": 288.48,
+      "en": "Becky explains how it's difficult for children to be expected to reduce their screen",
+      "zh": "贝基解释了如何让孩子们减少看屏幕的时间"
+    },
+    {
+      "start": 288.48,
+      "end": 291.16,
+      "en": "time if they can see their device.",
+      "zh": "如果他们能看到他们的设备，时间到了。"
+    },
+    {
+      "start": 291.16,
+      "end": 295.04,
+      "en": "Having the device in view doesn't set them up for success.",
+      "zh": "将设备放在视野中并不意味着他们就能成功。"
+    },
+    {
+      "start": 295.04,
+      "end": 298.6,
+      "en": "If you set someone up for something, you prepare them for it.",
+      "zh": "如果你安排某人去做某事，你就让他们做好了准备。"
+    },
+    {
+      "start": 298.6,
+      "end": 304.94,
+      "en": "Yes, for example, earlier I set Neil up for a shock when I asked him a question about",
+      "zh": "是的，例如，早些时候，当我问尼尔一个关于"
+    },
+    {
+      "start": 304.94,
+      "end": 308.16,
+      "en": "screen time. Neil, I asked you, according",
+      "zh": "屏幕时间。尼尔，我问过你，根据"
+    },
+    {
+      "start": 308.16,
+      "end": 314.24,
+      "en": "to the UK media regulator, how many children aged 3 to 4 have a smartphone?",
+      "zh": "英国媒体监管机构称，有多少 3 至 4 岁的儿童拥有智能手机？"
+    },
+    {
+      "start": 314.24,
+      "end": 316.28,
+      "en": "And I said 1 in 20.",
+      "zh": "我说的是二十分之一。"
+    },
+    {
+      "start": 316.28,
+      "end": 320.48,
+      "en": "Well, it is in fact, C 1 in 5.",
+      "zh": "嗯，事实上，C 是五分之一。"
+    },
+    {
+      "start": 320.48,
+      "end": 323.68,
+      "en": "Wow, I thought it might be more than I said.",
+      "zh": "哇，我想这可能比我说的还要多。"
+    },
+    {
+      "start": 323.68,
+      "end": 327.96,
+      "en": "Now let's recap the vocabulary we've learned starting with intentional.",
+      "zh": "现在让我们回顾一下我们从故意开始学过的词汇。"
+    },
+    {
+      "start": 327.96,
+      "end": 332.4,
+      "en": "It's an adjective that describes acting with a plan or reason in mind.",
+      "zh": "这是一个形容词，描述的是有计划或有理由地行动。"
+    },
+    {
+      "start": 332.4,
+      "end": 335.96,
+      "en": "We had the expression, the bar needs to be higher.",
+      "zh": "我们的表达是，标准需要更高。"
+    },
+    {
+      "start": 335.96,
+      "end": 339.84,
+      "en": "To set the bar higher is to make your expectations higher.",
+      "zh": "把标准定得越高，你的期望就越高。"
+    },
+    {
+      "start": 339.84,
+      "end": 341.56,
+      "en": "We also had enable.",
+      "zh": "我们也有启用。"
+    },
+    {
+      "start": 341.56,
+      "end": 346.08,
+      "en": "This is to encourage someone's ability to do something or to make something possible.",
+      "zh": "这是为了鼓励某人做某事或使某事成为可能的能力。"
+    },
+    {
+      "start": 346.08,
+      "end": 350.64,
+      "en": "To be eager is to want to do or have something very much.",
+      "zh": "渴望是非常想做或拥有某事。"
+    },
+    {
+      "start": 350.64,
+      "end": 356.8,
+      "en": "A shift is a small change. You can also use it as a verb to mean changing something slightly.",
+      "zh": "转变是一个小的改变。您也可以将其用作动词来表示稍微改变某事。"
+    },
+    {
+      "start": 356.8,
+      "end": 360.72,
+      "en": "And if you set someone up for something, you prepare them for it.",
+      "zh": "如果你为某人安排某件事，你就让他们做好了准备。"
+    },
+    {
+      "start": 360.72,
+      "end": 363.04,
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟时间又到了。"
+    },
+    {
+      "start": 363.04,
+      "end": 365.44,
+      "en": "If you enjoyed this episode, you'll find",
+      "zh": "如果你喜欢这一集，你会发现"
+    },
+    {
+      "start": 365.44,
+      "end": 370.4,
+      "en": "a quiz and a free worksheet to practice the vocabulary you've learnt on our website,",
+      "zh": "一个测验和一个免费的工作表来练习您在我们网站上学到的词汇，"
+    },
+    {
+      "start": 370.4,
+      "end": 375.76,
+      "en": "BBC LearningEnglish.com. See you again soon, but for now, it's goodbye.",
+      "zh": "BBC LearningEnglish.com。很快就会再见到你，但现在，是再见了。"
+    }
+  ]
+}

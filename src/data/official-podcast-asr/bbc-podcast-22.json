@@ -1,0 +1,492 @@
+{
+  "sourceId": "bbc-podcast-22",
+  "duration": 374.4641875,
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.44,
+      "en": "6 New English",
+      "zh": "6 新英语"
+    },
+    {
+      "start": 2.44,
+      "end": 5.48,
+      "en": "from BBCLearningEnglish.com",
+      "zh": "来自 BBCLearningEnglish.com"
+    },
+    {
+      "start": 8.08,
+      "end": 12.12,
+      "en": "Hello, this is 6 Minute English from BBC Learning English.",
+      "zh": "大家好，这是来自 BBC Learning English 的 6 分钟英语。"
+    },
+    {
+      "start": 12.12,
+      "end": 12.92,
+      "en": "I'm Phil.",
+      "zh": "我是菲尔。"
+    },
+    {
+      "start": 12.92,
+      "end": 14.36,
+      "en": "And I'm Becca.",
+      "zh": "我是贝卡。"
+    },
+    {
+      "start": 14.92,
+      "end": 18.12,
+      "en": "Have you ever done something physically challenging Phil?",
+      "zh": "你曾经做过对菲尔身体有挑战的事情吗？"
+    },
+    {
+      "start": 18.12,
+      "end": 22.08,
+      "en": "Like running a marathon, maybe, or climbing a mountain?",
+      "zh": "比如跑马拉松，或者爬山？"
+    },
+    {
+      "start": 22.08,
+      "end": 25.84,
+      "en": "I've climbed some mountains, but only very little ones,",
+      "zh": "我爬过一些山，但只爬过很小的山，"
+    },
+    {
+      "start": 25.84,
+      "end": 27.08,
+      "en": "so it wasn't that challenging.",
+      "zh": "所以这并不是那么具有挑战性。"
+    },
+    {
+      "start": 27.08,
+      "end": 29.96,
+      "en": "If physical challenges are something you enjoy,",
+      "zh": "如果您喜欢身体挑战，"
+    },
+    {
+      "start": 29.96,
+      "end": 32.56,
+      "en": "maybe you should try artistic swimming",
+      "zh": "也许你应该尝试花样游泳"
+    },
+    {
+      "start": 32.56,
+      "end": 35.6,
+      "en": "or synchronise swimming as it used to be called.",
+      "zh": "或以前所说的同步游泳。"
+    },
+    {
+      "start": 35.6,
+      "end": 39.96,
+      "en": "A combination of dance and gymnastics with a difference.",
+      "zh": "舞蹈和体操的结合，与众不同。"
+    },
+    {
+      "start": 39.96,
+      "end": 43.84,
+      "en": "In artistic swimming, athletes dance underwater",
+      "zh": "在艺术游泳中，运动员在水下跳舞"
+    },
+    {
+      "start": 43.84,
+      "end": 45.84,
+      "en": "while holding their breath.",
+      "zh": "屏住呼吸。"
+    },
+    {
+      "start": 45.84,
+      "end": 48.8,
+      "en": "Did you say dance underwater?",
+      "zh": "你是说在水下跳舞吗？"
+    },
+    {
+      "start": 48.8,
+      "end": 53.52,
+      "en": "Yes, swimmers dance upside down in the water holding their breath.",
+      "zh": "是的，游泳者屏住呼吸在水中倒立跳舞。"
+    },
+    {
+      "start": 54.16,
+      "end": 59.92,
+      "en": "As we'll hear, it's an extremely demanding sport, which requires discipline,",
+      "zh": "正如我们将听到的，这是一项要求极高的运动，需要纪律，"
+    },
+    {
+      "start": 59.92,
+      "end": 66.4,
+      "en": "stamina and years of training. As usual, we'll be learning some useful new words and phrases",
+      "zh": "耐力和多年的训练。像往常一样，我们将学习一些有用的新单词和短语"
+    },
+    {
+      "start": 66.4,
+      "end": 72.08,
+      "en": "and you can practice these with the quiz and worksheet on our website. That's BBC",
+      "zh": "您可以通过我们网站上的测验和工作表来练习这些内容。那是英国广播公司"
+    },
+    {
+      "start": 72.08,
+      "end": 78.08,
+      "en": "learningenglish.com. Great, but first, Phil, I have a question for you.",
+      "zh": "Learningenglish.com。很好，但首先，菲尔，我有一个问题要问你。"
+    },
+    {
+      "start": 78.08,
+      "end": 87.6,
+      "en": "Artistic swimming became an Olympic sport in 1984, but which country has won the most gold medal since then?",
+      "zh": "1984年花样游泳成为奥运会比赛项目，但自那以后哪个国家获得金牌最多？"
+    },
+    {
+      "start": 87.6,
+      "end": 93.16,
+      "en": "Is it A, Russia B, China or C, the USA?",
+      "zh": "是A，俄罗斯B，中国还是C，美国？"
+    },
+    {
+      "start": 93.16,
+      "end": 96.8,
+      "en": "Ooh, I think it's B, China.",
+      "zh": "哦，我认为是B，中国。"
+    },
+    {
+      "start": 96.8,
+      "end": 101.32,
+      "en": "Well we'll reveal the correct answer later in this episode.",
+      "zh": "好吧，我们将在本集中稍后揭晓正确答案。"
+    },
+    {
+      "start": 101.32,
+      "end": 108.24,
+      "en": "Sylvia Salimosciova from Slovakia is a European Championship Medalist. She's also the first",
+      "zh": "来自斯洛伐克的西尔维娅·萨利莫西奥娃 (Sylvia Salimosciova) 是欧洲锦标赛奖牌获得者。她也是第一个"
+    },
+    {
+      "start": 108.24,
+      "end": 114.32,
+      "en": "Artistic swimmer with over a million social media followers after videos of her walking upside",
+      "zh": "艺术游泳运动员在拍摄倒立行走视频后在社交媒体上拥有超过百万粉丝"
+    },
+    {
+      "start": 114.32,
+      "end": 120.96,
+      "en": "down underwater went viral. Here, she explains the different types of swimming dances,",
+      "zh": "水下病毒式传播。在这里，她解释了不同类型的游泳舞，"
+    },
+    {
+      "start": 120.96,
+      "end": 128,
+      "en": "called routines, to De Siannae Novegaim, presenter of BBC World Service program, the conversation.",
+      "zh": "BBC 国际频道节目主持人 De Siannae Novegaim 称这段对话为例行公事。"
+    },
+    {
+      "start": 128,
+      "end": 133,
+      "en": "If you had to explain artistic swimming to someone who has never seen it, how would you describe it?",
+      "zh": "如果您必须向从未见过花样游泳的人解释它，您会如何描述？"
+    },
+    {
+      "start": 133,
+      "end": 140,
+      "en": "So I would say it depends if you're watching a solo or a team routine, because in solid there's one person",
+      "zh": "所以我想说这取决于你是在观看独奏还是团队表演，因为在固体中只有一个人"
+    },
+    {
+      "start": 140,
+      "end": 152.4,
+      "en": "in there's two people and in team routines there can be eight people or ten people. And in the team routines there's a lot of lifts and actually in the routines we are smiling,",
+      "zh": "在有两个人的情况下，在团队例程中可以有八个人或十个人。在球队的日常训练中，有很多举重动作，实际上在日常训练中我们都在微笑，"
+    },
+    {
+      "start": 152.4,
+      "end": 159.04,
+      "en": "but we are hiding behind a smile because we are actually maybe dying. We don't have oxygen so",
+      "zh": "但我们隐藏在微笑背后，因为我们实际上可能正在死去。我们没有氧气所以"
+    },
+    {
+      "start": 159.04,
+      "end": 163.2,
+      "en": "that we are smiling and people think that it's easy when it's actually not.",
+      "zh": "我们微笑着，人们认为这很容易，但事实并非如此。"
+    },
+    {
+      "start": 163.2,
+      "end": 166,
+      "en": "Artistic swimming routines are performed solo,",
+      "zh": "花样游泳都是单独表演，"
+    },
+    {
+      "start": 166,
+      "end": 170,
+      "en": "meaning by just one person, or as a duet,",
+      "zh": "意思是只有一个人，或者作为二重唱，"
+    },
+    {
+      "start": 170,
+      "end": 172,
+      "en": "which means by two people.",
+      "zh": "这意味着两个人。"
+    },
+    {
+      "start": 172,
+      "end": 177,
+      "en": "There are also team routines where one swimmer is lifted up out of the water.",
+      "zh": "还有一些团队例行活动，其中一名游泳者被拉出水面。"
+    },
+    {
+      "start": 177,
+      "end": 183,
+      "en": "What all these routines have in common is that physically they are incredibly hard.",
+      "zh": "所有这些例行公事的共同点是，它们对身体来说都非常艰苦。"
+    },
+    {
+      "start": 183,
+      "end": 189,
+      "en": "Yes, artistic routines are done upside down under water without oxygen.",
+      "zh": "是的，艺术表演是在​​没有氧气的情况下在水下倒立进行的。"
+    },
+    {
+      "start": 189,
+      "end": 193,
+      "en": "The swimmers' movements need to be as graceful as a ballet dancer,",
+      "zh": "游泳运动员的动作需要像芭蕾舞演员一样优美，"
+    },
+    {
+      "start": 193,
+      "end": 199,
+      "en": "and above all, it has to look effortless because judges award points for artistic expression.",
+      "zh": "最重要的是，它必须看起来毫不费力，因为评委会根据艺术表现力打分。"
+    },
+    {
+      "start": 199,
+      "end": 202,
+      "en": "Sylvia says she hides behind a smile,",
+      "zh": "西尔维娅说她隐藏在微笑后面，"
+    },
+    {
+      "start": 202,
+      "end": 206.56,
+      "en": "an idiom meaning to hide pain by presenting a happy outward appearance.",
+      "zh": "一个成语，意思是通过表现出快乐的外表来隐藏痛苦。"
+    },
+    {
+      "start": 207.12,
+      "end": 212.08,
+      "en": "To succeed at the top level of any sport requires a huge amount of dedication,",
+      "zh": "要在任何运动的顶级水平中取得成功都需要付出巨大的奉献精神，"
+    },
+    {
+      "start": 212.64,
+      "end": 218.32,
+      "en": "Sylvia trains eight hours a day, six days a week under the guidance of her coach,",
+      "zh": "西尔维娅在教练的指导下每周训练六天，每天八小时，"
+    },
+    {
+      "start": 218.32,
+      "end": 223.84,
+      "en": "who's also her mum and a former artistic swimming champion herself. Here,",
+      "zh": "她也是她的妈妈，也是前艺术游泳冠军。这里，"
+    },
+    {
+      "start": 223.84,
+      "end": 226.16,
+      "en": "Sylvia discusses the sacrifices she's made",
+      "zh": "西尔维娅讨论她所做的牺牲"
+    },
+    {
+      "start": 226.16,
+      "end": 231.68,
+      "en": "to succeed with Tatyani Navannegham for BBC World Services, the conversation.",
+      "zh": "与 Tatyani Navannegham 在 BBC World Services 的对话中取得成功。"
+    },
+    {
+      "start": 232.24,
+      "end": 236.4,
+      "en": "How easy was it, um, being trained and coached by your mum?",
+      "zh": "嗯，接受你妈妈的训练和指导有多容易？"
+    },
+    {
+      "start": 237.68,
+      "end": 244.72,
+      "en": "I think it's good on one side, uh, because you can practice more at home, uh, but on the other end,",
+      "zh": "我觉得一方面是好的，呃，因为你可以在家里多练习，呃，但是另一方面，"
+    },
+    {
+      "start": 244.72,
+      "end": 248.64,
+      "en": "it's not sometimes good because you're training when you're at home,",
+      "zh": "有时这并不好，因为你在家训练"
+    },
+    {
+      "start": 248.64,
+      "end": 250.72,
+      "en": "when you're supposed to be like chilling.",
+      "zh": "当你应该感到寒冷的时候。"
+    },
+    {
+      "start": 250.72,
+      "end": 253.44,
+      "en": "There's no despite from it in a way, I guess.",
+      "zh": "我想，在某种程度上，这并没有什么不同。"
+    },
+    {
+      "start": 253.44,
+      "end": 256.64,
+      "en": "Yeah, I didn't have time for anything else.",
+      "zh": "是的，我没有时间做其他事情。"
+    },
+    {
+      "start": 256.64,
+      "end": 261.32,
+      "en": "Sylvia thinks there are good and bad things about being coached by her mum.",
+      "zh": "西尔维娅认为接受妈妈的指导有好处也有坏处。"
+    },
+    {
+      "start": 261.32,
+      "end": 264,
+      "en": "It's good because she can practice at home,",
+      "zh": "很好，因为她可以在家练习，"
+    },
+    {
+      "start": 264,
+      "end": 265.36,
+      "en": "but on the other hand it feels like she's training because she can practice at home, but on the other hand,",
+      "zh": "但另一方面感觉像是在训练，因为她可以在家练习，但另一方面，"
+    },
+    {
+      "start": 265.36,
+      "end": 271.52,
+      "en": "it feels like she's training all the time. She uses the phrase on the other hand to show this",
+      "zh": "感觉她一直在训练。另一方面，她用这句话来表明这一点"
+    },
+    {
+      "start": 271.52,
+      "end": 277.84,
+      "en": "contrasting opinion. What Sylvia really looks forward to is chilling. A slang word meaning",
+      "zh": "反对意见。西尔维娅真正期待的是令人不寒而栗。一个俚语的意思"
+    },
+    {
+      "start": 277.84,
+      "end": 284.08,
+      "en": "relaxing or hanging out. For young athletes, balancing sport with school and friends is difficult,",
+      "zh": "放松或闲逛。对于年轻运动员来说，平衡运动与学校和朋友之间的关系是很困难的，"
+    },
+    {
+      "start": 284.08,
+      "end": 290.64,
+      "en": "and it's hard to get a respite from training. A respite is a temporary break from doing something difficult.",
+      "zh": "并且很难从训练中得到休息。喘息是指暂时停止做困难的事情。"
+    },
+    {
+      "start": 290.64,
+      "end": 296.16,
+      "en": "Do you know what Becca, I think I need a respite from all this talk about training.",
+      "zh": "你知道吗，贝卡，我想我需要从所有关于训练的谈话中得到喘息的机会。"
+    },
+    {
+      "start": 296.16,
+      "end": 298.96,
+      "en": "Now, what was the answer to your question?",
+      "zh": "现在，你的问题的答案是什么？"
+    },
+    {
+      "start": 298.96,
+      "end": 306.88,
+      "en": "Ah, yes Phil, I asked you which country had won the most gold medals for artistic swimming since",
+      "zh": "啊，是的菲尔，我问你自那以后哪个国家获得了最多的花样游泳金牌"
+    },
+    {
+      "start": 306.88,
+      "end": 311.28,
+      "en": "the beginning of the Olympic sport? And I said, I thought it was China.",
+      "zh": "奥林匹克运动的开始？我说，我以为是中国。"
+    },
+    {
+      "start": 311.28,
+      "end": 316.24,
+      "en": "Well, you're very close to you graphically, it is in fact Russia.",
+      "zh": "嗯，从图形上看你非常接近，它实际上是俄罗斯。"
+    },
+    {
+      "start": 316.88,
+      "end": 322.48,
+      "en": "Okay, let's recap the vocabulary we've learned. Starting with solo, something done alone.",
+      "zh": "好吧，让我们回顾一下我们学过的词汇。从独奏开始，独自完成一些事情。"
+    },
+    {
+      "start": 322.48,
+      "end": 324.72,
+      "en": "And you at, something done by two people.",
+      "zh": "而你，则是两个人完成的事情。"
+    },
+    {
+      "start": 324.72,
+      "end": 325.68,
+      "en": "The idiom, hide behind a smile, means to hide painful feet. starting with solo, something done alone, and you at something done by two people.",
+      "zh": "隐藏在微笑后面这个成语的意思是隐藏痛苦的脚。从独奏开始，独自完成一些事情，然后由两个人完成一些事情。"
+    },
+    {
+      "start": 325.68,
+      "end": 331.68,
+      "en": "The idiom hide behind a smile means to hide painful feelings by presenting a happy,",
+      "zh": "成语“隐藏在微笑背后”的意思是通过呈现快乐来隐藏痛苦的感觉，"
+    },
+    {
+      "start": 331.68,
+      "end": 337.24,
+      "en": "external appearance. The phrase, on the other hand, is used to introduce a contrasting",
+      "zh": "外观。另一方面，该短语用于引入对比"
+    },
+    {
+      "start": 337.24,
+      "end": 344.52,
+      "en": "opinion or statement. Chilling is slang for relaxing. And finally, a respite is a break",
+      "zh": "意见或声明。 Chilling 是俚语，意思是放松。最后，休息就是休息"
+    },
+    {
+      "start": 344.52,
+      "end": 346.48,
+      "en": "from doing something difficult.",
+      "zh": "从做困难的事情。"
+    },
+    {
+      "start": 346.48,
+      "end": 349.12,
+      "en": "Once again, our six minutes are up,",
+      "zh": "我们的六分钟又到了，"
+    },
+    {
+      "start": 349.12,
+      "end": 351.72,
+      "en": "but if you'd like to practice the vocabulary",
+      "zh": "但如果你想练习词汇"
+    },
+    {
+      "start": 351.72,
+      "end": 355,
+      "en": "you've learned from this or any of our other episodes,",
+      "zh": "你已经从这个或我们的任何其他剧集中学到了，"
+    },
+    {
+      "start": 355,
+      "end": 357.12,
+      "en": "then head over to our website,",
+      "zh": "然后访问我们的网站，"
+    },
+    {
+      "start": 357.12,
+      "end": 359.56,
+      "en": "BBClearningenglish.com",
+      "zh": "专名或缩略语：BBClearningenglish.com"
+    },
+    {
+      "start": 359.56,
+      "end": 363.48,
+      "en": "for quizzes, pronunciation tips, and much more.",
+      "zh": "用于测验、发音技巧等等。"
+    },
+    {
+      "start": 363.48,
+      "end": 366,
+      "en": "Thanks for joining us and goodbye for now. Bye!",
+      "zh": "感谢您加入我们，现在再见。再见！"
+    }
+  ]
+}
